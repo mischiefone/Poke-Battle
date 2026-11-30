@@ -12,7 +12,7 @@ const TYPE_COLORS = {
   dark: '#705848', steel: '#B8B8D0'
 };
 const chip = t => `<span class="chip" style="background:${TYPE_COLORS[t]}">${t}</span>`;
-const sleep = ms => new Promise(r => setTimeout(r, ms));
+const sleep = ms => document.hidden ? Promise.resolve() : new Promise(r => setTimeout(r, ms));
 function anim(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
 
 /* =============== TEAM SELECT =============== */
@@ -89,7 +89,14 @@ let shown = null;        // what is currently drawn: { me, opp }
 let currentState = null; // latest state from the server
 let chain = Promise.resolve();
 
-socket.on('update', data => { chain = chain.then(() => play(data)); });
+socket.on('update', data => {
+  chain = chain.then(() => play(data)).catch(err => {
+    console.error(err);
+    shown = { me: { ...data.state.you[data.state.active] }, opp: { ...data.state.opp } };
+    drawSide('me'); drawSide('opp');
+    showControls(data.state);
+  });
+});
 
 socket.on('waiting', () => { $('msg').textContent = 'Waiting for the opponent...'; });
 socket.on('errorMsg', m => { alert(m); if (currentState) showControls(currentState); });
@@ -121,7 +128,8 @@ function drawSide(key) {
   drawBadges(key);
 }
 
-function typeText(text) {
+function typeText(text) {  
+  if (document.hidden) { $('msg').textContent = text; return Promise.resolve(); }
   return new Promise(res => {
     const el = $('msg');
     el.textContent = '';

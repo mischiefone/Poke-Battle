@@ -127,9 +127,15 @@ io.on('connection', socket => {
     if (!validAction(b, s, a)) return socket.emit('errorMsg', 'Invalid action');
     room.pending[s] = a;
     if (room.pending[0] && room.pending[1]) {
-      const log = b.turn(room.pending);
-      room.pending = [null, null];
-      broadcast(room, log);
+            try {
+        const log = b.turn(room.pending);
+        room.pending = [null, null];
+        broadcast(room, log);
+      } catch (err) {
+        console.error(err);
+        room.pending = [null, null];
+        io.to(code).emit('errorMsg', 'Something went wrong with that turn. Please choose again.');
+      }
     } else {
       socket.emit('waiting');
     }
@@ -145,3 +151,4 @@ io.on('connection', socket => {
 
 const PORT = process.env.PORT || 3000;
 httpServer.listen(PORT, () => console.log('Server running on port ' + PORT));
+process.on('uncaughtException', e => console.error('Uncaught:', e));
