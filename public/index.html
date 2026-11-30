@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokébattle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCREEN 1: choose team -->
+<section id="select">
+  <header>
+    <h1>Choose your team (1 to 6)</h1>
+    <input id="search" placeholder="Search name or number...">
+  </header>
+  <div id="grid"></div>
+  <footer>
+    <div id="slots"></div>
+    <div class="actions">
+      <button id="createBtn" class="btn primary">Create room</button>
+      <input id="codeInput" maxlength="6" placeholder="CODE">
+      <button id="joinBtn" class="btn">Join room</button>
+    </div>
+    <p id="info"></p>
+  </footer>
+</section>
+
+<!-- SCREEN 2: battle -->
+<section id="battle" class="hidden">
+  <div id="game">
+    <div id="field">
+      <div class="platform opp-platform"></div>
+      <div class="platform me-platform"></div>
+      <img id="oppSprite" class="sprite opp" alt="">
+      <img id="meSprite" class="sprite me" alt="">
+
+      <div class="infobox opp-info">
+        <div class="row"><span id="oppName"></span><span>Lv50</span></div>
+        <div class="hp">HP <div class="bar"><div id="oppBar" class="fill green"></div></div></div>
+        <small id="oppLeft"></small>
+      </div>
+
+      <div class="infobox me-info">
+        <div class="row"><span id="meName"></span><span>Lv50</span></div>
+        <div class="hp">HP <div class="bar"><div id="meBar" class="fill green"></div></div></div>
+        <div class="hpnum" id="meNum"></div>
+      </div>
+    </div>
+
+    <div id="bottom">
+      <div id="textbox"><span id="msg"></span></div>
+      <div id="menu" class="locked">
+        <button id="btnFight">Fight</button>
+        <button id="btnBag">Bag</button>
+        <button id="btnMon">Pokémon</button>
+        <button id="btnRun">Run</button>
+      </div>
+      <div id="movePanel" class="hidden">
+        <div id="moveList"></div>
+        <button id="btnBackMoves" class="btn">Back</button>
+      </div>
+    </div>
+
+    <div id="teamPanel" class="hidden">
+      <h2>Choose a Pokémon</h2>
+      <div id="teamList"></div>
+      <button id="btnBackTeam" class="btn">Back</button>
+    </div>
+
+    <div id="result" class="hidden">
+      <h1 id="resultText"></h1>
+      <button class="btn primary" onclick="location.reload()">Play again</button>
+    </div>
+  </div>
+</section>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

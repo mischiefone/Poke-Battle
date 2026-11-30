@@ -1,0 +1,8365 @@
+{
+  "1": {
+    "id": 1,
+    "name": "bulbasaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 49,
+      "def": 49,
+      "spa": 65,
+      "spd": 65,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "vine-whip",
+        "level": 10
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 4
+      },
+      {
+        "move": "leech-seed",
+        "level": 7
+      },
+      {
+        "move": "growth",
+        "level": 32
+      },
+      {
+        "move": "razor-leaf",
+        "level": 20
+      },
+      {
+        "move": "solar-beam",
+        "level": 46
+      },
+      {
+        "move": "poison-powder",
+        "level": 15
+      },
+      {
+        "move": "sleep-powder",
+        "level": 15
+      },
+      {
+        "move": "sweet-scent",
+        "level": 25
+      },
+      {
+        "move": "synthesis",
+        "level": 39
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "name": "ivysaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 62,
+      "def": 63,
+      "spa": 80,
+      "spd": 80,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "vine-whip",
+        "level": 10
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "leech-seed",
+        "level": 1
+      },
+      {
+        "move": "growth",
+        "level": 38
+      },
+      {
+        "move": "razor-leaf",
+        "level": 22
+      },
+      {
+        "move": "solar-beam",
+        "level": 56
+      },
+      {
+        "move": "poison-powder",
+        "level": 15
+      },
+      {
+        "move": "sleep-powder",
+        "level": 15
+      },
+      {
+        "move": "sweet-scent",
+        "level": 29
+      },
+      {
+        "move": "synthesis",
+        "level": 47
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "name": "venusaur",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+    },
+    "learnset": [
+      {
+        "move": "vine-whip",
+        "level": 1
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "leech-seed",
+        "level": 1
+      },
+      {
+        "move": "growth",
+        "level": 41
+      },
+      {
+        "move": "razor-leaf",
+        "level": 22
+      },
+      {
+        "move": "solar-beam",
+        "level": 65
+      },
+      {
+        "move": "poison-powder",
+        "level": 15
+      },
+      {
+        "move": "sleep-powder",
+        "level": 15
+      },
+      {
+        "move": "sweet-scent",
+        "level": 29
+      },
+      {
+        "move": "synthesis",
+        "level": 53
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "name": "charmander",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 39,
+      "atk": 52,
+      "def": 43,
+      "spa": 60,
+      "spd": 50,
+      "spe": 65
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 7
+      },
+      {
+        "move": "flamethrower",
+        "level": 31
+      },
+      {
+        "move": "dragon-rage",
+        "level": 43
+      },
+      {
+        "move": "fire-spin",
+        "level": 49
+      },
+      {
+        "move": "smokescreen",
+        "level": 19
+      },
+      {
+        "move": "slash",
+        "level": 37
+      },
+      {
+        "move": "scary-face",
+        "level": 25
+      },
+      {
+        "move": "metal-claw",
+        "level": 13
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "name": "charmeleon",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 58,
+      "atk": 64,
+      "def": 58,
+      "spa": 80,
+      "spd": 65,
+      "spe": 80
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "flamethrower",
+        "level": 34
+      },
+      {
+        "move": "dragon-rage",
+        "level": 48
+      },
+      {
+        "move": "fire-spin",
+        "level": 55
+      },
+      {
+        "move": "smokescreen",
+        "level": 20
+      },
+      {
+        "move": "slash",
+        "level": 41
+      },
+      {
+        "move": "scary-face",
+        "level": 27
+      },
+      {
+        "move": "metal-claw",
+        "level": 13
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "name": "charizard",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "wing-attack",
+        "level": 36
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "flamethrower",
+        "level": 34
+      },
+      {
+        "move": "dragon-rage",
+        "level": 54
+      },
+      {
+        "move": "fire-spin",
+        "level": 64
+      },
+      {
+        "move": "smokescreen",
+        "level": 20
+      },
+      {
+        "move": "slash",
+        "level": 44
+      },
+      {
+        "move": "scary-face",
+        "level": 27
+      },
+      {
+        "move": "metal-claw",
+        "level": 1
+      },
+      {
+        "move": "heat-wave",
+        "level": 1
+      }
+    ]
+  },
+  "7": {
+    "id": 7,
+    "name": "squirtle",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 44,
+      "atk": 48,
+      "def": 65,
+      "spa": 50,
+      "spd": 64,
+      "spe": 43
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 4
+      },
+      {
+        "move": "bite",
+        "level": 18
+      },
+      {
+        "move": "water-gun",
+        "level": 13
+      },
+      {
+        "move": "hydro-pump",
+        "level": 47
+      },
+      {
+        "move": "withdraw",
+        "level": 10
+      },
+      {
+        "move": "skull-bash",
+        "level": 40
+      },
+      {
+        "move": "bubble",
+        "level": 7
+      },
+      {
+        "move": "protect",
+        "level": 28
+      },
+      {
+        "move": "rapid-spin",
+        "level": 23
+      },
+      {
+        "move": "rain-dance",
+        "level": 33
+      }
+    ]
+  },
+  "8": {
+    "id": 8,
+    "name": "wartortle",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 59,
+      "atk": 63,
+      "def": 80,
+      "spa": 65,
+      "spd": 80,
+      "spe": 58
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 19
+      },
+      {
+        "move": "water-gun",
+        "level": 13
+      },
+      {
+        "move": "hydro-pump",
+        "level": 53
+      },
+      {
+        "move": "withdraw",
+        "level": 10
+      },
+      {
+        "move": "skull-bash",
+        "level": 45
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "protect",
+        "level": 31
+      },
+      {
+        "move": "rapid-spin",
+        "level": 25
+      },
+      {
+        "move": "rain-dance",
+        "level": 37
+      }
+    ]
+  },
+  "9": {
+    "id": 9,
+    "name": "blastoise",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 79,
+      "atk": 83,
+      "def": 100,
+      "spa": 85,
+      "spd": 105,
+      "spe": 78
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 19
+      },
+      {
+        "move": "water-gun",
+        "level": 13
+      },
+      {
+        "move": "hydro-pump",
+        "level": 68
+      },
+      {
+        "move": "withdraw",
+        "level": 1
+      },
+      {
+        "move": "skull-bash",
+        "level": 55
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "protect",
+        "level": 31
+      },
+      {
+        "move": "rapid-spin",
+        "level": 25
+      },
+      {
+        "move": "rain-dance",
+        "level": 42
+      }
+    ]
+  },
+  "10": {
+    "id": 10,
+    "name": "caterpie",
+    "types": [
+      "bug"
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 30,
+      "def": 35,
+      "spa": 20,
+      "spd": 20,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "string-shot",
+        "level": 1
+      }
+    ]
+  },
+  "11": {
+    "id": 11,
+    "name": "metapod",
+    "types": [
+      "bug"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 20,
+      "def": 55,
+      "spa": 25,
+      "spd": 25,
+      "spe": 30
+    },
+    "learnset": [
+      {
+        "move": "harden",
+        "level": 1
+      }
+    ]
+  },
+  "12": {
+    "id": 12,
+    "name": "butterfree",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 45,
+      "def": 50,
+      "spa": 90,
+      "spd": 80,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "gust",
+        "level": 28
+      },
+      {
+        "move": "whirlwind",
+        "level": 23
+      },
+      {
+        "move": "supersonic",
+        "level": 18
+      },
+      {
+        "move": "psybeam",
+        "level": 34
+      },
+      {
+        "move": "poison-powder",
+        "level": 13
+      },
+      {
+        "move": "stun-spore",
+        "level": 14
+      },
+      {
+        "move": "sleep-powder",
+        "level": 15
+      },
+      {
+        "move": "confusion",
+        "level": 1
+      },
+      {
+        "move": "safeguard",
+        "level": 40
+      },
+      {
+        "move": "silver-wind",
+        "level": 47
+      }
+    ]
+  },
+  "13": {
+    "id": 13,
+    "name": "weedle",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 35,
+      "def": 30,
+      "spa": 20,
+      "spd": 20,
+      "spe": 50
+    },
+    "learnset": [
+      {
+        "move": "poison-sting",
+        "level": 1
+      },
+      {
+        "move": "string-shot",
+        "level": 1
+      }
+    ]
+  },
+  "14": {
+    "id": 14,
+    "name": "kakuna",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 25,
+      "def": 50,
+      "spa": 25,
+      "spd": 25,
+      "spe": 35
+    },
+    "learnset": [
+      {
+        "move": "harden",
+        "level": 1
+      }
+    ]
+  },
+  "15": {
+    "id": 15,
+    "name": "beedrill",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 40,
+      "spa": 45,
+      "spd": 80,
+      "spe": 75
+    },
+    "learnset": [
+      {
+        "move": "fury-attack",
+        "level": 1
+      },
+      {
+        "move": "twineedle",
+        "level": 20
+      },
+      {
+        "move": "pin-missile",
+        "level": 35
+      },
+      {
+        "move": "agility",
+        "level": 40
+      },
+      {
+        "move": "rage",
+        "level": 25
+      },
+      {
+        "move": "focus-energy",
+        "level": 15
+      },
+      {
+        "move": "pursuit",
+        "level": 30
+      },
+      {
+        "move": "endeavor",
+        "level": 45
+      }
+    ]
+  },
+  "16": {
+    "id": 16,
+    "name": "pidgey",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 40,
+      "spa": 35,
+      "spd": 35,
+      "spe": 56
+    },
+    "learnset": [
+      {
+        "move": "gust",
+        "level": 9
+      },
+      {
+        "move": "wing-attack",
+        "level": 25
+      },
+      {
+        "move": "whirlwind",
+        "level": 19
+      },
+      {
+        "move": "sand-attack",
+        "level": 5
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 39
+      },
+      {
+        "move": "quick-attack",
+        "level": 13
+      },
+      {
+        "move": "mirror-move",
+        "level": 47
+      },
+      {
+        "move": "feather-dance",
+        "level": 31
+      }
+    ]
+  },
+  "17": {
+    "id": 17,
+    "name": "pidgeotto",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 63,
+      "atk": 60,
+      "def": 55,
+      "spa": 50,
+      "spd": 50,
+      "spe": 71
+    },
+    "learnset": [
+      {
+        "move": "gust",
+        "level": 1
+      },
+      {
+        "move": "wing-attack",
+        "level": 27
+      },
+      {
+        "move": "whirlwind",
+        "level": 20
+      },
+      {
+        "move": "sand-attack",
+        "level": 1
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 43
+      },
+      {
+        "move": "quick-attack",
+        "level": 13
+      },
+      {
+        "move": "mirror-move",
+        "level": 52
+      },
+      {
+        "move": "feather-dance",
+        "level": 34
+      }
+    ]
+  },
+  "18": {
+    "id": 18,
+    "name": "pidgeot",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 83,
+      "atk": 80,
+      "def": 75,
+      "spa": 70,
+      "spd": 70,
+      "spe": 101
+    },
+    "learnset": [
+      {
+        "move": "gust",
+        "level": 1
+      },
+      {
+        "move": "wing-attack",
+        "level": 27
+      },
+      {
+        "move": "whirlwind",
+        "level": 20
+      },
+      {
+        "move": "sand-attack",
+        "level": 1
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 48
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      },
+      {
+        "move": "mirror-move",
+        "level": 62
+      },
+      {
+        "move": "feather-dance",
+        "level": 34
+      }
+    ]
+  },
+  "19": {
+    "id": 19,
+    "name": "rattata",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 30,
+      "atk": 56,
+      "def": 35,
+      "spa": 25,
+      "spd": 35,
+      "spe": 72
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "quick-attack",
+        "level": 7
+      },
+      {
+        "move": "focus-energy",
+        "level": 20
+      },
+      {
+        "move": "hyper-fang",
+        "level": 13
+      },
+      {
+        "move": "super-fang",
+        "level": 34
+      },
+      {
+        "move": "pursuit",
+        "level": 27
+      },
+      {
+        "move": "endeavor",
+        "level": 41
+      }
+    ]
+  },
+  "20": {
+    "id": 20,
+    "name": "raticate",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 81,
+      "def": 60,
+      "spa": 50,
+      "spd": 70,
+      "spe": 97
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      },
+      {
+        "move": "hyper-fang",
+        "level": 13
+      },
+      {
+        "move": "super-fang",
+        "level": 40
+      },
+      {
+        "move": "scary-face",
+        "level": 20
+      },
+      {
+        "move": "pursuit",
+        "level": 30
+      },
+      {
+        "move": "endeavor",
+        "level": 50
+      }
+    ]
+  },
+  "21": {
+    "id": 21,
+    "name": "spearow",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 60,
+      "def": 30,
+      "spa": 31,
+      "spd": 31,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "fury-attack",
+        "level": 13
+      },
+      {
+        "move": "leer",
+        "level": 7
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "drill-peck",
+        "level": 37
+      },
+      {
+        "move": "agility",
+        "level": 43
+      },
+      {
+        "move": "mirror-move",
+        "level": 31
+      },
+      {
+        "move": "pursuit",
+        "level": 19
+      },
+      {
+        "move": "aerial-ace",
+        "level": 25
+      }
+    ]
+  },
+  "22": {
+    "id": 22,
+    "name": "fearow",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 65,
+      "spa": 61,
+      "spd": 61,
+      "spe": 100
+    },
+    "learnset": [
+      {
+        "move": "fury-attack",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "drill-peck",
+        "level": 40
+      },
+      {
+        "move": "agility",
+        "level": 47
+      },
+      {
+        "move": "mirror-move",
+        "level": 32
+      },
+      {
+        "move": "pursuit",
+        "level": 26
+      }
+    ]
+  },
+  "23": {
+    "id": 23,
+    "name": "ekans",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 35,
+      "atk": 60,
+      "def": 44,
+      "spa": 40,
+      "spd": 54,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "wrap",
+        "level": 1
+      },
+      {
+        "move": "poison-sting",
+        "level": 8
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 13
+      },
+      {
+        "move": "acid",
+        "level": 32
+      },
+      {
+        "move": "screech",
+        "level": 25
+      },
+      {
+        "move": "haze",
+        "level": 44
+      },
+      {
+        "move": "glare",
+        "level": 20
+      },
+      {
+        "move": "stockpile",
+        "level": 37
+      },
+      {
+        "move": "spit-up",
+        "level": 37
+      },
+      {
+        "move": "swallow",
+        "level": 37
+      }
+    ]
+  },
+  "24": {
+    "id": 24,
+    "name": "arbok",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 95,
+      "def": 69,
+      "spa": 65,
+      "spd": 79,
+      "spe": 80
+    },
+    "learnset": [
+      {
+        "move": "wrap",
+        "level": 1
+      },
+      {
+        "move": "poison-sting",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 1
+      },
+      {
+        "move": "acid",
+        "level": 38
+      },
+      {
+        "move": "screech",
+        "level": 28
+      },
+      {
+        "move": "haze",
+        "level": 56
+      },
+      {
+        "move": "glare",
+        "level": 20
+      },
+      {
+        "move": "stockpile",
+        "level": 46
+      },
+      {
+        "move": "spit-up",
+        "level": 46
+      },
+      {
+        "move": "swallow",
+        "level": 46
+      }
+    ]
+  },
+  "25": {
+    "id": 25,
+    "name": "pikachu",
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 35,
+      "atk": 55,
+      "def": 40,
+      "spa": 50,
+      "spd": 50,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "slam",
+        "level": 20
+      },
+      {
+        "move": "tail-whip",
+        "level": 6
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "thunder-shock",
+        "level": 1
+      },
+      {
+        "move": "thunderbolt",
+        "level": 26
+      },
+      {
+        "move": "thunder-wave",
+        "level": 8
+      },
+      {
+        "move": "thunder",
+        "level": 41
+      },
+      {
+        "move": "agility",
+        "level": 33
+      },
+      {
+        "move": "quick-attack",
+        "level": 11
+      },
+      {
+        "move": "double-team",
+        "level": 15
+      },
+      {
+        "move": "light-screen",
+        "level": 50
+      }
+    ]
+  },
+  "26": {
+    "id": 26,
+    "name": "raichu",
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+    },
+    "learnset": [
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "thunder-shock",
+        "level": 1
+      },
+      {
+        "move": "thunderbolt",
+        "level": 1
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      }
+    ]
+  },
+  "27": {
+    "id": 27,
+    "name": "sandshrew",
+    "types": [
+      "ground"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 75,
+      "def": 85,
+      "spa": 20,
+      "spd": 30,
+      "spe": 40
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "sand-attack",
+        "level": 11
+      },
+      {
+        "move": "poison-sting",
+        "level": 17
+      },
+      {
+        "move": "defense-curl",
+        "level": 6
+      },
+      {
+        "move": "swift",
+        "level": 30
+      },
+      {
+        "move": "fury-swipes",
+        "level": 37
+      },
+      {
+        "move": "slash",
+        "level": 23
+      },
+      {
+        "move": "sandstorm",
+        "level": 53
+      },
+      {
+        "move": "sand-tomb",
+        "level": 45
+      }
+    ]
+  },
+  "28": {
+    "id": 28,
+    "name": "sandslash",
+    "types": [
+      "ground"
+    ],
+    "stats": {
+      "hp": 75,
+      "atk": 100,
+      "def": 110,
+      "spa": 45,
+      "spd": 55,
+      "spe": 65
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "sand-attack",
+        "level": 1
+      },
+      {
+        "move": "poison-sting",
+        "level": 17
+      },
+      {
+        "move": "defense-curl",
+        "level": 1
+      },
+      {
+        "move": "swift",
+        "level": 33
+      },
+      {
+        "move": "fury-swipes",
+        "level": 42
+      },
+      {
+        "move": "slash",
+        "level": 24
+      },
+      {
+        "move": "sandstorm",
+        "level": 62
+      },
+      {
+        "move": "sand-tomb",
+        "level": 52
+      }
+    ]
+  },
+  "29": {
+    "id": 29,
+    "name": "nidoran-f",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 47,
+      "def": 52,
+      "spa": 40,
+      "spd": 40,
+      "spe": 41
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "double-kick",
+        "level": 12
+      },
+      {
+        "move": "tail-whip",
+        "level": 8
+      },
+      {
+        "move": "poison-sting",
+        "level": 17
+      },
+      {
+        "move": "bite",
+        "level": 20
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "fury-swipes",
+        "level": 30
+      },
+      {
+        "move": "crunch",
+        "level": 47
+      },
+      {
+        "move": "flatter",
+        "level": 38
+      },
+      {
+        "move": "helping-hand",
+        "level": 23
+      }
+    ]
+  },
+  "30": {
+    "id": 30,
+    "name": "nidorina",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 70,
+      "atk": 62,
+      "def": 67,
+      "spa": 55,
+      "spd": 55,
+      "spe": 56
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "double-kick",
+        "level": 12
+      },
+      {
+        "move": "tail-whip",
+        "level": 8
+      },
+      {
+        "move": "poison-sting",
+        "level": 18
+      },
+      {
+        "move": "bite",
+        "level": 22
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "fury-swipes",
+        "level": 34
+      },
+      {
+        "move": "crunch",
+        "level": 53
+      },
+      {
+        "move": "flatter",
+        "level": 43
+      },
+      {
+        "move": "helping-hand",
+        "level": 26
+      }
+    ]
+  },
+  "31": {
+    "id": 31,
+    "name": "nidoqueen",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 92,
+      "def": 87,
+      "spa": 75,
+      "spd": 85,
+      "spe": 76
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "double-kick",
+        "level": 1
+      },
+      {
+        "move": "body-slam",
+        "level": 22
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "poison-sting",
+        "level": 1
+      },
+      {
+        "move": "superpower",
+        "level": 43
+      }
+    ]
+  },
+  "32": {
+    "id": 32,
+    "name": "nidoran-m",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 46,
+      "atk": 57,
+      "def": 40,
+      "spa": 40,
+      "spd": 40,
+      "spe": 50
+    },
+    "learnset": [
+      {
+        "move": "double-kick",
+        "level": 12
+      },
+      {
+        "move": "horn-attack",
+        "level": 20
+      },
+      {
+        "move": "fury-attack",
+        "level": 30
+      },
+      {
+        "move": "horn-drill",
+        "level": 47
+      },
+      {
+        "move": "poison-sting",
+        "level": 17
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "focus-energy",
+        "level": 8
+      },
+      {
+        "move": "flatter",
+        "level": 38
+      },
+      {
+        "move": "helping-hand",
+        "level": 23
+      }
+    ]
+  },
+  "33": {
+    "id": 33,
+    "name": "nidorino",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 61,
+      "atk": 72,
+      "def": 57,
+      "spa": 55,
+      "spd": 55,
+      "spe": 65
+    },
+    "learnset": [
+      {
+        "move": "double-kick",
+        "level": 12
+      },
+      {
+        "move": "horn-attack",
+        "level": 22
+      },
+      {
+        "move": "fury-attack",
+        "level": 34
+      },
+      {
+        "move": "horn-drill",
+        "level": 53
+      },
+      {
+        "move": "poison-sting",
+        "level": 18
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "focus-energy",
+        "level": 8
+      },
+      {
+        "move": "flatter",
+        "level": 43
+      },
+      {
+        "move": "helping-hand",
+        "level": 26
+      }
+    ]
+  },
+  "34": {
+    "id": 34,
+    "name": "nidoking",
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "stats": {
+      "hp": 81,
+      "atk": 102,
+      "def": 77,
+      "spa": 85,
+      "spd": 75,
+      "spe": 85
+    },
+    "learnset": [
+      {
+        "move": "double-kick",
+        "level": 1
+      },
+      {
+        "move": "thrash",
+        "level": 22
+      },
+      {
+        "move": "poison-sting",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "focus-energy",
+        "level": 1
+      },
+      {
+        "move": "megahorn",
+        "level": 43
+      }
+    ]
+  },
+  "35": {
+    "id": 35,
+    "name": "clefairy",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 70,
+      "atk": 45,
+      "def": 48,
+      "spa": 60,
+      "spd": 65,
+      "spe": 35
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "double-slap",
+        "level": 13
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "sing",
+        "level": 9
+      },
+      {
+        "move": "minimize",
+        "level": 21
+      },
+      {
+        "move": "defense-curl",
+        "level": 25
+      },
+      {
+        "move": "light-screen",
+        "level": 41
+      },
+      {
+        "move": "metronome",
+        "level": 29
+      },
+      {
+        "move": "encore",
+        "level": 5
+      },
+      {
+        "move": "moonlight",
+        "level": 37
+      },
+      {
+        "move": "follow-me",
+        "level": 17
+      },
+      {
+        "move": "meteor-mash",
+        "level": 45
+      },
+      {
+        "move": "cosmic-power",
+        "level": 33
+      }
+    ]
+  },
+  "36": {
+    "id": 36,
+    "name": "clefable",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 95,
+      "atk": 70,
+      "def": 73,
+      "spa": 95,
+      "spd": 90,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "double-slap",
+        "level": 1
+      },
+      {
+        "move": "sing",
+        "level": 1
+      },
+      {
+        "move": "minimize",
+        "level": 1
+      },
+      {
+        "move": "metronome",
+        "level": 1
+      }
+    ]
+  },
+  "37": {
+    "id": 37,
+    "name": "vulpix",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 38,
+      "atk": 41,
+      "def": 40,
+      "spa": 50,
+      "spd": 65,
+      "spe": 65
+    },
+    "learnset": [
+      {
+        "move": "tail-whip",
+        "level": 5
+      },
+      {
+        "move": "roar",
+        "level": 9
+      },
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "flamethrower",
+        "level": 29
+      },
+      {
+        "move": "fire-spin",
+        "level": 41
+      },
+      {
+        "move": "quick-attack",
+        "level": 13
+      },
+      {
+        "move": "confuse-ray",
+        "level": 21
+      },
+      {
+        "move": "safeguard",
+        "level": 33
+      },
+      {
+        "move": "will-o-wisp",
+        "level": 17
+      },
+      {
+        "move": "imprison",
+        "level": 25
+      },
+      {
+        "move": "grudge",
+        "level": 37
+      }
+    ]
+  },
+  "38": {
+    "id": 38,
+    "name": "ninetales",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 73,
+      "atk": 76,
+      "def": 75,
+      "spa": 81,
+      "spd": 100,
+      "spe": 100
+    },
+    "learnset": [
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "fire-spin",
+        "level": 45
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      },
+      {
+        "move": "confuse-ray",
+        "level": 1
+      },
+      {
+        "move": "safeguard",
+        "level": 1
+      }
+    ]
+  },
+  "39": {
+    "id": 39,
+    "name": "jigglypuff",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 115,
+      "atk": 45,
+      "def": 20,
+      "spa": 45,
+      "spd": 25,
+      "spe": 20
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 9
+      },
+      {
+        "move": "double-slap",
+        "level": 24
+      },
+      {
+        "move": "body-slam",
+        "level": 34
+      },
+      {
+        "move": "double-edge",
+        "level": 49
+      },
+      {
+        "move": "sing",
+        "level": 1
+      },
+      {
+        "move": "disable",
+        "level": 14
+      },
+      {
+        "move": "mimic",
+        "level": 39
+      },
+      {
+        "move": "defense-curl",
+        "level": 4
+      },
+      {
+        "move": "rest",
+        "level": 29
+      },
+      {
+        "move": "rollout",
+        "level": 19
+      },
+      {
+        "move": "hyper-voice",
+        "level": 44
+      }
+    ]
+  },
+  "40": {
+    "id": 40,
+    "name": "wigglytuff",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 140,
+      "atk": 70,
+      "def": 45,
+      "spa": 85,
+      "spd": 50,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "double-slap",
+        "level": 1
+      },
+      {
+        "move": "sing",
+        "level": 1
+      },
+      {
+        "move": "disable",
+        "level": 1
+      },
+      {
+        "move": "defense-curl",
+        "level": 1
+      }
+    ]
+  },
+  "41": {
+    "id": 41,
+    "name": "zubat",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 35,
+      "spa": 30,
+      "spd": 40,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "wing-attack",
+        "level": 21
+      },
+      {
+        "move": "bite",
+        "level": 16
+      },
+      {
+        "move": "supersonic",
+        "level": 11
+      },
+      {
+        "move": "confuse-ray",
+        "level": 26
+      },
+      {
+        "move": "haze",
+        "level": 46
+      },
+      {
+        "move": "leech-life",
+        "level": 1
+      },
+      {
+        "move": "mean-look",
+        "level": 36
+      },
+      {
+        "move": "poison-fang",
+        "level": 41
+      },
+      {
+        "move": "astonish",
+        "level": 6
+      },
+      {
+        "move": "air-cutter",
+        "level": 31
+      }
+    ]
+  },
+  "42": {
+    "id": 42,
+    "name": "golbat",
+    "types": [
+      "poison",
+      "flying"
+    ],
+    "stats": {
+      "hp": 75,
+      "atk": 80,
+      "def": 70,
+      "spa": 65,
+      "spd": 75,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "wing-attack",
+        "level": 21
+      },
+      {
+        "move": "bite",
+        "level": 16
+      },
+      {
+        "move": "supersonic",
+        "level": 1
+      },
+      {
+        "move": "screech",
+        "level": 1
+      },
+      {
+        "move": "confuse-ray",
+        "level": 28
+      },
+      {
+        "move": "haze",
+        "level": 56
+      },
+      {
+        "move": "leech-life",
+        "level": 1
+      },
+      {
+        "move": "mean-look",
+        "level": 42
+      },
+      {
+        "move": "poison-fang",
+        "level": 49
+      },
+      {
+        "move": "astonish",
+        "level": 1
+      },
+      {
+        "move": "air-cutter",
+        "level": 35
+      }
+    ]
+  },
+  "43": {
+    "id": 43,
+    "name": "oddish",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 50,
+      "def": 55,
+      "spa": 75,
+      "spd": 65,
+      "spe": 30
+    },
+    "learnset": [
+      {
+        "move": "acid",
+        "level": 23
+      },
+      {
+        "move": "absorb",
+        "level": 1
+      },
+      {
+        "move": "poison-powder",
+        "level": 14
+      },
+      {
+        "move": "stun-spore",
+        "level": 16
+      },
+      {
+        "move": "sleep-powder",
+        "level": 18
+      },
+      {
+        "move": "petal-dance",
+        "level": 39
+      },
+      {
+        "move": "sweet-scent",
+        "level": 7
+      },
+      {
+        "move": "moonlight",
+        "level": 32
+      }
+    ]
+  },
+  "44": {
+    "id": 44,
+    "name": "gloom",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 70,
+      "spa": 85,
+      "spd": 75,
+      "spe": 40
+    },
+    "learnset": [
+      {
+        "move": "acid",
+        "level": 24
+      },
+      {
+        "move": "absorb",
+        "level": 1
+      },
+      {
+        "move": "poison-powder",
+        "level": 1
+      },
+      {
+        "move": "stun-spore",
+        "level": 16
+      },
+      {
+        "move": "sleep-powder",
+        "level": 18
+      },
+      {
+        "move": "petal-dance",
+        "level": 44
+      },
+      {
+        "move": "sweet-scent",
+        "level": 1
+      },
+      {
+        "move": "moonlight",
+        "level": 35
+      }
+    ]
+  },
+  "45": {
+    "id": 45,
+    "name": "vileplume",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 75,
+      "atk": 80,
+      "def": 85,
+      "spa": 110,
+      "spd": 90,
+      "spe": 50
+    },
+    "learnset": [
+      {
+        "move": "absorb",
+        "level": 1
+      },
+      {
+        "move": "mega-drain",
+        "level": 1
+      },
+      {
+        "move": "stun-spore",
+        "level": 1
+      },
+      {
+        "move": "petal-dance",
+        "level": 44
+      },
+      {
+        "move": "aromatherapy",
+        "level": 1
+      }
+    ]
+  },
+  "46": {
+    "id": 46,
+    "name": "paras",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "stats": {
+      "hp": 35,
+      "atk": 70,
+      "def": 55,
+      "spa": 45,
+      "spd": 55,
+      "spe": 25
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "growth",
+        "level": 37
+      },
+      {
+        "move": "poison-powder",
+        "level": 13
+      },
+      {
+        "move": "stun-spore",
+        "level": 7
+      },
+      {
+        "move": "leech-life",
+        "level": 19
+      },
+      {
+        "move": "spore",
+        "level": 25
+      },
+      {
+        "move": "slash",
+        "level": 31
+      },
+      {
+        "move": "giga-drain",
+        "level": 43
+      },
+      {
+        "move": "aromatherapy",
+        "level": 49
+      }
+    ]
+  },
+  "47": {
+    "id": 47,
+    "name": "parasect",
+    "types": [
+      "bug",
+      "grass"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 95,
+      "def": 80,
+      "spa": 60,
+      "spd": 80,
+      "spe": 30
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "growth",
+        "level": 43
+      },
+      {
+        "move": "poison-powder",
+        "level": 1
+      },
+      {
+        "move": "stun-spore",
+        "level": 1
+      },
+      {
+        "move": "leech-life",
+        "level": 19
+      },
+      {
+        "move": "spore",
+        "level": 27
+      },
+      {
+        "move": "slash",
+        "level": 35
+      },
+      {
+        "move": "giga-drain",
+        "level": 51
+      },
+      {
+        "move": "aromatherapy",
+        "level": 59
+      }
+    ]
+  },
+  "48": {
+    "id": 48,
+    "name": "venonat",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 55,
+      "def": 50,
+      "spa": 40,
+      "spd": 55,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 9
+      },
+      {
+        "move": "disable",
+        "level": 1
+      },
+      {
+        "move": "psybeam",
+        "level": 33
+      },
+      {
+        "move": "poison-powder",
+        "level": 20
+      },
+      {
+        "move": "stun-spore",
+        "level": 28
+      },
+      {
+        "move": "sleep-powder",
+        "level": 36
+      },
+      {
+        "move": "confusion",
+        "level": 17
+      },
+      {
+        "move": "psychic",
+        "level": 41
+      },
+      {
+        "move": "leech-life",
+        "level": 25
+      },
+      {
+        "move": "foresight",
+        "level": 1
+      }
+    ]
+  },
+  "49": {
+    "id": 49,
+    "name": "venomoth",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "stats": {
+      "hp": 70,
+      "atk": 65,
+      "def": 60,
+      "spa": 90,
+      "spd": 75,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "gust",
+        "level": 31
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 1
+      },
+      {
+        "move": "disable",
+        "level": 1
+      },
+      {
+        "move": "psybeam",
+        "level": 36
+      },
+      {
+        "move": "poison-powder",
+        "level": 20
+      },
+      {
+        "move": "stun-spore",
+        "level": 28
+      },
+      {
+        "move": "sleep-powder",
+        "level": 42
+      },
+      {
+        "move": "confusion",
+        "level": 17
+      },
+      {
+        "move": "psychic",
+        "level": 52
+      },
+      {
+        "move": "leech-life",
+        "level": 25
+      },
+      {
+        "move": "foresight",
+        "level": 1
+      },
+      {
+        "move": "silver-wind",
+        "level": 1
+      }
+    ]
+  },
+  "50": {
+    "id": 50,
+    "name": "diglett",
+    "types": [
+      "ground"
+    ],
+    "stats": {
+      "hp": 10,
+      "atk": 55,
+      "def": 25,
+      "spa": 35,
+      "spd": 45,
+      "spe": 95
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "sand-attack",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 5
+      },
+      {
+        "move": "earthquake",
+        "level": 41
+      },
+      {
+        "move": "fissure",
+        "level": 49
+      },
+      {
+        "move": "dig",
+        "level": 17
+      },
+      {
+        "move": "fury-swipes",
+        "level": 21
+      },
+      {
+        "move": "slash",
+        "level": 33
+      },
+      {
+        "move": "mud-slap",
+        "level": 25
+      },
+      {
+        "move": "magnitude",
+        "level": 9
+      }
+    ]
+  },
+  "51": {
+    "id": 51,
+    "name": "dugtrio",
+    "types": [
+      "ground"
+    ],
+    "stats": {
+      "hp": 35,
+      "atk": 100,
+      "def": 50,
+      "spa": 50,
+      "spd": 70,
+      "spe": 120
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "sand-attack",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "earthquake",
+        "level": 51
+      },
+      {
+        "move": "fissure",
+        "level": 64
+      },
+      {
+        "move": "dig",
+        "level": 17
+      },
+      {
+        "move": "fury-swipes",
+        "level": 21
+      },
+      {
+        "move": "tri-attack",
+        "level": 1
+      },
+      {
+        "move": "slash",
+        "level": 38
+      },
+      {
+        "move": "mud-slap",
+        "level": 25
+      },
+      {
+        "move": "magnitude",
+        "level": 9
+      },
+      {
+        "move": "sand-tomb",
+        "level": 26
+      }
+    ]
+  },
+  "52": {
+    "id": 52,
+    "name": "meowth",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 35,
+      "spa": 40,
+      "spd": 40,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "pay-day",
+        "level": 18
+      },
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 10
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "screech",
+        "level": 31
+      },
+      {
+        "move": "fury-swipes",
+        "level": 36
+      },
+      {
+        "move": "slash",
+        "level": 40
+      },
+      {
+        "move": "feint-attack",
+        "level": 25
+      },
+      {
+        "move": "swagger",
+        "level": 45
+      },
+      {
+        "move": "fake-out",
+        "level": 43
+      }
+    ]
+  },
+  "53": {
+    "id": 53,
+    "name": "persian",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 70,
+      "def": 60,
+      "spa": 65,
+      "spd": 65,
+      "spe": 115
+    },
+    "learnset": [
+      {
+        "move": "pay-day",
+        "level": 18
+      },
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "screech",
+        "level": 34
+      },
+      {
+        "move": "fury-swipes",
+        "level": 42
+      },
+      {
+        "move": "slash",
+        "level": 49
+      },
+      {
+        "move": "feint-attack",
+        "level": 25
+      },
+      {
+        "move": "swagger",
+        "level": 61
+      },
+      {
+        "move": "fake-out",
+        "level": 55
+      }
+    ]
+  },
+  "54": {
+    "id": 54,
+    "name": "psyduck",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 52,
+      "def": 48,
+      "spa": 65,
+      "spd": 50,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 5
+      },
+      {
+        "move": "disable",
+        "level": 10
+      },
+      {
+        "move": "hydro-pump",
+        "level": 50
+      },
+      {
+        "move": "confusion",
+        "level": 16
+      },
+      {
+        "move": "screech",
+        "level": 23
+      },
+      {
+        "move": "fury-swipes",
+        "level": 40
+      },
+      {
+        "move": "psych-up",
+        "level": 31
+      },
+      {
+        "move": "water-sport",
+        "level": 1
+      }
+    ]
+  },
+  "55": {
+    "id": 55,
+    "name": "golduck",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 78,
+      "spa": 95,
+      "spd": 80,
+      "spe": 85
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "disable",
+        "level": 1
+      },
+      {
+        "move": "hydro-pump",
+        "level": 58
+      },
+      {
+        "move": "confusion",
+        "level": 16
+      },
+      {
+        "move": "screech",
+        "level": 23
+      },
+      {
+        "move": "fury-swipes",
+        "level": 44
+      },
+      {
+        "move": "psych-up",
+        "level": 31
+      },
+      {
+        "move": "water-sport",
+        "level": 1
+      }
+    ]
+  },
+  "56": {
+    "id": 56,
+    "name": "mankey",
+    "types": [
+      "fighting"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 80,
+      "def": 35,
+      "spa": 35,
+      "spd": 45,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "karate-chop",
+        "level": 11
+      },
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "thrash",
+        "level": 46
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "low-kick",
+        "level": 6
+      },
+      {
+        "move": "seismic-toss",
+        "level": 26
+      },
+      {
+        "move": "screech",
+        "level": 41
+      },
+      {
+        "move": "focus-energy",
+        "level": 21
+      },
+      {
+        "move": "fury-swipes",
+        "level": 16
+      },
+      {
+        "move": "swagger",
+        "level": 36
+      },
+      {
+        "move": "cross-chop",
+        "level": 31
+      }
+    ]
+  },
+  "57": {
+    "id": 57,
+    "name": "primeape",
+    "types": [
+      "fighting"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 105,
+      "def": 60,
+      "spa": 60,
+      "spd": 70,
+      "spe": 95
+    },
+    "learnset": [
+      {
+        "move": "karate-chop",
+        "level": 11
+      },
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "thrash",
+        "level": 62
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "low-kick",
+        "level": 1
+      },
+      {
+        "move": "seismic-toss",
+        "level": 26
+      },
+      {
+        "move": "rage",
+        "level": 1
+      },
+      {
+        "move": "screech",
+        "level": 53
+      },
+      {
+        "move": "focus-energy",
+        "level": 21
+      },
+      {
+        "move": "fury-swipes",
+        "level": 16
+      },
+      {
+        "move": "swagger",
+        "level": 44
+      },
+      {
+        "move": "cross-chop",
+        "level": 35
+      }
+    ]
+  },
+  "58": {
+    "id": 58,
+    "name": "growlithe",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 70,
+      "def": 45,
+      "spa": 70,
+      "spd": 50,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "take-down",
+        "level": 25
+      },
+      {
+        "move": "leer",
+        "level": 13
+      },
+      {
+        "move": "bite",
+        "level": 1
+      },
+      {
+        "move": "roar",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 7
+      },
+      {
+        "move": "flamethrower",
+        "level": 49
+      },
+      {
+        "move": "agility",
+        "level": 43
+      },
+      {
+        "move": "flame-wheel",
+        "level": 31
+      },
+      {
+        "move": "helping-hand",
+        "level": 37
+      },
+      {
+        "move": "odor-sleuth",
+        "level": 19
+      }
+    ]
+  },
+  "59": {
+    "id": 59,
+    "name": "arcanine",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 110,
+      "def": 80,
+      "spa": 100,
+      "spd": 80,
+      "spe": 95
+    },
+    "learnset": [
+      {
+        "move": "bite",
+        "level": 1
+      },
+      {
+        "move": "roar",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "extreme-speed",
+        "level": 49
+      },
+      {
+        "move": "odor-sleuth",
+        "level": 1
+      }
+    ]
+  },
+  "60": {
+    "id": 60,
+    "name": "poliwag",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 50,
+      "def": 40,
+      "spa": 40,
+      "spd": 40,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "double-slap",
+        "level": 19
+      },
+      {
+        "move": "body-slam",
+        "level": 31
+      },
+      {
+        "move": "water-gun",
+        "level": 13
+      },
+      {
+        "move": "hydro-pump",
+        "level": 43
+      },
+      {
+        "move": "hypnosis",
+        "level": 7
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "belly-drum",
+        "level": 37
+      },
+      {
+        "move": "rain-dance",
+        "level": 25
+      }
+    ]
+  },
+  "61": {
+    "id": 61,
+    "name": "poliwhirl",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 65,
+      "spa": 50,
+      "spd": 50,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "double-slap",
+        "level": 19
+      },
+      {
+        "move": "body-slam",
+        "level": 35
+      },
+      {
+        "move": "water-gun",
+        "level": 1
+      },
+      {
+        "move": "hydro-pump",
+        "level": 51
+      },
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "belly-drum",
+        "level": 43
+      },
+      {
+        "move": "rain-dance",
+        "level": 27
+      }
+    ]
+  },
+  "62": {
+    "id": 62,
+    "name": "poliwrath",
+    "types": [
+      "water",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 95,
+      "def": 95,
+      "spa": 70,
+      "spd": 90,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "double-slap",
+        "level": 1
+      },
+      {
+        "move": "water-gun",
+        "level": 1
+      },
+      {
+        "move": "submission",
+        "level": 1
+      },
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "mind-reader",
+        "level": 51
+      }
+    ]
+  },
+  "63": {
+    "id": 63,
+    "name": "abra",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 25,
+      "atk": 20,
+      "def": 15,
+      "spa": 105,
+      "spd": 55,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "teleport",
+        "level": 1
+      }
+    ]
+  },
+  "64": {
+    "id": 64,
+    "name": "kadabra",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 35,
+      "def": 30,
+      "spa": 120,
+      "spd": 70,
+      "spe": 105
+    },
+    "learnset": [
+      {
+        "move": "disable",
+        "level": 18
+      },
+      {
+        "move": "psybeam",
+        "level": 21
+      },
+      {
+        "move": "confusion",
+        "level": 1
+      },
+      {
+        "move": "psychic",
+        "level": 36
+      },
+      {
+        "move": "teleport",
+        "level": 1
+      },
+      {
+        "move": "recover",
+        "level": 25
+      },
+      {
+        "move": "reflect",
+        "level": 23
+      },
+      {
+        "move": "kinesis",
+        "level": 1
+      },
+      {
+        "move": "future-sight",
+        "level": 30
+      },
+      {
+        "move": "trick",
+        "level": 43
+      },
+      {
+        "move": "role-play",
+        "level": 33
+      }
+    ]
+  },
+  "65": {
+    "id": 65,
+    "name": "alakazam",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 50,
+      "def": 45,
+      "spa": 135,
+      "spd": 95,
+      "spe": 120
+    },
+    "learnset": [
+      {
+        "move": "disable",
+        "level": 18
+      },
+      {
+        "move": "psybeam",
+        "level": 21
+      },
+      {
+        "move": "confusion",
+        "level": 1
+      },
+      {
+        "move": "psychic",
+        "level": 36
+      },
+      {
+        "move": "teleport",
+        "level": 1
+      },
+      {
+        "move": "recover",
+        "level": 25
+      },
+      {
+        "move": "reflect",
+        "level": 23
+      },
+      {
+        "move": "kinesis",
+        "level": 1
+      },
+      {
+        "move": "future-sight",
+        "level": 30
+      },
+      {
+        "move": "trick",
+        "level": 43
+      },
+      {
+        "move": "calm-mind",
+        "level": 33
+      }
+    ]
+  },
+  "66": {
+    "id": 66,
+    "name": "machop",
+    "types": [
+      "fighting"
+    ],
+    "stats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 50,
+      "spa": 35,
+      "spd": 35,
+      "spe": 35
+    },
+    "learnset": [
+      {
+        "move": "karate-chop",
+        "level": 13
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "submission",
+        "level": 37
+      },
+      {
+        "move": "low-kick",
+        "level": 1
+      },
+      {
+        "move": "seismic-toss",
+        "level": 19
+      },
+      {
+        "move": "focus-energy",
+        "level": 7
+      },
+      {
+        "move": "scary-face",
+        "level": 43
+      },
+      {
+        "move": "foresight",
+        "level": 22
+      },
+      {
+        "move": "dynamic-punch",
+        "level": 49
+      },
+      {
+        "move": "vital-throw",
+        "level": 31
+      },
+      {
+        "move": "cross-chop",
+        "level": 40
+      },
+      {
+        "move": "revenge",
+        "level": 25
+      }
+    ]
+  },
+  "67": {
+    "id": 67,
+    "name": "machoke",
+    "types": [
+      "fighting"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 70,
+      "spa": 50,
+      "spd": 60,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "karate-chop",
+        "level": 13
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "submission",
+        "level": 41
+      },
+      {
+        "move": "low-kick",
+        "level": 1
+      },
+      {
+        "move": "seismic-toss",
+        "level": 19
+      },
+      {
+        "move": "focus-energy",
+        "level": 1
+      },
+      {
+        "move": "scary-face",
+        "level": 51
+      },
+      {
+        "move": "foresight",
+        "level": 22
+      },
+      {
+        "move": "dynamic-punch",
+        "level": 59
+      },
+      {
+        "move": "vital-throw",
+        "level": 33
+      },
+      {
+        "move": "cross-chop",
+        "level": 46
+      },
+      {
+        "move": "revenge",
+        "level": 25
+      }
+    ]
+  },
+  "68": {
+    "id": 68,
+    "name": "machamp",
+    "types": [
+      "fighting"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 130,
+      "def": 80,
+      "spa": 65,
+      "spd": 85,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "karate-chop",
+        "level": 13
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "submission",
+        "level": 41
+      },
+      {
+        "move": "low-kick",
+        "level": 1
+      },
+      {
+        "move": "seismic-toss",
+        "level": 19
+      },
+      {
+        "move": "focus-energy",
+        "level": 1
+      },
+      {
+        "move": "scary-face",
+        "level": 51
+      },
+      {
+        "move": "foresight",
+        "level": 22
+      },
+      {
+        "move": "dynamic-punch",
+        "level": 59
+      },
+      {
+        "move": "vital-throw",
+        "level": 33
+      },
+      {
+        "move": "cross-chop",
+        "level": 46
+      },
+      {
+        "move": "revenge",
+        "level": 25
+      }
+    ]
+  },
+  "69": {
+    "id": 69,
+    "name": "bellsprout",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 75,
+      "def": 35,
+      "spa": 70,
+      "spd": 30,
+      "spe": 40
+    },
+    "learnset": [
+      {
+        "move": "slam",
+        "level": 45
+      },
+      {
+        "move": "vine-whip",
+        "level": 1
+      },
+      {
+        "move": "wrap",
+        "level": 11
+      },
+      {
+        "move": "acid",
+        "level": 23
+      },
+      {
+        "move": "growth",
+        "level": 6
+      },
+      {
+        "move": "razor-leaf",
+        "level": 37
+      },
+      {
+        "move": "poison-powder",
+        "level": 17
+      },
+      {
+        "move": "stun-spore",
+        "level": 19
+      },
+      {
+        "move": "sleep-powder",
+        "level": 15
+      },
+      {
+        "move": "sweet-scent",
+        "level": 30
+      }
+    ]
+  },
+  "70": {
+    "id": 70,
+    "name": "weepinbell",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 50,
+      "spa": 85,
+      "spd": 45,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "slam",
+        "level": 54
+      },
+      {
+        "move": "vine-whip",
+        "level": 1
+      },
+      {
+        "move": "wrap",
+        "level": 1
+      },
+      {
+        "move": "acid",
+        "level": 24
+      },
+      {
+        "move": "growth",
+        "level": 1
+      },
+      {
+        "move": "razor-leaf",
+        "level": 42
+      },
+      {
+        "move": "poison-powder",
+        "level": 17
+      },
+      {
+        "move": "stun-spore",
+        "level": 19
+      },
+      {
+        "move": "sleep-powder",
+        "level": 15
+      },
+      {
+        "move": "sweet-scent",
+        "level": 33
+      }
+    ]
+  },
+  "71": {
+    "id": 71,
+    "name": "victreebel",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spa": 100,
+      "spd": 70,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "vine-whip",
+        "level": 1
+      },
+      {
+        "move": "razor-leaf",
+        "level": 1
+      },
+      {
+        "move": "sleep-powder",
+        "level": 1
+      },
+      {
+        "move": "sweet-scent",
+        "level": 1
+      },
+      {
+        "move": "stockpile",
+        "level": 1
+      },
+      {
+        "move": "spit-up",
+        "level": 1
+      },
+      {
+        "move": "swallow",
+        "level": 1
+      }
+    ]
+  },
+  "72": {
+    "id": 72,
+    "name": "tentacool",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 40,
+      "def": 35,
+      "spa": 50,
+      "spd": 100,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "wrap",
+        "level": 30
+      },
+      {
+        "move": "poison-sting",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 6
+      },
+      {
+        "move": "acid",
+        "level": 19
+      },
+      {
+        "move": "hydro-pump",
+        "level": 49
+      },
+      {
+        "move": "bubble-beam",
+        "level": 25
+      },
+      {
+        "move": "screech",
+        "level": 43
+      },
+      {
+        "move": "barrier",
+        "level": 36
+      },
+      {
+        "move": "constrict",
+        "level": 12
+      }
+    ]
+  },
+  "73": {
+    "id": 73,
+    "name": "tentacruel",
+    "types": [
+      "water",
+      "poison"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 70,
+      "def": 65,
+      "spa": 80,
+      "spd": 120,
+      "spe": 100
+    },
+    "learnset": [
+      {
+        "move": "wrap",
+        "level": 30
+      },
+      {
+        "move": "poison-sting",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 1
+      },
+      {
+        "move": "acid",
+        "level": 19
+      },
+      {
+        "move": "hydro-pump",
+        "level": 55
+      },
+      {
+        "move": "bubble-beam",
+        "level": 25
+      },
+      {
+        "move": "screech",
+        "level": 47
+      },
+      {
+        "move": "barrier",
+        "level": 38
+      },
+      {
+        "move": "constrict",
+        "level": 1
+      }
+    ]
+  },
+  "74": {
+    "id": 74,
+    "name": "geodude",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 80,
+      "def": 100,
+      "spa": 30,
+      "spd": 30,
+      "spe": 20
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "double-edge",
+        "level": 46
+      },
+      {
+        "move": "rock-throw",
+        "level": 11
+      },
+      {
+        "move": "earthquake",
+        "level": 36
+      },
+      {
+        "move": "defense-curl",
+        "level": 1
+      },
+      {
+        "move": "self-destruct",
+        "level": 21
+      },
+      {
+        "move": "explosion",
+        "level": 41
+      },
+      {
+        "move": "rollout",
+        "level": 26
+      },
+      {
+        "move": "magnitude",
+        "level": 16
+      },
+      {
+        "move": "mud-sport",
+        "level": 6
+      },
+      {
+        "move": "rock-blast",
+        "level": 31
+      }
+    ]
+  },
+  "75": {
+    "id": 75,
+    "name": "graveler",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 95,
+      "def": 115,
+      "spa": 45,
+      "spd": 45,
+      "spe": 35
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "double-edge",
+        "level": 62
+      },
+      {
+        "move": "rock-throw",
+        "level": 1
+      },
+      {
+        "move": "earthquake",
+        "level": 45
+      },
+      {
+        "move": "defense-curl",
+        "level": 1
+      },
+      {
+        "move": "self-destruct",
+        "level": 21
+      },
+      {
+        "move": "explosion",
+        "level": 53
+      },
+      {
+        "move": "rollout",
+        "level": 29
+      },
+      {
+        "move": "magnitude",
+        "level": 16
+      },
+      {
+        "move": "mud-sport",
+        "level": 1
+      },
+      {
+        "move": "rock-blast",
+        "level": 37
+      }
+    ]
+  },
+  "76": {
+    "id": 76,
+    "name": "golem",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 120,
+      "def": 130,
+      "spa": 55,
+      "spd": 65,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "double-edge",
+        "level": 62
+      },
+      {
+        "move": "rock-throw",
+        "level": 1
+      },
+      {
+        "move": "earthquake",
+        "level": 45
+      },
+      {
+        "move": "defense-curl",
+        "level": 1
+      },
+      {
+        "move": "self-destruct",
+        "level": 21
+      },
+      {
+        "move": "explosion",
+        "level": 53
+      },
+      {
+        "move": "rollout",
+        "level": 29
+      },
+      {
+        "move": "magnitude",
+        "level": 16
+      },
+      {
+        "move": "mud-sport",
+        "level": 1
+      },
+      {
+        "move": "rock-blast",
+        "level": 37
+      }
+    ]
+  },
+  "77": {
+    "id": 77,
+    "name": "ponyta",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 85,
+      "def": 55,
+      "spa": 65,
+      "spd": 65,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "stomp",
+        "level": 19
+      },
+      {
+        "move": "take-down",
+        "level": 31
+      },
+      {
+        "move": "tail-whip",
+        "level": 9
+      },
+      {
+        "move": "growl",
+        "level": 5
+      },
+      {
+        "move": "ember",
+        "level": 14
+      },
+      {
+        "move": "fire-spin",
+        "level": 25
+      },
+      {
+        "move": "agility",
+        "level": 38
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      },
+      {
+        "move": "fire-blast",
+        "level": 53
+      },
+      {
+        "move": "bounce",
+        "level": 45
+      }
+    ]
+  },
+  "78": {
+    "id": 78,
+    "name": "rapidash",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 100,
+      "def": 70,
+      "spa": 80,
+      "spd": 80,
+      "spe": 105
+    },
+    "learnset": [
+      {
+        "move": "stomp",
+        "level": 19
+      },
+      {
+        "move": "fury-attack",
+        "level": 40
+      },
+      {
+        "move": "take-down",
+        "level": 31
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "fire-spin",
+        "level": 25
+      },
+      {
+        "move": "agility",
+        "level": 38
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      },
+      {
+        "move": "fire-blast",
+        "level": 63
+      },
+      {
+        "move": "bounce",
+        "level": 50
+      }
+    ]
+  },
+  "79": {
+    "id": 79,
+    "name": "slowpoke",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 65,
+      "def": 65,
+      "spa": 40,
+      "spd": 40,
+      "spe": 15
+    },
+    "learnset": [
+      {
+        "move": "headbutt",
+        "level": 29
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 6
+      },
+      {
+        "move": "disable",
+        "level": 24
+      },
+      {
+        "move": "water-gun",
+        "level": 13
+      },
+      {
+        "move": "confusion",
+        "level": 17
+      },
+      {
+        "move": "psychic",
+        "level": 40
+      },
+      {
+        "move": "amnesia",
+        "level": 36
+      },
+      {
+        "move": "curse",
+        "level": 1
+      },
+      {
+        "move": "psych-up",
+        "level": 47
+      },
+      {
+        "move": "yawn",
+        "level": 1
+      }
+    ]
+  },
+  "80": {
+    "id": 80,
+    "name": "slowbro",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 95,
+      "atk": 75,
+      "def": 110,
+      "spa": 100,
+      "spd": 80,
+      "spe": 30
+    },
+    "learnset": [
+      {
+        "move": "headbutt",
+        "level": 29
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "disable",
+        "level": 24
+      },
+      {
+        "move": "water-gun",
+        "level": 13
+      },
+      {
+        "move": "confusion",
+        "level": 17
+      },
+      {
+        "move": "psychic",
+        "level": 44
+      },
+      {
+        "move": "withdraw",
+        "level": 37
+      },
+      {
+        "move": "amnesia",
+        "level": 36
+      },
+      {
+        "move": "curse",
+        "level": 1
+      },
+      {
+        "move": "psych-up",
+        "level": 55
+      },
+      {
+        "move": "yawn",
+        "level": 1
+      }
+    ]
+  },
+  "81": {
+    "id": 81,
+    "name": "magnemite",
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "stats": {
+      "hp": 25,
+      "atk": 35,
+      "def": 70,
+      "spa": 95,
+      "spd": 55,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 11
+      },
+      {
+        "move": "sonic-boom",
+        "level": 16
+      },
+      {
+        "move": "thunder-shock",
+        "level": 6
+      },
+      {
+        "move": "thunder-wave",
+        "level": 21
+      },
+      {
+        "move": "screech",
+        "level": 44
+      },
+      {
+        "move": "swift",
+        "level": 38
+      },
+      {
+        "move": "zap-cannon",
+        "level": 50
+      },
+      {
+        "move": "lock-on",
+        "level": 32
+      },
+      {
+        "move": "spark",
+        "level": 26
+      },
+      {
+        "move": "metal-sound",
+        "level": 1
+      }
+    ]
+  },
+  "82": {
+    "id": 82,
+    "name": "magneton",
+    "types": [
+      "electric",
+      "steel"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 60,
+      "def": 95,
+      "spa": 120,
+      "spd": 70,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 1
+      },
+      {
+        "move": "sonic-boom",
+        "level": 16
+      },
+      {
+        "move": "thunder-shock",
+        "level": 1
+      },
+      {
+        "move": "thunder-wave",
+        "level": 21
+      },
+      {
+        "move": "screech",
+        "level": 53
+      },
+      {
+        "move": "tri-attack",
+        "level": 44
+      },
+      {
+        "move": "zap-cannon",
+        "level": 62
+      },
+      {
+        "move": "lock-on",
+        "level": 35
+      },
+      {
+        "move": "spark",
+        "level": 26
+      },
+      {
+        "move": "metal-sound",
+        "level": 1
+      }
+    ]
+  },
+  "83": {
+    "id": 83,
+    "name": "farfetchd",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 52,
+      "atk": 90,
+      "def": 55,
+      "spa": 58,
+      "spd": 62,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "swords-dance",
+        "level": 31
+      },
+      {
+        "move": "sand-attack",
+        "level": 6
+      },
+      {
+        "move": "fury-attack",
+        "level": 16
+      },
+      {
+        "move": "leer",
+        "level": 11
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 36
+      },
+      {
+        "move": "slash",
+        "level": 41
+      },
+      {
+        "move": "false-swipe",
+        "level": 46
+      },
+      {
+        "move": "fury-cutter",
+        "level": 26
+      },
+      {
+        "move": "knock-off",
+        "level": 21
+      }
+    ]
+  },
+  "84": {
+    "id": 84,
+    "name": "doduo",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 35,
+      "atk": 85,
+      "def": 45,
+      "spa": 35,
+      "spd": 35,
+      "spe": 75
+    },
+    "learnset": [
+      {
+        "move": "fury-attack",
+        "level": 13
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "drill-peck",
+        "level": 37
+      },
+      {
+        "move": "agility",
+        "level": 45
+      },
+      {
+        "move": "rage",
+        "level": 25
+      },
+      {
+        "move": "tri-attack",
+        "level": 21
+      },
+      {
+        "move": "pursuit",
+        "level": 9
+      },
+      {
+        "move": "uproar",
+        "level": 33
+      }
+    ]
+  },
+  "85": {
+    "id": 85,
+    "name": "dodrio",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 110,
+      "def": 70,
+      "spa": 60,
+      "spd": 60,
+      "spe": 110
+    },
+    "learnset": [
+      {
+        "move": "fury-attack",
+        "level": 1
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "drill-peck",
+        "level": 47
+      },
+      {
+        "move": "agility",
+        "level": 60
+      },
+      {
+        "move": "rage",
+        "level": 25
+      },
+      {
+        "move": "tri-attack",
+        "level": 21
+      },
+      {
+        "move": "pursuit",
+        "level": 1
+      },
+      {
+        "move": "uproar",
+        "level": 38
+      }
+    ]
+  },
+  "86": {
+    "id": 86,
+    "name": "seel",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 45,
+      "def": 55,
+      "spa": 45,
+      "spd": 70,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "headbutt",
+        "level": 1
+      },
+      {
+        "move": "take-down",
+        "level": 37
+      },
+      {
+        "move": "growl",
+        "level": 9
+      },
+      {
+        "move": "ice-beam",
+        "level": 41
+      },
+      {
+        "move": "aurora-beam",
+        "level": 21
+      },
+      {
+        "move": "rest",
+        "level": 29
+      },
+      {
+        "move": "icy-wind",
+        "level": 17
+      },
+      {
+        "move": "safeguard",
+        "level": 49
+      }
+    ]
+  },
+  "87": {
+    "id": 87,
+    "name": "dewgong",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 70,
+      "def": 80,
+      "spa": 70,
+      "spd": 95,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "headbutt",
+        "level": 1
+      },
+      {
+        "move": "take-down",
+        "level": 42
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "ice-beam",
+        "level": 51
+      },
+      {
+        "move": "aurora-beam",
+        "level": 1
+      },
+      {
+        "move": "rest",
+        "level": 29
+      },
+      {
+        "move": "icy-wind",
+        "level": 1
+      },
+      {
+        "move": "safeguard",
+        "level": 64
+      },
+      {
+        "move": "signal-beam",
+        "level": 1
+      },
+      {
+        "move": "sheer-cold",
+        "level": 34
+      }
+    ]
+  },
+  "88": {
+    "id": 88,
+    "name": "grimer",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 50,
+      "spa": 40,
+      "spd": 50,
+      "spe": 25
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "disable",
+        "level": 8
+      },
+      {
+        "move": "screech",
+        "level": 26
+      },
+      {
+        "move": "harden",
+        "level": 4
+      },
+      {
+        "move": "minimize",
+        "level": 19
+      },
+      {
+        "move": "sludge",
+        "level": 13
+      },
+      {
+        "move": "poison-gas",
+        "level": 1
+      },
+      {
+        "move": "acid-armor",
+        "level": 34
+      },
+      {
+        "move": "sludge-bomb",
+        "level": 43
+      },
+      {
+        "move": "memento",
+        "level": 53
+      }
+    ]
+  },
+  "89": {
+    "id": 89,
+    "name": "muk",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 105,
+      "atk": 105,
+      "def": 75,
+      "spa": 65,
+      "spd": 100,
+      "spe": 50
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "disable",
+        "level": 8
+      },
+      {
+        "move": "screech",
+        "level": 26
+      },
+      {
+        "move": "harden",
+        "level": 1
+      },
+      {
+        "move": "minimize",
+        "level": 19
+      },
+      {
+        "move": "sludge",
+        "level": 13
+      },
+      {
+        "move": "poison-gas",
+        "level": 1
+      },
+      {
+        "move": "acid-armor",
+        "level": 34
+      },
+      {
+        "move": "sludge-bomb",
+        "level": 47
+      },
+      {
+        "move": "memento",
+        "level": 61
+      }
+    ]
+  },
+  "90": {
+    "id": 90,
+    "name": "shellder",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 30,
+      "atk": 65,
+      "def": 100,
+      "spa": 45,
+      "spd": 25,
+      "spe": 40
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 36
+      },
+      {
+        "move": "supersonic",
+        "level": 15
+      },
+      {
+        "move": "ice-beam",
+        "level": 50
+      },
+      {
+        "move": "aurora-beam",
+        "level": 22
+      },
+      {
+        "move": "withdraw",
+        "level": 1
+      },
+      {
+        "move": "clamp",
+        "level": 43
+      },
+      {
+        "move": "protect",
+        "level": 29
+      },
+      {
+        "move": "icicle-spear",
+        "level": 8
+      }
+    ]
+  },
+  "91": {
+    "id": 91,
+    "name": "cloyster",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 95,
+      "def": 180,
+      "spa": 85,
+      "spd": 45,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "supersonic",
+        "level": 1
+      },
+      {
+        "move": "aurora-beam",
+        "level": 1
+      },
+      {
+        "move": "withdraw",
+        "level": 1
+      },
+      {
+        "move": "spike-cannon",
+        "level": 43
+      },
+      {
+        "move": "protect",
+        "level": 1
+      },
+      {
+        "move": "spikes",
+        "level": 36
+      }
+    ]
+  },
+  "92": {
+    "id": 92,
+    "name": "gastly",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "stats": {
+      "hp": 30,
+      "atk": 35,
+      "def": 30,
+      "spa": 100,
+      "spd": 35,
+      "spe": 80
+    },
+    "learnset": [
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "night-shade",
+        "level": 16
+      },
+      {
+        "move": "confuse-ray",
+        "level": 21
+      },
+      {
+        "move": "lick",
+        "level": 1
+      },
+      {
+        "move": "dream-eater",
+        "level": 28
+      },
+      {
+        "move": "nightmare",
+        "level": 41
+      },
+      {
+        "move": "curse",
+        "level": 13
+      },
+      {
+        "move": "spite",
+        "level": 8
+      },
+      {
+        "move": "destiny-bond",
+        "level": 33
+      },
+      {
+        "move": "mean-look",
+        "level": 48
+      },
+      {
+        "move": "shadow-ball",
+        "level": 36
+      }
+    ]
+  },
+  "93": {
+    "id": 93,
+    "name": "haunter",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 50,
+      "def": 45,
+      "spa": 115,
+      "spd": 55,
+      "spe": 95
+    },
+    "learnset": [
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "night-shade",
+        "level": 16
+      },
+      {
+        "move": "confuse-ray",
+        "level": 21
+      },
+      {
+        "move": "lick",
+        "level": 1
+      },
+      {
+        "move": "dream-eater",
+        "level": 31
+      },
+      {
+        "move": "nightmare",
+        "level": 53
+      },
+      {
+        "move": "curse",
+        "level": 13
+      },
+      {
+        "move": "spite",
+        "level": 1
+      },
+      {
+        "move": "destiny-bond",
+        "level": 39
+      },
+      {
+        "move": "mean-look",
+        "level": 64
+      },
+      {
+        "move": "shadow-ball",
+        "level": 45
+      },
+      {
+        "move": "shadow-punch",
+        "level": 25
+      }
+    ]
+  },
+  "94": {
+    "id": 94,
+    "name": "gengar",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 60,
+      "spa": 130,
+      "spd": 75,
+      "spe": 110
+    },
+    "learnset": [
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "night-shade",
+        "level": 16
+      },
+      {
+        "move": "confuse-ray",
+        "level": 21
+      },
+      {
+        "move": "lick",
+        "level": 1
+      },
+      {
+        "move": "dream-eater",
+        "level": 31
+      },
+      {
+        "move": "nightmare",
+        "level": 53
+      },
+      {
+        "move": "curse",
+        "level": 13
+      },
+      {
+        "move": "spite",
+        "level": 1
+      },
+      {
+        "move": "destiny-bond",
+        "level": 39
+      },
+      {
+        "move": "mean-look",
+        "level": 64
+      },
+      {
+        "move": "shadow-ball",
+        "level": 45
+      },
+      {
+        "move": "shadow-punch",
+        "level": 25
+      }
+    ]
+  },
+  "95": {
+    "id": 95,
+    "name": "onix",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "stats": {
+      "hp": 35,
+      "atk": 45,
+      "def": 160,
+      "spa": 30,
+      "spd": 45,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "bind",
+        "level": 8
+      },
+      {
+        "move": "slam",
+        "level": 41
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "double-edge",
+        "level": 56
+      },
+      {
+        "move": "rock-throw",
+        "level": 12
+      },
+      {
+        "move": "rage",
+        "level": 23
+      },
+      {
+        "move": "screech",
+        "level": 1
+      },
+      {
+        "move": "harden",
+        "level": 19
+      },
+      {
+        "move": "sandstorm",
+        "level": 34
+      },
+      {
+        "move": "dragon-breath",
+        "level": 30
+      },
+      {
+        "move": "iron-tail",
+        "level": 45
+      },
+      {
+        "move": "sand-tomb",
+        "level": 52
+      }
+    ]
+  },
+  "96": {
+    "id": 96,
+    "name": "drowzee",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 48,
+      "def": 45,
+      "spa": 43,
+      "spd": 90,
+      "spe": 42
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "headbutt",
+        "level": 17
+      },
+      {
+        "move": "disable",
+        "level": 7
+      },
+      {
+        "move": "confusion",
+        "level": 11
+      },
+      {
+        "move": "psychic",
+        "level": 31
+      },
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "meditate",
+        "level": 27
+      },
+      {
+        "move": "poison-gas",
+        "level": 21
+      },
+      {
+        "move": "swagger",
+        "level": 41
+      },
+      {
+        "move": "psych-up",
+        "level": 37
+      },
+      {
+        "move": "future-sight",
+        "level": 47
+      }
+    ]
+  },
+  "97": {
+    "id": 97,
+    "name": "hypno",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 85,
+      "atk": 73,
+      "def": 70,
+      "spa": 73,
+      "spd": 115,
+      "spe": 67
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "headbutt",
+        "level": 17
+      },
+      {
+        "move": "disable",
+        "level": 1
+      },
+      {
+        "move": "confusion",
+        "level": 1
+      },
+      {
+        "move": "psychic",
+        "level": 35
+      },
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "meditate",
+        "level": 29
+      },
+      {
+        "move": "poison-gas",
+        "level": 21
+      },
+      {
+        "move": "nightmare",
+        "level": 1
+      },
+      {
+        "move": "swagger",
+        "level": 49
+      },
+      {
+        "move": "psych-up",
+        "level": 43
+      },
+      {
+        "move": "future-sight",
+        "level": 57
+      }
+    ]
+  },
+  "98": {
+    "id": 98,
+    "name": "krabby",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 30,
+      "atk": 105,
+      "def": 90,
+      "spa": 25,
+      "spd": 25,
+      "spe": 50
+    },
+    "learnset": [
+      {
+        "move": "vice-grip",
+        "level": 12
+      },
+      {
+        "move": "guillotine",
+        "level": 34
+      },
+      {
+        "move": "stomp",
+        "level": 27
+      },
+      {
+        "move": "leer",
+        "level": 5
+      },
+      {
+        "move": "harden",
+        "level": 16
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "crabhammer",
+        "level": 45
+      },
+      {
+        "move": "flail",
+        "level": 49
+      },
+      {
+        "move": "protect",
+        "level": 38
+      },
+      {
+        "move": "mud-shot",
+        "level": 23
+      }
+    ]
+  },
+  "99": {
+    "id": 99,
+    "name": "kingler",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 130,
+      "def": 115,
+      "spa": 50,
+      "spd": 50,
+      "spe": 75
+    },
+    "learnset": [
+      {
+        "move": "vice-grip",
+        "level": 1
+      },
+      {
+        "move": "guillotine",
+        "level": 38
+      },
+      {
+        "move": "stomp",
+        "level": 27
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "harden",
+        "level": 1
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "crabhammer",
+        "level": 57
+      },
+      {
+        "move": "flail",
+        "level": 65
+      },
+      {
+        "move": "protect",
+        "level": 42
+      },
+      {
+        "move": "metal-claw",
+        "level": 1
+      },
+      {
+        "move": "mud-shot",
+        "level": 23
+      }
+    ]
+  },
+  "100": {
+    "id": 100,
+    "name": "voltorb",
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 30,
+      "def": 50,
+      "spa": 55,
+      "spd": 55,
+      "spe": 100
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "sonic-boom",
+        "level": 15
+      },
+      {
+        "move": "screech",
+        "level": 8
+      },
+      {
+        "move": "light-screen",
+        "level": 37
+      },
+      {
+        "move": "self-destruct",
+        "level": 27
+      },
+      {
+        "move": "swift",
+        "level": 42
+      },
+      {
+        "move": "explosion",
+        "level": 46
+      },
+      {
+        "move": "rollout",
+        "level": 32
+      },
+      {
+        "move": "spark",
+        "level": 21
+      },
+      {
+        "move": "mirror-coat",
+        "level": 49
+      },
+      {
+        "move": "charge",
+        "level": 1
+      }
+    ]
+  },
+  "101": {
+    "id": 101,
+    "name": "electrode",
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 70,
+      "spa": 80,
+      "spd": 80,
+      "spe": 150
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "sonic-boom",
+        "level": 1
+      },
+      {
+        "move": "screech",
+        "level": 1
+      },
+      {
+        "move": "light-screen",
+        "level": 41
+      },
+      {
+        "move": "self-destruct",
+        "level": 27
+      },
+      {
+        "move": "swift",
+        "level": 48
+      },
+      {
+        "move": "explosion",
+        "level": 54
+      },
+      {
+        "move": "rollout",
+        "level": 34
+      },
+      {
+        "move": "spark",
+        "level": 21
+      },
+      {
+        "move": "mirror-coat",
+        "level": 59
+      },
+      {
+        "move": "charge",
+        "level": 1
+      }
+    ]
+  },
+  "102": {
+    "id": 102,
+    "name": "exeggcute",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 40,
+      "def": 80,
+      "spa": 60,
+      "spd": 45,
+      "spe": 40
+    },
+    "learnset": [
+      {
+        "move": "leech-seed",
+        "level": 13
+      },
+      {
+        "move": "solar-beam",
+        "level": 43
+      },
+      {
+        "move": "poison-powder",
+        "level": 31
+      },
+      {
+        "move": "stun-spore",
+        "level": 25
+      },
+      {
+        "move": "sleep-powder",
+        "level": 37
+      },
+      {
+        "move": "confusion",
+        "level": 19
+      },
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "reflect",
+        "level": 7
+      },
+      {
+        "move": "barrage",
+        "level": 1
+      },
+      {
+        "move": "uproar",
+        "level": 1
+      }
+    ]
+  },
+  "103": {
+    "id": 103,
+    "name": "exeggutor",
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 95,
+      "atk": 95,
+      "def": 85,
+      "spa": 125,
+      "spd": 75,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "stomp",
+        "level": 19
+      },
+      {
+        "move": "confusion",
+        "level": 1
+      },
+      {
+        "move": "hypnosis",
+        "level": 1
+      },
+      {
+        "move": "egg-bomb",
+        "level": 31
+      },
+      {
+        "move": "barrage",
+        "level": 1
+      }
+    ]
+  },
+  "104": {
+    "id": 104,
+    "name": "cubone",
+    "types": [
+      "ground"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 50,
+      "def": 95,
+      "spa": 40,
+      "spd": 50,
+      "spe": 35
+    },
+    "learnset": [
+      {
+        "move": "headbutt",
+        "level": 13
+      },
+      {
+        "move": "thrash",
+        "level": 37
+      },
+      {
+        "move": "double-edge",
+        "level": 45
+      },
+      {
+        "move": "tail-whip",
+        "level": 5
+      },
+      {
+        "move": "leer",
+        "level": 17
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "rage",
+        "level": 29
+      },
+      {
+        "move": "focus-energy",
+        "level": 21
+      },
+      {
+        "move": "bone-club",
+        "level": 9
+      },
+      {
+        "move": "bonemerang",
+        "level": 25
+      },
+      {
+        "move": "bone-rush",
+        "level": 41
+      },
+      {
+        "move": "false-swipe",
+        "level": 33
+      }
+    ]
+  },
+  "105": {
+    "id": 105,
+    "name": "marowak",
+    "types": [
+      "ground"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 80,
+      "def": 110,
+      "spa": 50,
+      "spd": 80,
+      "spe": 45
+    },
+    "learnset": [
+      {
+        "move": "headbutt",
+        "level": 1
+      },
+      {
+        "move": "thrash",
+        "level": 46
+      },
+      {
+        "move": "double-edge",
+        "level": 61
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 17
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "rage",
+        "level": 32
+      },
+      {
+        "move": "focus-energy",
+        "level": 21
+      },
+      {
+        "move": "bone-club",
+        "level": 1
+      },
+      {
+        "move": "bonemerang",
+        "level": 25
+      },
+      {
+        "move": "bone-rush",
+        "level": 53
+      },
+      {
+        "move": "false-swipe",
+        "level": 39
+      }
+    ]
+  },
+  "106": {
+    "id": 106,
+    "name": "hitmonlee",
+    "types": [
+      "fighting"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 120,
+      "def": 53,
+      "spa": 35,
+      "spd": 110,
+      "spe": 87
+    },
+    "learnset": [
+      {
+        "move": "double-kick",
+        "level": 1
+      },
+      {
+        "move": "mega-kick",
+        "level": 46
+      },
+      {
+        "move": "jump-kick",
+        "level": 16
+      },
+      {
+        "move": "rolling-kick",
+        "level": 11
+      },
+      {
+        "move": "meditate",
+        "level": 6
+      },
+      {
+        "move": "focus-energy",
+        "level": 21
+      },
+      {
+        "move": "high-jump-kick",
+        "level": 26
+      },
+      {
+        "move": "mind-reader",
+        "level": 31
+      },
+      {
+        "move": "reversal",
+        "level": 51
+      },
+      {
+        "move": "foresight",
+        "level": 36
+      },
+      {
+        "move": "endure",
+        "level": 41
+      },
+      {
+        "move": "revenge",
+        "level": 1
+      },
+      {
+        "move": "brick-break",
+        "level": 20
+      }
+    ]
+  },
+  "107": {
+    "id": 107,
+    "name": "hitmonchan",
+    "types": [
+      "fighting"
+    ],
+    "stats": {
+      "hp": 50,
+      "atk": 105,
+      "def": 79,
+      "spa": 35,
+      "spd": 110,
+      "spe": 76
+    },
+    "learnset": [
+      {
+        "move": "comet-punch",
+        "level": 1
+      },
+      {
+        "move": "mega-punch",
+        "level": 38
+      },
+      {
+        "move": "fire-punch",
+        "level": 26
+      },
+      {
+        "move": "ice-punch",
+        "level": 26
+      },
+      {
+        "move": "thunder-punch",
+        "level": 26
+      },
+      {
+        "move": "counter",
+        "level": 50
+      },
+      {
+        "move": "agility",
+        "level": 7
+      },
+      {
+        "move": "mach-punch",
+        "level": 20
+      },
+      {
+        "move": "detect",
+        "level": 44
+      },
+      {
+        "move": "pursuit",
+        "level": 13
+      },
+      {
+        "move": "revenge",
+        "level": 1
+      },
+      {
+        "move": "sky-uppercut",
+        "level": 32
+      }
+    ]
+  },
+  "108": {
+    "id": 108,
+    "name": "lickitung",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 55,
+      "def": 75,
+      "spa": 60,
+      "spd": 75,
+      "spe": 30
+    },
+    "learnset": [
+      {
+        "move": "slam",
+        "level": 40
+      },
+      {
+        "move": "stomp",
+        "level": 23
+      },
+      {
+        "move": "wrap",
+        "level": 29
+      },
+      {
+        "move": "supersonic",
+        "level": 7
+      },
+      {
+        "move": "disable",
+        "level": 34
+      },
+      {
+        "move": "screech",
+        "level": 45
+      },
+      {
+        "move": "defense-curl",
+        "level": 12
+      },
+      {
+        "move": "lick",
+        "level": 1
+      },
+      {
+        "move": "knock-off",
+        "level": 18
+      },
+      {
+        "move": "refresh",
+        "level": 51
+      }
+    ]
+  },
+  "109": {
+    "id": 109,
+    "name": "koffing",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 65,
+      "def": 95,
+      "spa": 60,
+      "spd": 45,
+      "spe": 35
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "smokescreen",
+        "level": 25
+      },
+      {
+        "move": "haze",
+        "level": 33
+      },
+      {
+        "move": "self-destruct",
+        "level": 17
+      },
+      {
+        "move": "smog",
+        "level": 9
+      },
+      {
+        "move": "sludge",
+        "level": 21
+      },
+      {
+        "move": "poison-gas",
+        "level": 1
+      },
+      {
+        "move": "explosion",
+        "level": 41
+      },
+      {
+        "move": "destiny-bond",
+        "level": 45
+      },
+      {
+        "move": "memento",
+        "level": 49
+      }
+    ]
+  },
+  "110": {
+    "id": 110,
+    "name": "weezing",
+    "types": [
+      "poison"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 120,
+      "spa": 85,
+      "spd": 70,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "smokescreen",
+        "level": 25
+      },
+      {
+        "move": "haze",
+        "level": 33
+      },
+      {
+        "move": "self-destruct",
+        "level": 1
+      },
+      {
+        "move": "smog",
+        "level": 1
+      },
+      {
+        "move": "sludge",
+        "level": 21
+      },
+      {
+        "move": "poison-gas",
+        "level": 1
+      },
+      {
+        "move": "explosion",
+        "level": 44
+      },
+      {
+        "move": "destiny-bond",
+        "level": 51
+      },
+      {
+        "move": "memento",
+        "level": 58
+      }
+    ]
+  },
+  "111": {
+    "id": 111,
+    "name": "rhyhorn",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 85,
+      "def": 95,
+      "spa": 30,
+      "spd": 30,
+      "spe": 25
+    },
+    "learnset": [
+      {
+        "move": "stomp",
+        "level": 10
+      },
+      {
+        "move": "horn-attack",
+        "level": 1
+      },
+      {
+        "move": "fury-attack",
+        "level": 15
+      },
+      {
+        "move": "horn-drill",
+        "level": 38
+      },
+      {
+        "move": "take-down",
+        "level": 43
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "earthquake",
+        "level": 52
+      },
+      {
+        "move": "scary-face",
+        "level": 24
+      },
+      {
+        "move": "megahorn",
+        "level": 57
+      },
+      {
+        "move": "rock-blast",
+        "level": 29
+      }
+    ]
+  },
+  "112": {
+    "id": 112,
+    "name": "rhydon",
+    "types": [
+      "ground",
+      "rock"
+    ],
+    "stats": {
+      "hp": 105,
+      "atk": 130,
+      "def": 120,
+      "spa": 45,
+      "spd": 45,
+      "spe": 40
+    },
+    "learnset": [
+      {
+        "move": "stomp",
+        "level": 1
+      },
+      {
+        "move": "horn-attack",
+        "level": 1
+      },
+      {
+        "move": "fury-attack",
+        "level": 1
+      },
+      {
+        "move": "horn-drill",
+        "level": 38
+      },
+      {
+        "move": "take-down",
+        "level": 46
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "earthquake",
+        "level": 58
+      },
+      {
+        "move": "scary-face",
+        "level": 24
+      },
+      {
+        "move": "megahorn",
+        "level": 66
+      },
+      {
+        "move": "rock-blast",
+        "level": 29
+      }
+    ]
+  },
+  "113": {
+    "id": 113,
+    "name": "chansey",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 250,
+      "atk": 5,
+      "def": 5,
+      "spa": 35,
+      "spd": 105,
+      "spe": 50
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "double-slap",
+        "level": 17
+      },
+      {
+        "move": "double-edge",
+        "level": 57
+      },
+      {
+        "move": "tail-whip",
+        "level": 5
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "sing",
+        "level": 29
+      },
+      {
+        "move": "minimize",
+        "level": 23
+      },
+      {
+        "move": "defense-curl",
+        "level": 41
+      },
+      {
+        "move": "light-screen",
+        "level": 49
+      },
+      {
+        "move": "egg-bomb",
+        "level": 35
+      },
+      {
+        "move": "soft-boiled",
+        "level": 13
+      },
+      {
+        "move": "refresh",
+        "level": 9
+      }
+    ]
+  },
+  "114": {
+    "id": 114,
+    "name": "tangela",
+    "types": [
+      "grass"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 55,
+      "def": 115,
+      "spa": 100,
+      "spd": 40,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "bind",
+        "level": 28
+      },
+      {
+        "move": "slam",
+        "level": 40
+      },
+      {
+        "move": "vine-whip",
+        "level": 22
+      },
+      {
+        "move": "absorb",
+        "level": 10
+      },
+      {
+        "move": "mega-drain",
+        "level": 31
+      },
+      {
+        "move": "growth",
+        "level": 13
+      },
+      {
+        "move": "poison-powder",
+        "level": 19
+      },
+      {
+        "move": "stun-spore",
+        "level": 37
+      },
+      {
+        "move": "sleep-powder",
+        "level": 4
+      },
+      {
+        "move": "constrict",
+        "level": 1
+      },
+      {
+        "move": "ingrain",
+        "level": 1
+      },
+      {
+        "move": "tickle",
+        "level": 46
+      }
+    ]
+  },
+  "115": {
+    "id": 115,
+    "name": "kangaskhan",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 105,
+      "atk": 95,
+      "def": 80,
+      "spa": 40,
+      "spd": 80,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "comet-punch",
+        "level": 1
+      },
+      {
+        "move": "mega-punch",
+        "level": 25
+      },
+      {
+        "move": "tail-whip",
+        "level": 13
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 7
+      },
+      {
+        "move": "rage",
+        "level": 31
+      },
+      {
+        "move": "dizzy-punch",
+        "level": 43
+      },
+      {
+        "move": "reversal",
+        "level": 49
+      },
+      {
+        "move": "endure",
+        "level": 37
+      },
+      {
+        "move": "fake-out",
+        "level": 19
+      }
+    ]
+  },
+  "116": {
+    "id": 116,
+    "name": "horsea",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 30,
+      "atk": 40,
+      "def": 70,
+      "spa": 70,
+      "spd": 25,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "leer",
+        "level": 15
+      },
+      {
+        "move": "water-gun",
+        "level": 22
+      },
+      {
+        "move": "hydro-pump",
+        "level": 43
+      },
+      {
+        "move": "agility",
+        "level": 36
+      },
+      {
+        "move": "smokescreen",
+        "level": 8
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "twister",
+        "level": 29
+      },
+      {
+        "move": "dragon-dance",
+        "level": 50
+      }
+    ]
+  },
+  "117": {
+    "id": 117,
+    "name": "seadra",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 65,
+      "def": 95,
+      "spa": 95,
+      "spd": 45,
+      "spe": 85
+    },
+    "learnset": [
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "water-gun",
+        "level": 1
+      },
+      {
+        "move": "hydro-pump",
+        "level": 51
+      },
+      {
+        "move": "agility",
+        "level": 40
+      },
+      {
+        "move": "smokescreen",
+        "level": 1
+      },
+      {
+        "move": "bubble",
+        "level": 1
+      },
+      {
+        "move": "twister",
+        "level": 29
+      },
+      {
+        "move": "dragon-dance",
+        "level": 62
+      }
+    ]
+  },
+  "118": {
+    "id": 118,
+    "name": "goldeen",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 45,
+      "atk": 67,
+      "def": 60,
+      "spa": 35,
+      "spd": 50,
+      "spe": 63
+    },
+    "learnset": [
+      {
+        "move": "horn-attack",
+        "level": 15
+      },
+      {
+        "move": "fury-attack",
+        "level": 29
+      },
+      {
+        "move": "horn-drill",
+        "level": 43
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 10
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 52
+      },
+      {
+        "move": "waterfall",
+        "level": 38
+      },
+      {
+        "move": "flail",
+        "level": 24
+      },
+      {
+        "move": "megahorn",
+        "level": 57
+      },
+      {
+        "move": "water-sport",
+        "level": 1
+      }
+    ]
+  },
+  "119": {
+    "id": 119,
+    "name": "seaking",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 92,
+      "def": 65,
+      "spa": 65,
+      "spd": 80,
+      "spe": 68
+    },
+    "learnset": [
+      {
+        "move": "horn-attack",
+        "level": 15
+      },
+      {
+        "move": "fury-attack",
+        "level": 29
+      },
+      {
+        "move": "horn-drill",
+        "level": 49
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "supersonic",
+        "level": 1
+      },
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 61
+      },
+      {
+        "move": "waterfall",
+        "level": 41
+      },
+      {
+        "move": "flail",
+        "level": 24
+      },
+      {
+        "move": "megahorn",
+        "level": 69
+      },
+      {
+        "move": "water-sport",
+        "level": 1
+      }
+    ]
+  },
+  "120": {
+    "id": 120,
+    "name": "staryu",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 30,
+      "atk": 45,
+      "def": 55,
+      "spa": 70,
+      "spd": 55,
+      "spe": 85
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "water-gun",
+        "level": 6
+      },
+      {
+        "move": "hydro-pump",
+        "level": 46
+      },
+      {
+        "move": "bubble-beam",
+        "level": 28
+      },
+      {
+        "move": "recover",
+        "level": 15
+      },
+      {
+        "move": "harden",
+        "level": 1
+      },
+      {
+        "move": "minimize",
+        "level": 33
+      },
+      {
+        "move": "light-screen",
+        "level": 37
+      },
+      {
+        "move": "swift",
+        "level": 24
+      },
+      {
+        "move": "rapid-spin",
+        "level": 10
+      },
+      {
+        "move": "camouflage",
+        "level": 19
+      },
+      {
+        "move": "cosmic-power",
+        "level": 42
+      }
+    ]
+  },
+  "121": {
+    "id": 121,
+    "name": "starmie",
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 75,
+      "def": 85,
+      "spa": 100,
+      "spd": 85,
+      "spe": 115
+    },
+    "learnset": [
+      {
+        "move": "water-gun",
+        "level": 1
+      },
+      {
+        "move": "recover",
+        "level": 1
+      },
+      {
+        "move": "confuse-ray",
+        "level": 33
+      },
+      {
+        "move": "swift",
+        "level": 1
+      },
+      {
+        "move": "rapid-spin",
+        "level": 1
+      }
+    ]
+  },
+  "122": {
+    "id": 122,
+    "name": "mr-mime",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 40,
+      "atk": 45,
+      "def": 65,
+      "spa": 100,
+      "spd": 120,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "double-slap",
+        "level": 15
+      },
+      {
+        "move": "psybeam",
+        "level": 29
+      },
+      {
+        "move": "confusion",
+        "level": 5
+      },
+      {
+        "move": "psychic",
+        "level": 43
+      },
+      {
+        "move": "meditate",
+        "level": 12
+      },
+      {
+        "move": "barrier",
+        "level": 1
+      },
+      {
+        "move": "light-screen",
+        "level": 19
+      },
+      {
+        "move": "reflect",
+        "level": 19
+      },
+      {
+        "move": "substitute",
+        "level": 8
+      },
+      {
+        "move": "safeguard",
+        "level": 50
+      },
+      {
+        "move": "baton-pass",
+        "level": 47
+      },
+      {
+        "move": "encore",
+        "level": 26
+      },
+      {
+        "move": "trick",
+        "level": 36
+      },
+      {
+        "move": "role-play",
+        "level": 40
+      },
+      {
+        "move": "recycle",
+        "level": 33
+      },
+      {
+        "move": "magical-leaf",
+        "level": 22
+      }
+    ]
+  },
+  "123": {
+    "id": 123,
+    "name": "scyther",
+    "types": [
+      "bug",
+      "flying"
+    ],
+    "stats": {
+      "hp": 70,
+      "atk": 110,
+      "def": 80,
+      "spa": 55,
+      "spd": 80,
+      "spe": 105
+    },
+    "learnset": [
+      {
+        "move": "swords-dance",
+        "level": 36
+      },
+      {
+        "move": "wing-attack",
+        "level": 26
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 21
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      },
+      {
+        "move": "double-team",
+        "level": 41
+      },
+      {
+        "move": "focus-energy",
+        "level": 6
+      },
+      {
+        "move": "slash",
+        "level": 31
+      },
+      {
+        "move": "false-swipe",
+        "level": 16
+      },
+      {
+        "move": "fury-cutter",
+        "level": 46
+      },
+      {
+        "move": "pursuit",
+        "level": 11
+      }
+    ]
+  },
+  "124": {
+    "id": 124,
+    "name": "jynx",
+    "types": [
+      "ice",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 50,
+      "def": 35,
+      "spa": 115,
+      "spd": 95,
+      "spe": 95
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "double-slap",
+        "level": 21
+      },
+      {
+        "move": "ice-punch",
+        "level": 25
+      },
+      {
+        "move": "body-slam",
+        "level": 51
+      },
+      {
+        "move": "blizzard",
+        "level": 67
+      },
+      {
+        "move": "lick",
+        "level": 1
+      },
+      {
+        "move": "lovely-kiss",
+        "level": 1
+      },
+      {
+        "move": "powder-snow",
+        "level": 1
+      },
+      {
+        "move": "perish-song",
+        "level": 57
+      },
+      {
+        "move": "mean-look",
+        "level": 35
+      },
+      {
+        "move": "fake-tears",
+        "level": 41
+      }
+    ]
+  },
+  "125": {
+    "id": 125,
+    "name": "electabuzz",
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 83,
+      "def": 57,
+      "spa": 95,
+      "spd": 85,
+      "spe": 105
+    },
+    "learnset": [
+      {
+        "move": "thunder-punch",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "thunderbolt",
+        "level": 47
+      },
+      {
+        "move": "thunder",
+        "level": 58
+      },
+      {
+        "move": "quick-attack",
+        "level": 1
+      },
+      {
+        "move": "screech",
+        "level": 36
+      },
+      {
+        "move": "light-screen",
+        "level": 17
+      },
+      {
+        "move": "swift",
+        "level": 25
+      }
+    ]
+  },
+  "126": {
+    "id": 126,
+    "name": "magmar",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 95,
+      "def": 57,
+      "spa": 100,
+      "spd": 85,
+      "spe": 93
+    },
+    "learnset": [
+      {
+        "move": "fire-punch",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "flamethrower",
+        "level": 41
+      },
+      {
+        "move": "smokescreen",
+        "level": 25
+      },
+      {
+        "move": "confuse-ray",
+        "level": 49
+      },
+      {
+        "move": "smog",
+        "level": 1
+      },
+      {
+        "move": "fire-blast",
+        "level": 57
+      },
+      {
+        "move": "sunny-day",
+        "level": 33
+      }
+    ]
+  },
+  "127": {
+    "id": 127,
+    "name": "pinsir",
+    "types": [
+      "bug"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 125,
+      "def": 100,
+      "spa": 55,
+      "spd": 70,
+      "spe": 85
+    },
+    "learnset": [
+      {
+        "move": "vice-grip",
+        "level": 1
+      },
+      {
+        "move": "guillotine",
+        "level": 37
+      },
+      {
+        "move": "swords-dance",
+        "level": 49
+      },
+      {
+        "move": "bind",
+        "level": 7
+      },
+      {
+        "move": "submission",
+        "level": 43
+      },
+      {
+        "move": "seismic-toss",
+        "level": 13
+      },
+      {
+        "move": "harden",
+        "level": 19
+      },
+      {
+        "move": "focus-energy",
+        "level": 1
+      },
+      {
+        "move": "revenge",
+        "level": 25
+      },
+      {
+        "move": "brick-break",
+        "level": 31
+      }
+    ]
+  },
+  "128": {
+    "id": 128,
+    "name": "tauros",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 75,
+      "atk": 100,
+      "def": 95,
+      "spa": 40,
+      "spd": 70,
+      "spe": 110
+    },
+    "learnset": [
+      {
+        "move": "horn-attack",
+        "level": 8
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "take-down",
+        "level": 53
+      },
+      {
+        "move": "thrash",
+        "level": 43
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "rage",
+        "level": 4
+      },
+      {
+        "move": "rest",
+        "level": 34
+      },
+      {
+        "move": "scary-face",
+        "level": 13
+      },
+      {
+        "move": "swagger",
+        "level": 26
+      },
+      {
+        "move": "pursuit",
+        "level": 19
+      }
+    ]
+  },
+  "129": {
+    "id": 129,
+    "name": "magikarp",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 20,
+      "atk": 10,
+      "def": 55,
+      "spa": 15,
+      "spd": 20,
+      "spe": 80
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 15
+      },
+      {
+        "move": "splash",
+        "level": 1
+      },
+      {
+        "move": "flail",
+        "level": 30
+      }
+    ]
+  },
+  "130": {
+    "id": 130,
+    "name": "gyarados",
+    "types": [
+      "water",
+      "flying"
+    ],
+    "stats": {
+      "hp": 95,
+      "atk": 125,
+      "def": 79,
+      "spa": 60,
+      "spd": 100,
+      "spe": 81
+    },
+    "learnset": [
+      {
+        "move": "thrash",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 30
+      },
+      {
+        "move": "bite",
+        "level": 20
+      },
+      {
+        "move": "hydro-pump",
+        "level": 40
+      },
+      {
+        "move": "hyper-beam",
+        "level": 55
+      },
+      {
+        "move": "dragon-rage",
+        "level": 25
+      },
+      {
+        "move": "twister",
+        "level": 35
+      },
+      {
+        "move": "rain-dance",
+        "level": 45
+      },
+      {
+        "move": "dragon-dance",
+        "level": 50
+      }
+    ]
+  },
+  "131": {
+    "id": 131,
+    "name": "lapras",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "stats": {
+      "hp": 130,
+      "atk": 85,
+      "def": 80,
+      "spa": 85,
+      "spd": 95,
+      "spe": 60
+    },
+    "learnset": [
+      {
+        "move": "body-slam",
+        "level": 13
+      },
+      {
+        "move": "growl",
+        "level": 1
+      },
+      {
+        "move": "sing",
+        "level": 1
+      },
+      {
+        "move": "mist",
+        "level": 7
+      },
+      {
+        "move": "water-gun",
+        "level": 1
+      },
+      {
+        "move": "hydro-pump",
+        "level": 49
+      },
+      {
+        "move": "ice-beam",
+        "level": 31
+      },
+      {
+        "move": "confuse-ray",
+        "level": 19
+      },
+      {
+        "move": "perish-song",
+        "level": 25
+      },
+      {
+        "move": "safeguard",
+        "level": 43
+      },
+      {
+        "move": "rain-dance",
+        "level": 37
+      },
+      {
+        "move": "sheer-cold",
+        "level": 55
+      }
+    ]
+  },
+  "132": {
+    "id": 132,
+    "name": "ditto",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 48,
+      "atk": 48,
+      "def": 48,
+      "spa": 48,
+      "spd": 48,
+      "spe": 48
+    },
+    "learnset": [
+      {
+        "move": "transform",
+        "level": 1
+      }
+    ]
+  },
+  "133": {
+    "id": 133,
+    "name": "eevee",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 55,
+      "atk": 55,
+      "def": 50,
+      "spa": 45,
+      "spd": 65,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "sand-attack",
+        "level": 8
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "take-down",
+        "level": 42
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 30
+      },
+      {
+        "move": "growl",
+        "level": 16
+      },
+      {
+        "move": "quick-attack",
+        "level": 23
+      },
+      {
+        "move": "baton-pass",
+        "level": 36
+      },
+      {
+        "move": "helping-hand",
+        "level": 1
+      }
+    ]
+  },
+  "134": {
+    "id": 134,
+    "name": "vaporeon",
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 130,
+      "atk": 65,
+      "def": 60,
+      "spa": 110,
+      "spd": 95,
+      "spe": 65
+    },
+    "learnset": [
+      {
+        "move": "sand-attack",
+        "level": 8
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "bite",
+        "level": 30
+      },
+      {
+        "move": "water-gun",
+        "level": 16
+      },
+      {
+        "move": "hydro-pump",
+        "level": 52
+      },
+      {
+        "move": "aurora-beam",
+        "level": 36
+      },
+      {
+        "move": "quick-attack",
+        "level": 23
+      },
+      {
+        "move": "haze",
+        "level": 42
+      },
+      {
+        "move": "acid-armor",
+        "level": 47
+      },
+      {
+        "move": "helping-hand",
+        "level": 1
+      }
+    ]
+  },
+  "135": {
+    "id": 135,
+    "name": "jolteon",
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 65,
+      "def": 60,
+      "spa": 110,
+      "spd": 95,
+      "spe": 130
+    },
+    "learnset": [
+      {
+        "move": "double-kick",
+        "level": 30
+      },
+      {
+        "move": "sand-attack",
+        "level": 8
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "pin-missile",
+        "level": 36
+      },
+      {
+        "move": "thunder-shock",
+        "level": 16
+      },
+      {
+        "move": "thunder-wave",
+        "level": 42
+      },
+      {
+        "move": "thunder",
+        "level": 52
+      },
+      {
+        "move": "agility",
+        "level": 47
+      },
+      {
+        "move": "quick-attack",
+        "level": 23
+      },
+      {
+        "move": "helping-hand",
+        "level": 1
+      }
+    ]
+  },
+  "136": {
+    "id": 136,
+    "name": "flareon",
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 130,
+      "def": 60,
+      "spa": 95,
+      "spd": 110,
+      "spe": 65
+    },
+    "learnset": [
+      {
+        "move": "sand-attack",
+        "level": 8
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "tail-whip",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 47
+      },
+      {
+        "move": "bite",
+        "level": 30
+      },
+      {
+        "move": "ember",
+        "level": 16
+      },
+      {
+        "move": "flamethrower",
+        "level": 52
+      },
+      {
+        "move": "fire-spin",
+        "level": 36
+      },
+      {
+        "move": "quick-attack",
+        "level": 23
+      },
+      {
+        "move": "smog",
+        "level": 42
+      },
+      {
+        "move": "helping-hand",
+        "level": 1
+      }
+    ]
+  },
+  "137": {
+    "id": 137,
+    "name": "porygon",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 65,
+      "atk": 60,
+      "def": 70,
+      "spa": 85,
+      "spd": 75,
+      "spe": 40
+    },
+    "learnset": [
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "psybeam",
+        "level": 12
+      },
+      {
+        "move": "agility",
+        "level": 9
+      },
+      {
+        "move": "recover",
+        "level": 20
+      },
+      {
+        "move": "sharpen",
+        "level": 24
+      },
+      {
+        "move": "conversion",
+        "level": 1
+      },
+      {
+        "move": "tri-attack",
+        "level": 36
+      },
+      {
+        "move": "conversion-2",
+        "level": 1
+      },
+      {
+        "move": "zap-cannon",
+        "level": 48
+      },
+      {
+        "move": "lock-on",
+        "level": 32
+      },
+      {
+        "move": "recycle",
+        "level": 44
+      }
+    ]
+  },
+  "138": {
+    "id": 138,
+    "name": "omanyte",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "stats": {
+      "hp": 35,
+      "atk": 40,
+      "def": 100,
+      "spa": 90,
+      "spd": 55,
+      "spe": 35
+    },
+    "learnset": [
+      {
+        "move": "leer",
+        "level": 31
+      },
+      {
+        "move": "bite",
+        "level": 13
+      },
+      {
+        "move": "water-gun",
+        "level": 19
+      },
+      {
+        "move": "hydro-pump",
+        "level": 55
+      },
+      {
+        "move": "withdraw",
+        "level": 1
+      },
+      {
+        "move": "constrict",
+        "level": 1
+      },
+      {
+        "move": "protect",
+        "level": 37
+      },
+      {
+        "move": "ancient-power",
+        "level": 49
+      },
+      {
+        "move": "tickle",
+        "level": 43
+      },
+      {
+        "move": "mud-shot",
+        "level": 25
+      }
+    ]
+  },
+  "139": {
+    "id": 139,
+    "name": "omastar",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "stats": {
+      "hp": 70,
+      "atk": 60,
+      "def": 125,
+      "spa": 115,
+      "spd": 70,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "leer",
+        "level": 31
+      },
+      {
+        "move": "bite",
+        "level": 1
+      },
+      {
+        "move": "water-gun",
+        "level": 1
+      },
+      {
+        "move": "hydro-pump",
+        "level": 65
+      },
+      {
+        "move": "withdraw",
+        "level": 1
+      },
+      {
+        "move": "spike-cannon",
+        "level": 40
+      },
+      {
+        "move": "constrict",
+        "level": 1
+      },
+      {
+        "move": "protect",
+        "level": 37
+      },
+      {
+        "move": "ancient-power",
+        "level": 55
+      },
+      {
+        "move": "tickle",
+        "level": 46
+      },
+      {
+        "move": "mud-shot",
+        "level": 25
+      }
+    ]
+  },
+  "140": {
+    "id": 140,
+    "name": "kabuto",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "stats": {
+      "hp": 30,
+      "atk": 80,
+      "def": 90,
+      "spa": 55,
+      "spd": 45,
+      "spe": 55
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "sand-attack",
+        "level": 31
+      },
+      {
+        "move": "leer",
+        "level": 19
+      },
+      {
+        "move": "absorb",
+        "level": 13
+      },
+      {
+        "move": "mega-drain",
+        "level": 49
+      },
+      {
+        "move": "harden",
+        "level": 1
+      },
+      {
+        "move": "endure",
+        "level": 37
+      },
+      {
+        "move": "ancient-power",
+        "level": 55
+      },
+      {
+        "move": "metal-sound",
+        "level": 43
+      },
+      {
+        "move": "mud-shot",
+        "level": 25
+      }
+    ]
+  },
+  "141": {
+    "id": 141,
+    "name": "kabutops",
+    "types": [
+      "rock",
+      "water"
+    ],
+    "stats": {
+      "hp": 60,
+      "atk": 115,
+      "def": 105,
+      "spa": 65,
+      "spd": 70,
+      "spe": 80
+    },
+    "learnset": [
+      {
+        "move": "scratch",
+        "level": 1
+      },
+      {
+        "move": "sand-attack",
+        "level": 31
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "absorb",
+        "level": 1
+      },
+      {
+        "move": "mega-drain",
+        "level": 55
+      },
+      {
+        "move": "harden",
+        "level": 1
+      },
+      {
+        "move": "slash",
+        "level": 40
+      },
+      {
+        "move": "endure",
+        "level": 37
+      },
+      {
+        "move": "fury-cutter",
+        "level": 1
+      },
+      {
+        "move": "ancient-power",
+        "level": 65
+      },
+      {
+        "move": "metal-sound",
+        "level": 46
+      },
+      {
+        "move": "mud-shot",
+        "level": 25
+      }
+    ]
+  },
+  "142": {
+    "id": 142,
+    "name": "aerodactyl",
+    "types": [
+      "rock",
+      "flying"
+    ],
+    "stats": {
+      "hp": 80,
+      "atk": 105,
+      "def": 65,
+      "spa": 60,
+      "spd": 75,
+      "spe": 130
+    },
+    "learnset": [
+      {
+        "move": "wing-attack",
+        "level": 1
+      },
+      {
+        "move": "take-down",
+        "level": 43
+      },
+      {
+        "move": "bite",
+        "level": 15
+      },
+      {
+        "move": "supersonic",
+        "level": 22
+      },
+      {
+        "move": "hyper-beam",
+        "level": 50
+      },
+      {
+        "move": "agility",
+        "level": 8
+      },
+      {
+        "move": "scary-face",
+        "level": 36
+      },
+      {
+        "move": "ancient-power",
+        "level": 29
+      }
+    ]
+  },
+  "143": {
+    "id": 143,
+    "name": "snorlax",
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 160,
+      "atk": 110,
+      "def": 65,
+      "spa": 65,
+      "spd": 110,
+      "spe": 30
+    },
+    "learnset": [
+      {
+        "move": "headbutt",
+        "level": 17
+      },
+      {
+        "move": "tackle",
+        "level": 1
+      },
+      {
+        "move": "body-slam",
+        "level": 33
+      },
+      {
+        "move": "hyper-beam",
+        "level": 53
+      },
+      {
+        "move": "defense-curl",
+        "level": 9
+      },
+      {
+        "move": "amnesia",
+        "level": 5
+      },
+      {
+        "move": "rest",
+        "level": 25
+      },
+      {
+        "move": "snore",
+        "level": 29
+      },
+      {
+        "move": "belly-drum",
+        "level": 13
+      },
+      {
+        "move": "rollout",
+        "level": 49
+      },
+      {
+        "move": "sleep-talk",
+        "level": 37
+      },
+      {
+        "move": "yawn",
+        "level": 21
+      },
+      {
+        "move": "block",
+        "level": 41
+      },
+      {
+        "move": "covet",
+        "level": 45
+      }
+    ]
+  },
+  "144": {
+    "id": 144,
+    "name": "articuno",
+    "types": [
+      "ice",
+      "flying"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 85,
+      "def": 100,
+      "spa": 95,
+      "spd": 125,
+      "spe": 85
+    },
+    "learnset": [
+      {
+        "move": "gust",
+        "level": 1
+      },
+      {
+        "move": "mist",
+        "level": 13
+      },
+      {
+        "move": "ice-beam",
+        "level": 49
+      },
+      {
+        "move": "blizzard",
+        "level": 73
+      },
+      {
+        "move": "agility",
+        "level": 25
+      },
+      {
+        "move": "reflect",
+        "level": 61
+      },
+      {
+        "move": "mind-reader",
+        "level": 37
+      },
+      {
+        "move": "powder-snow",
+        "level": 1
+      },
+      {
+        "move": "sheer-cold",
+        "level": 85
+      }
+    ]
+  },
+  "145": {
+    "id": 145,
+    "name": "zapdos",
+    "types": [
+      "electric",
+      "flying"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 90,
+      "def": 85,
+      "spa": 125,
+      "spd": 90,
+      "spe": 100
+    },
+    "learnset": [
+      {
+        "move": "peck",
+        "level": 1
+      },
+      {
+        "move": "drill-peck",
+        "level": 49
+      },
+      {
+        "move": "thunder-shock",
+        "level": 1
+      },
+      {
+        "move": "thunder-wave",
+        "level": 13
+      },
+      {
+        "move": "thunder",
+        "level": 85
+      },
+      {
+        "move": "agility",
+        "level": 25
+      },
+      {
+        "move": "light-screen",
+        "level": 73
+      },
+      {
+        "move": "detect",
+        "level": 37
+      },
+      {
+        "move": "charge",
+        "level": 61
+      }
+    ]
+  },
+  "146": {
+    "id": 146,
+    "name": "moltres",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "stats": {
+      "hp": 90,
+      "atk": 100,
+      "def": 90,
+      "spa": 125,
+      "spd": 85,
+      "spe": 90
+    },
+    "learnset": [
+      {
+        "move": "wing-attack",
+        "level": 1
+      },
+      {
+        "move": "ember",
+        "level": 1
+      },
+      {
+        "move": "flamethrower",
+        "level": 49
+      },
+      {
+        "move": "fire-spin",
+        "level": 13
+      },
+      {
+        "move": "agility",
+        "level": 25
+      },
+      {
+        "move": "sky-attack",
+        "level": 85
+      },
+      {
+        "move": "endure",
+        "level": 37
+      },
+      {
+        "move": "safeguard",
+        "level": 61
+      },
+      {
+        "move": "heat-wave",
+        "level": 73
+      }
+    ]
+  },
+  "147": {
+    "id": 147,
+    "name": "dratini",
+    "types": [
+      "dragon"
+    ],
+    "stats": {
+      "hp": 41,
+      "atk": 64,
+      "def": 45,
+      "spa": 50,
+      "spd": 50,
+      "spe": 50
+    },
+    "learnset": [
+      {
+        "move": "slam",
+        "level": 29
+      },
+      {
+        "move": "wrap",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "hyper-beam",
+        "level": 57
+      },
+      {
+        "move": "dragon-rage",
+        "level": 22
+      },
+      {
+        "move": "thunder-wave",
+        "level": 8
+      },
+      {
+        "move": "agility",
+        "level": 36
+      },
+      {
+        "move": "outrage",
+        "level": 50
+      },
+      {
+        "move": "safeguard",
+        "level": 43
+      },
+      {
+        "move": "twister",
+        "level": 15
+      }
+    ]
+  },
+  "148": {
+    "id": 148,
+    "name": "dragonair",
+    "types": [
+      "dragon"
+    ],
+    "stats": {
+      "hp": 61,
+      "atk": 84,
+      "def": 65,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "learnset": [
+      {
+        "move": "slam",
+        "level": 29
+      },
+      {
+        "move": "wrap",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "hyper-beam",
+        "level": 65
+      },
+      {
+        "move": "dragon-rage",
+        "level": 22
+      },
+      {
+        "move": "thunder-wave",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 38
+      },
+      {
+        "move": "outrage",
+        "level": 56
+      },
+      {
+        "move": "safeguard",
+        "level": 47
+      },
+      {
+        "move": "twister",
+        "level": 1
+      }
+    ]
+  },
+  "149": {
+    "id": 149,
+    "name": "dragonite",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "stats": {
+      "hp": 91,
+      "atk": 134,
+      "def": 95,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+    },
+    "learnset": [
+      {
+        "move": "wing-attack",
+        "level": 55
+      },
+      {
+        "move": "slam",
+        "level": 29
+      },
+      {
+        "move": "wrap",
+        "level": 1
+      },
+      {
+        "move": "leer",
+        "level": 1
+      },
+      {
+        "move": "hyper-beam",
+        "level": 75
+      },
+      {
+        "move": "dragon-rage",
+        "level": 22
+      },
+      {
+        "move": "thunder-wave",
+        "level": 1
+      },
+      {
+        "move": "agility",
+        "level": 38
+      },
+      {
+        "move": "outrage",
+        "level": 61
+      },
+      {
+        "move": "safeguard",
+        "level": 47
+      },
+      {
+        "move": "twister",
+        "level": 1
+      }
+    ]
+  },
+  "150": {
+    "id": 150,
+    "name": "mewtwo",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 106,
+      "atk": 110,
+      "def": 90,
+      "spa": 154,
+      "spd": 90,
+      "spe": 130
+    },
+    "learnset": [
+      {
+        "move": "disable",
+        "level": 1
+      },
+      {
+        "move": "mist",
+        "level": 22
+      },
+      {
+        "move": "confusion",
+        "level": 1
+      },
+      {
+        "move": "psychic",
+        "level": 66
+      },
+      {
+        "move": "recover",
+        "level": 44
+      },
+      {
+        "move": "barrier",
+        "level": 11
+      },
+      {
+        "move": "swift",
+        "level": 33
+      },
+      {
+        "move": "amnesia",
+        "level": 99
+      },
+      {
+        "move": "safeguard",
+        "level": 55
+      },
+      {
+        "move": "psych-up",
+        "level": 77
+      },
+      {
+        "move": "future-sight",
+        "level": 88
+      }
+    ]
+  },
+  "151": {
+    "id": 151,
+    "name": "mew",
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "learnset": [
+      {
+        "move": "pound",
+        "level": 1
+      },
+      {
+        "move": "mega-punch",
+        "level": 20
+      },
+      {
+        "move": "psychic",
+        "level": 40
+      },
+      {
+        "move": "metronome",
+        "level": 30
+      },
+      {
+        "move": "transform",
+        "level": 10
+      },
+      {
+        "move": "ancient-power",
+        "level": 50
+      }
+    ]
+  }
+}

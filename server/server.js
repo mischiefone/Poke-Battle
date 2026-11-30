@@ -1,0 +1,142 @@
+const express = require('express');
+const http = require('http');
+const { Server } = require('socket.io');
+const { Battle, makePokemon } = require('./battle');
+
+const app = express();
+const httpServer = http.createServer(app);
+const io = new Server(httpServer);
+app.use(express.static('public'));
+const pokemonData = require('../data/pokemon.json');
+app.get('/api/pokemon', (req, res) =>
+  res.json(Object.values(pokemonData).map(p => ({ id: p.id, name: p.name, types: p.types }))));
+
+const rooms = {};
+
+function makeCode() {
+  const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  let c;
+  do {
+    c = Array.from({ length: 6 }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
+  } while (rooms[c]);
+  return c;
+}
+
+const validTeam = t =>
+  Array.isArray(t) && t.length >= 1 && t.length <= 6 &&
+  t.every(id => Number.isInteger(id) && id >= 1 && id <= 151);
+
+// what each player is allowed to see (opponent's bench stays hidden)
+function view(room, s) {
+  const b = room.battle;
+  const o = b.active(1 - s);
+  return {
+    you: b.sides[s].team.map(p => ({
+      id: p.id, name: p.name, hp: p.hp, maxHp: p.maxHp, types: p.types,
+      moves: p.moves.map(m => ({ name: m.name, type: m.type, power: m.power }))
+    })),
+    active: b.sides[s].active,
+    opp: {
+      id: o.id, name: o.name, hp: o.hp, maxHp: o.maxHp,
+      remaining: b.sides[1 - s].team.filter(p => p.hp > 0).length
+    },
+    oppNeedSwitch: b.needSwitch[1 - s],
+    needSwitch: b.needSwitch[s],
+    winner: b.winner === null ? null : (b.winner === s ? 'you' : 'opponent')
+  };
+}
+
+const who = (side, s) => (side === s ? 'you' : 'opp');
+
+function personalize(e, s) {
+  const text = e.text
+    .replace(`Player ${s + 1} wins the battle!`, 'You won the battle!')
+    .replace(`Player ${2 - s} wins the battle!`, 'You lost the battle!')
+    .replace(`Player ${s + 1}`, 'You')
+    .replace(`Player ${2 - s}`, 'The opponent');
+  const out = { text };
+  if (e.use !== undefined) out.use = who(e.use, s);
+  if (e.hit !== undefined) { out.hit = who(e.hit, s); out.hp = e.hp; }
+  if (e.faint !== undefined) out.faint = who(e.faint, s);
+  if (e.sent !== undefined) { out.sent = who(e.sent, s); out.mon = e.mon; }
+  return out;
+}
+
+function broadcast(room, log) {
+  [0, 1].forEach(s => io.to(room.players[s]).emit('update', {
+    log: log.map(e => personalize(e, s)),
+    state: view(room, s)
+  }));
+}
+
+function validAction(b, s, a) {
+  if (!a) return false;
+  if (a.type === 'move') return Number.isInteger(a.index) && a.index >= 0 && a.index < b.active(s).moves.length;
+  if (a.type === 'switch') {
+    const p = b.sides[s].team[a.index];
+    return !!p && p.hp > 0 && a.index !== b.sides[s].active;
+  }
+  return false;
+}
+
+io.on('connection', socket => {
+  socket.on('createRoom', (team, cb) => {
+    if (!validTeam(team)) return cb({ error: 'Pick 1 to 6 Pokémon (ids 1-151)' });
+    const code = makeCode();
+    rooms[code] = { players: [socket.id], teams: [team], pending: [null, null], battle: null };
+    socket.data = { code, side: 0 };
+    socket.join(code);
+    cb({ code });
+  });
+
+  socket.on('joinRoom', (code, team, cb) => {
+    code = String(code || '').toUpperCase();
+    const room = rooms[code];
+    if (!room) return cb({ error: 'Room not found' });
+    if (room.players.length >= 2) return cb({ error: 'Room is full' });
+    if (!validTeam(team)) return cb({ error: 'Pick 1 to 6 Pokémon (ids 1-151)' });
+
+    room.players.push(socket.id);
+    room.teams.push(team);
+    socket.data = { code, side: 1 };
+    socket.join(code);
+    cb({ ok: true });
+
+    room.battle = new Battle(room.teams[0].map(makePokemon), room.teams[1].map(makePokemon));
+    broadcast(room, [{ text: 'Battle started!' }]);
+  });
+
+  socket.on('action', a => {
+    const { code, side: s } = socket.data || {};
+    const room = rooms[code];
+    if (!room || !room.battle) return;
+    const b = room.battle;
+    if (b.winner !== null) return;
+
+    // someone fainted: only that player can act, and only by switching
+    if (b.needSwitch.some(x => x)) {
+      if (!b.needSwitch[s] || !validAction(b, s, a) || a.type !== 'switch') return;
+      return broadcast(room, b.forceSwitch(s, a.index));
+    }
+
+    if (!validAction(b, s, a)) return socket.emit('errorMsg', 'Invalid action');
+    room.pending[s] = a;
+    if (room.pending[0] && room.pending[1]) {
+      const log = b.turn(room.pending);
+      room.pending = [null, null];
+      broadcast(room, log);
+    } else {
+      socket.emit('waiting');
+    }
+  });
+
+  socket.on('disconnect', () => {
+    const { code } = socket.data || {};
+    if (!code || !rooms[code]) return;
+    io.to(code).emit('opponentLeft');
+    delete rooms[code];
+  });
+});
+
+const PORT = process.env.PORT || 3000;
+httpServer.listen(PORT, () => console.log('Server running on port ' + PORT));
