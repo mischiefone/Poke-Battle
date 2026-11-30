@@ -103,6 +103,14 @@ function setBar(key, hp, max) {
 }
 
 function drawSide(key) {
+  const STATUS_TEXT = { par: 'PAR', brn: 'BRN', psn: 'PSN', tox: 'PSN', slp: 'SLP', frz: 'FRZ' };
+  function drawBadges(key) {
+  const p = shown[key];
+  const el = $(key + 'Status');
+  el.className = 'badge' + (p.status ? ' ' + p.status : ' hidden');
+  el.textContent = p.status ? STATUS_TEXT[p.status] : '';
+  $(key + 'Conf').classList.toggle('hidden', !p.conf);
+}
   const p = shown[key];
   $(key + 'Name').textContent = pretty(p.name);
   setBar(key, p.hp, p.maxHp);
@@ -110,6 +118,7 @@ function drawSide(key) {
   const img = $(key + 'Sprite');
   if (img.dataset.id !== String(p.id)) { img.dataset.id = p.id; img.src = ART(p.id); }
   img.classList.toggle('faint', p.hp <= 0);
+  drawBadges(key);
 }
 
 function typeText(text) {
@@ -142,6 +151,14 @@ function applyEntry(e) {
     drawSide(key);
     anim($(key + 'Sprite'), 'enter');
   }
+    if (e.heal) {
+    const key = k(e.heal);
+    shown[key].hp = e.hp;
+    setBar(key, e.hp, shown[key].maxHp);
+    if (key === 'me') $('meNum').textContent = `${e.hp} / ${shown.me.maxHp}`;
+  }
+  if (e.status) { const key = k(e.status); shown[key].status = e.value; drawBadges(key); }
+  if (e.conf) { const key = k(e.conf); shown[key].conf = e.value; drawBadges(key); }
 }
 
 async function play({ log, state }) {

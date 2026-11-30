@@ -32,12 +32,13 @@ function view(room, s) {
   const o = b.active(1 - s);
   return {
     you: b.sides[s].team.map(p => ({
-      id: p.id, name: p.name, hp: p.hp, maxHp: p.maxHp, types: p.types,
+            id: p.id, name: p.name, hp: p.hp, maxHp: p.maxHp, types: p.types, status: p.status, conf: p.confused > 0,
       moves: p.moves.map(m => ({ name: m.name, type: m.type, power: m.power }))
+      
     })),
     active: b.sides[s].active,
     opp: {
-      id: o.id, name: o.name, hp: o.hp, maxHp: o.maxHp,
+      id: o.id, name: o.name, hp: o.hp, maxHp: o.maxHp, status: o.status, conf: o.confused > 0,
       remaining: b.sides[1 - s].team.filter(p => p.hp > 0).length
     },
     oppNeedSwitch: b.needSwitch[1 - s],
@@ -55,10 +56,14 @@ function personalize(e, s) {
     .replace(`Player ${s + 1}`, 'You')
     .replace(`Player ${2 - s}`, 'The opponent');
   const out = { text };
-  if (e.use !== undefined) out.use = who(e.use, s);
+  if (e.use !== undefined) { out.use = who(e.use, s); out.mtype = e.mtype; out.atk = e.atk; }
   if (e.hit !== undefined) { out.hit = who(e.hit, s); out.hp = e.hp; }
+  if (e.heal !== undefined) { out.heal = who(e.heal, s); out.hp = e.hp; }
   if (e.faint !== undefined) out.faint = who(e.faint, s);
   if (e.sent !== undefined) { out.sent = who(e.sent, s); out.mon = e.mon; }
+  if (e.status !== undefined) { out.status = who(e.status, s); out.value = e.value; }
+  if (e.conf !== undefined) { out.conf = who(e.conf, s); out.value = e.value; }
+  if (e.stat !== undefined) { out.stat = who(e.stat, s); out.dir = e.dir; }
   return out;
 }
 

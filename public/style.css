@@ -91,3 +91,10 @@ body { font-family: 'Segoe UI', system-ui, sans-serif; background: #1b1f2a; colo
 
 #result { position: absolute; inset: 0; z-index: 10; background: rgba(0,0,0,.75); display: flex; flex-direction: column; gap: 20px; align-items: center; justify-content: center; }
 #result h1 { font-size: clamp(30px, 6vw, 56px); }
+.badge { display: inline-block; font-size: clamp(8px, 1.2vw, 12px); font-weight: 900; padding: 1px 6px; border-radius: 6px; color: #fff; vertical-align: middle; margin-left: 6px; text-transform: uppercase; }
+.badge.par { background: #d8a800; }
+.badge.brn { background: #e8561a; }
+.badge.psn, .badge.tox { background: #a040a0; }
+.badge.slp { background: #7a7a8c; }
+.badge.frz { background: #4aa8c8; }
+.badge.conf { background: #e0508a; }

@@ -1,84 +1,245 @@
-const { calcStats, calcDamage } = require('./damage');
+const { calcStats, calcDamage, stageMult, accMult, isSpecial } = require('./damage');
+const { getEffectiveness } = require('./typeChart');
 const pokemonData = require('../data/pokemon.json');
 const movesData = require('../data/moves.json');
 
 const pretty = s => s.replace(/-/g, ' ');
-const snap = p => ({ id: p.id, name: p.name, hp: p.hp, maxHp: p.maxHp });
+const roll = pct => Math.random() * 100 < pct;
+const freshStages = () => ({ atk: 0, def: 0, spa: 0, spd: 0, spe: 0, acc: 0, eva: 0 });
+const snap = p => ({ id: p.id, name: p.name, hp: p.hp, maxHp: p.maxHp, status: p.status, conf: p.confused > 0 });
 
-// build a level 50 Pokémon with its 4 best moves
+const STAT_KEY = { attack: 'atk', defense: 'def', 'special-attack': 'spa', 'special-defense': 'spd', speed: 'spe', accuracy: 'acc', evasion: 'eva' };
+const STAT_NAME = { atk: 'Attack', def: 'Defense', spa: 'Sp. Atk', spd: 'Sp. Def', spe: 'Speed', acc: 'accuracy', eva: 'evasiveness' };
+const AILMENT_CODE = { paralysis: 'par', burn: 'brn', poison: 'psn', sleep: 'slp', freeze: 'frz' };
+const STATUS_MSG = {
+  par: n => `${n} is paralyzed! It may be unable to move!`,
+  brn: n => `${n} was burned!`,
+  psn: n => `${n} was poisoned!`,
+  tox: n => `${n} was badly poisoned!`,
+  slp: n => `${n} fell asleep!`,
+  frz: n => `${n} was frozen solid!`
+};
+
+const FIXED = { 'seismic-toss': 50, 'night-shade': 50, 'dragon-rage': 40, 'sonic-boom': 20 };
+const SELF_KO = ['explosion', 'self-destruct'];
+// moves we have not built yet (charging, trapping, weather, etc.)
+const SKIP = new Set([
+  'solar-beam', 'sky-attack', 'razor-wind', 'skull-bash', 'dig', 'fly', 'bounce', 'dive',
+  'focus-punch', 'bide', 'counter', 'mirror-coat', 'rollout', 'ice-ball', 'fury-cutter',
+  'thrash', 'outrage', 'petal-dance', 'wrap', 'bind', 'fire-spin', 'clamp', 'whirlpool',
+  'future-sight', 'doom-desire', 'snore', 'spit-up', 'triple-kick', 'beat-up', 'uproar', 'endeavor'
+]);
+
+const isDamaging = m => !!m.power || !!FIXED[m.name] || m.name === 'super-fang' || m.category === 'ohko';
+
+function supported(m) {
+  if (SKIP.has(m.name)) return false;
+  if (isDamaging(m)) return true;
+  if (['leech-seed', 'splash', 'haze', 'reflect', 'light-screen', 'rest'].includes(m.name)) return true;
+  if (m.category === 'ailment') return m.ailment in AILMENT_CODE || m.ailment === 'confusion';
+  if (m.category === 'swagger') return true;
+  if (m.category === 'net-good-stats') return m.statChanges.length > 0;
+  if (m.category === 'heal') return m.healing > 0;
+  return false;
+}
+
+function rollHits(m) {
+  if (m.maxHits <= 1) return 1;
+  if (m.minHits === m.maxHits) return m.minHits;
+  const r = Math.random();
+  return r < 0.375 ? 2 : r < 0.75 ? 3 : r < 0.875 ? 4 : 5;
+}
+
+function resetVolatile(p) {
+  p.stages = freshStages();
+  p.confused = 0; p.flinch = false; p.seeded = false; p.recharge = false;
+  if (p.status === 'tox') p.toxic = 1;
+}
+
+// build a level 50 Pokémon: 3 damaging moves + 1 status move when possible
 function makePokemon(id) {
   const p = pokemonData[id];
   const stats = calcStats(p.stats);
 
   const known = p.learnset
-    .filter(l => l.level <= 50 && movesData[l.move])
+    .filter(l => l.level <= 50 && movesData[l.move] && supported(movesData[l.move]))
     .sort((a, b) => b.level - a.level);
 
-  const seen = new Set();
-  const chosen = [];
-  // prefer damaging moves, newest first
-  for (const l of known) {
-    const m = movesData[l.move];
-    if (m.power && !seen.has(l.move) && chosen.length < 4) {
-      seen.add(l.move);
-      chosen.push({ ...m, pp: m.pp });
-    }
-  }
-  // fill leftover slots with anything
-  for (const l of known) {
-    if (!seen.has(l.move) && chosen.length < 4) {
-      seen.add(l.move);
-      chosen.push({ ...movesData[l.move], pp: movesData[l.move].pp });
-    }
-  }
+  const uniq = [];
+  for (const l of known) if (!uniq.includes(l.move)) uniq.push(l.move);
+  const dmg = uniq.filter(n => isDamaging(movesData[n]));
+  const other = uniq.filter(n => !isDamaging(movesData[n]));
 
-  return { id: p.id, name: p.name, types: p.types, stats, maxHp: stats.hp, hp: stats.hp, moves: chosen };
+  const picked = [...dmg.slice(0, 3), ...other.slice(0, 1)];
+  for (const n of dmg.slice(3)) if (picked.length < 4) picked.push(n);
+  for (const n of other.slice(1)) if (picked.length < 4) picked.push(n);
+
+  return {
+    id: p.id, name: p.name, types: p.types, stats,
+    maxHp: stats.hp, hp: stats.hp,
+    moves: picked.map(n => ({ ...movesData[n] })),
+    status: null, sleep: 0, toxic: 0,
+    stages: freshStages(),
+    confused: 0, flinch: false, seeded: false, recharge: false
+  };
 }
 
 class Battle {
   constructor(team1, team2) {
-    this.sides = [{ team: team1, active: 0 }, { team: team2, active: 0 }];
+    this.sides = [
+      { team: team1, active: 0, reflect: 0, lightScreen: 0 },
+      { team: team2, active: 0, reflect: 0, lightScreen: 0 }
+    ];
     this.log = [];
     this.winner = null;
     this.needSwitch = [false, false];
+    this.moved = [false, false];
+    this.selfKo = null;
   }
 
   active(s) { return this.sides[s].team[this.sides[s].active]; }
   say(msg, extra = {}) { this.log.push({ text: msg, ...extra }); }
   alive(s) { return this.sides[s].team.some(p => p.hp > 0); }
+  effSpeed(p) { return Math.floor(p.stats.spe * stageMult(p.stages.spe) * (p.status === 'par' ? 0.25 : 1)); }
 
-  // action: { type: 'move', index: 0-3 } or { type: 'switch', index: teamIndex }
+  /* ---------- helpers that change HP / status ---------- */
+  hurt(s, amount, text) {
+    const p = this.active(s);
+    p.hp = Math.max(0, p.hp - amount);
+    this.say(text || `${pretty(p.name)} has ${p.hp}/${p.maxHp} HP left.`, { hit: s, hp: p.hp });
+    if (p.hp <= 0) this.say(`${pretty(p.name)} fainted!`, { faint: s });
+  }
+
+  heal(s, amount, text) {
+    const p = this.active(s);
+    p.hp = Math.min(p.maxHp, p.hp + amount);
+    this.say(text, { heal: s, hp: p.hp });
+  }
+
+  setStatus(s, code, text) {
+    const p = this.active(s);
+    p.status = code;
+    if (code === 'slp') p.sleep = 2 + Math.floor(Math.random() * 4); // 1-4 turns asleep
+    if (code === 'tox') p.toxic = 1;
+    this.say(text, { status: s, value: code });
+  }
+
+  inflict(s, ailment, move, quiet) {
+    const p = this.active(s);
+    const nm = pretty(p.name);
+
+    if (ailment === 'confusion') {
+      if (p.confused > 0) { if (!quiet) this.say(`${nm} is already confused!`); return; }
+      p.confused = 2 + Math.floor(Math.random() * 4);
+      return this.say(`${nm} became confused!`, { conf: s, value: true });
+    }
+
+    let code = AILMENT_CODE[ailment];
+    if (!code) { if (!quiet) this.say('But it failed!'); return; }
+    if (move.name === 'toxic') code = 'tox';
+    if (p.status) { if (!quiet) this.say('But it failed!'); return; }
+
+    const t = p.types;
+    const immune =
+      (code === 'brn' && t.includes('fire')) ||
+      (code === 'frz' && t.includes('ice')) ||
+      ((code === 'psn' || code === 'tox') && (t.includes('poison') || t.includes('steel')));
+    if (immune) { if (!quiet) this.say(`It doesn't affect ${nm}...`); return; }
+
+    this.setStatus(s, code, STATUS_MSG[code](nm));
+  }
+
+  changeStage(s, key, delta) {
+    const p = this.active(s);
+    const nm = pretty(p.name);
+    const cur = p.stages[key];
+    if (delta > 0 && cur >= 6) return this.say(`${nm}'s ${STAT_NAME[key]} won't go any higher!`);
+    if (delta < 0 && cur <= -6) return this.say(`${nm}'s ${STAT_NAME[key]} won't go any lower!`);
+    p.stages[key] = Math.max(-6, Math.min(6, cur + delta));
+    const word = delta >= 2 ? 'sharply rose!' : delta === 1 ? 'rose!' : delta <= -2 ? 'harshly fell!' : 'fell!';
+    this.say(`${nm}'s ${STAT_NAME[key]} ${word}`, { stat: s, dir: delta > 0 ? 'up' : 'down' });
+  }
+
+  /* ---------- the turn ---------- */
+  // action: { type: 'move', index } or { type: 'switch', index }
   turn(actions) {
+    if (this.winner !== null || this.needSwitch.some(x => x)) throw new Error('Cannot take a turn now');
     this.log = [];
-    if (this.winner || this.needSwitch.some(x => x)) throw new Error('Cannot take a turn now');
+    this.moved = [false, false];
+    this.selfKo = null;
 
-    const prio = s => actions[s].type === 'switch' ? 6 : (this.active(s).moves[actions[s].index].priority || 0);
-    const speed = s => this.active(s).stats.spe;
+    // a Pokémon that used Hyper Beam must recharge
+    actions = actions.map((a, s) => (a.type === 'move' && this.active(s).recharge ? { type: 'recharge' } : a));
 
-    let order = [0, 1];
+    const prio = s => {
+      const a = actions[s];
+      if (a.type === 'switch') return 6;
+      if (a.type === 'recharge') return 0;
+      return this.active(s).moves[a.index].priority || 0;
+    };
+    const speed = s => this.effSpeed(this.active(s));
+
+    let order;
     if (prio(0) !== prio(1)) order = prio(0) > prio(1) ? [0, 1] : [1, 0];
     else if (speed(0) !== speed(1)) order = speed(0) > speed(1) ? [0, 1] : [1, 0];
     else order = Math.random() < 0.5 ? [0, 1] : [1, 0];
 
     for (const s of order) {
-      if (this.winner) break;
-      if (this.active(s).hp <= 0) continue; // fainted before it could move
-      if (actions[s].type === 'switch') this.doSwitch(s, actions[s].index);
-      else this.doMove(s, actions[s].index);
+      const me = this.active(s);
+      if (me.hp <= 0) continue; // fainted before it could move
+      const a = actions[s];
+      if (a.type === 'switch') this.doSwitch(s, a.index);
+      else if (a.type === 'recharge') { me.recharge = false; this.say(`${pretty(me.name)} must recharge!`); }
+      else this.doMove(s, a.index);
+      this.moved[s] = true;
     }
 
+    // end of turn: burn, poison, Leech Seed, screens wearing off
+    for (const s of order) this.residual(s);
     for (const s of [0, 1]) {
-      if (!this.alive(s)) this.winner = 1 - s;
-      else if (this.active(s).hp <= 0) this.needSwitch[s] = true;
+      this.active(s).flinch = false;
+      for (const key of ['reflect', 'lightScreen']) {
+        if (this.sides[s][key] > 0 && --this.sides[s][key] === 0) {
+          this.say(`${pretty(this.active(s).name)}'s ${key === 'reflect' ? 'Reflect' : 'Light Screen'} wore off!`);
+        }
+      }
     }
+
+    const dead = [!this.alive(0), !this.alive(1)];
+    if (dead[0] && dead[1]) this.winner = this.selfKo !== null ? 1 - this.selfKo : Math.round(Math.random());
+    else if (dead[0]) this.winner = 1;
+    else if (dead[1]) this.winner = 0;
+    else for (const s of [0, 1]) if (this.active(s).hp <= 0) this.needSwitch[s] = true;
+
     if (this.winner !== null) this.say(`Player ${this.winner + 1} wins the battle!`);
     return this.log;
   }
 
+  residual(s) {
+    const p = this.active(s);
+    if (p.hp <= 0) return;
+    const nm = pretty(p.name);
+    const eighth = Math.max(1, Math.floor(p.maxHp / 8));
+
+    if (p.status === 'brn') this.hurt(s, eighth, `${nm} was hurt by its burn!`);
+    else if (p.status === 'psn') this.hurt(s, eighth, `${nm} was hurt by poison!`);
+    else if (p.status === 'tox') {
+      this.hurt(s, Math.max(1, Math.floor(p.maxHp * p.toxic / 16)), `${nm} was hurt by poison!`);
+      p.toxic = Math.min(15, p.toxic + 1);
+    }
+
+    if (p.hp > 0 && p.seeded) {
+      this.hurt(s, eighth, `${nm}'s health was sapped by Leech Seed!`);
+      const o = this.active(1 - s);
+      if (o.hp > 0) this.heal(1 - s, eighth, `${pretty(o.name)} restored a little HP!`);
+    }
+  }
+
   doSwitch(s, index) {
     const old = this.active(s);
+    resetVolatile(old);
     this.sides[s].active = index;
-   this.say(`Player ${s + 1} withdrew ${pretty(old.name)} and sent out ${pretty(this.active(s).name)}!`, { sent: s, mon: snap(this.active(s)) });
+    this.say(`Player ${s + 1} withdrew ${pretty(old.name)} and sent out ${pretty(this.active(s).name)}!`, { sent: s, mon: snap(this.active(s)) });
   }
 
   // used after a faint
@@ -86,10 +247,49 @@ class Battle {
     if (!this.needSwitch[s]) throw new Error('No switch needed');
     if (this.sides[s].team[index].hp <= 0) throw new Error('That Pokémon has fainted');
     this.log = [];
+    resetVolatile(this.active(s));
     this.sides[s].active = index;
     this.needSwitch[s] = false;
     this.say(`Player ${s + 1} sent out ${pretty(this.active(s).name)}!`, { sent: s, mon: snap(this.active(s)) });
     return this.log;
+  }
+
+  /* ---------- using a move ---------- */
+  // can the Pokémon act this turn? (sleep, freeze, flinch, confusion, paralysis)
+  canAct(s) {
+    const p = this.active(s);
+    const nm = pretty(p.name);
+
+    if (p.status === 'slp') {
+      p.sleep--;
+      if (p.sleep > 0) { this.say(`${nm} is fast asleep.`); return false; }
+      this.setStatus(s, null, `${nm} woke up!`);
+    }
+    if (p.status === 'frz') {
+      if (Math.random() < 0.2) this.setStatus(s, null, `${nm} thawed out!`);
+      else { this.say(`${nm} is frozen solid!`); return false; }
+    }
+    if (p.flinch) { this.say(`${nm} flinched and couldn't move!`); return false; }
+    if (p.confused > 0) {
+      p.confused--;
+      if (p.confused === 0) this.say(`${nm} snapped out of its confusion!`, { conf: s, value: false });
+      else {
+        this.say(`${nm} is confused!`);
+        if (Math.random() < 0.5) {
+          const A = Math.floor(p.stats.atk * stageMult(p.stages.atk));
+          const D = Math.max(1, Math.floor(p.stats.def * stageMult(p.stages.def)));
+          let dmg = Math.floor(Math.floor(22 * 40 * A / D) / 50) + 2;
+          dmg = Math.max(1, Math.floor(dmg * (85 + Math.floor(Math.random() * 16)) / 100));
+          this.hurt(s, Math.min(dmg, p.hp), 'It hurt itself in its confusion!');
+          return false;
+        }
+      }
+    }
+    if (p.status === 'par' && Math.random() < 0.25) {
+      this.say(`${nm} is fully paralyzed! It can't move!`);
+      return false;
+    }
+    return true;
   }
 
   doMove(s, index) {
@@ -97,28 +297,157 @@ class Battle {
     const def = this.active(1 - s);
     const move = atk.moves[index];
 
-    this.say(`${pretty(atk.name)} used ${pretty(move.name)}!`, { use: s });
+    if (!this.canAct(s)) return;
 
-    if (move.accuracy !== null && Math.random() * 100 >= move.accuracy) {
-      this.say(`${pretty(atk.name)}'s attack missed!`);
-      return;
+    this.say(`${pretty(atk.name)} used ${pretty(move.name)}!`, { use: s, mtype: move.type, atk: isDamaging(move) });
+    this.runMove(s, atk, def, move);
+
+    if (SELF_KO.includes(move.name) && atk.hp > 0) {
+      this.selfKo = s;
+      this.hurt(s, atk.hp, `${pretty(atk.name)} blew itself up!`);
     }
-    if (!move.power) {
-      this.say('But nothing happened. (status moves coming later)');
+  }
+
+  accurate(atk, def, move) {
+    if (move.accuracy === null || move.accuracy === undefined) return true;
+    if (move.category === 'ohko') return roll(move.accuracy);
+    const st = Math.max(-6, Math.min(6, atk.stages.acc - def.stages.eva));
+    return roll(move.accuracy * accMult(st));
+  }
+
+  runMove(s, atk, def, move) {
+    if (move.name === 'dream-eater' && def.status !== 'slp') return this.say('But it failed!');
+    if (!this.accurate(atk, def, move)) return this.say(`${pretty(atk.name)}'s attack missed!`);
+    if (move.category === 'ohko') return this.ohko(s, def, move);
+    if (isDamaging(move)) return this.attackMove(s, atk, def, move);
+    return this.statusMove(s, atk, def, move);
+  }
+
+  ohko(s, def, move) {
+    if (getEffectiveness(move.type, def.types) === 0) return this.say(`It doesn't affect ${pretty(def.name)}...`);
+    this.say("It's a one-hit KO!");
+    this.hurt(1 - s, def.hp);
+  }
+
+  attackMove(s, atk, def, move) {
+    const d = 1 - s;
+    let total = 0, n = 0, crit = false, eff = 1;
+
+    if (FIXED[move.name] || move.name === 'super-fang') {
+      eff = getEffectiveness(move.type, def.types);
+      if (eff > 0) { total = FIXED[move.name] || Math.max(1, Math.floor(def.hp / 2)); n = 1; }
+    } else {
+      const hits = rollHits(move);
+      const screen = isSpecial(move.type) ? this.sides[d].lightScreen > 0 : this.sides[d].reflect > 0;
+      for (let i = 0; i < hits; i++) {
+        const r = calcDamage(atk, def, move, { screen });
+        eff = r.effectiveness;
+        if (eff === 0) break;
+        total += r.damage; n++;
+        if (r.crit) crit = true;
+        if (total >= def.hp) break;
+      }
+    }
+
+    if (eff === 0) return this.say(`It doesn't affect ${pretty(def.name)}...`);
+
+    if (move.name === 'false-swipe') total = Math.min(total, def.hp - 1);
+    if (SELF_KO.includes(move.name)) total *= 2;
+    total = Math.min(total, def.hp);
+
+    if (n > 1) this.say(`Hit ${n} times!`);
+    if (crit) this.say('A critical hit!');
+    if (eff > 1) this.say("It's super effective!");
+    if (eff < 1) this.say("It's not very effective...");
+    this.hurt(d, total);
+
+    // fire thaws a frozen target
+    if (def.status === 'frz' && move.type === 'fire' && def.hp > 0 && total > 0) {
+      this.setStatus(d, null, `${pretty(def.name)} thawed out!`);
+    }
+
+    // drain and recoil
+    if (move.drain > 0 && total > 0) {
+      this.heal(s, Math.max(1, Math.floor(total * move.drain / 100)), `${pretty(def.name)} had its energy drained!`);
+    }
+    if (move.drain < 0 && total > 0) {
+      this.hurt(s, Math.max(1, Math.floor(total * -move.drain / 100)), `${pretty(atk.name)} was hurt by recoil!`);
+      if (atk.hp <= 0) this.selfKo = s;
+    }
+
+    // side effects on the target
+    if (def.hp > 0 && total > 0) {
+      if (move.flinchChance && !this.moved[d] && roll(move.flinchChance)) def.flinch = true;
+      if (move.ailment !== 'none' && move.ailmentChance && roll(move.ailmentChance)) this.inflict(d, move.ailment, move, true);
+      if (move.category === 'damage+lower' && move.statChanges.length && roll(move.statChance || 100)) {
+        for (const sc of move.statChanges) this.changeStage(d, STAT_KEY[sc.stat], sc.change);
+      }
+    }
+    // side effects on the user
+    if (atk.hp > 0 && move.category === 'damage+raise' && move.statChanges.length && roll(move.statChance || 100)) {
+      for (const sc of move.statChanges) this.changeStage(s, STAT_KEY[sc.stat], sc.change);
+    }
+
+    if (move.name === 'hyper-beam' && def.hp > 0) atk.recharge = true;
+  }
+
+  statusMove(s, atk, def, move) {
+    const d = 1 - s;
+    const n = move.name;
+    const nm = pretty(atk.name);
+    const dn = pretty(def.name);
+
+    if (n === 'splash') return this.say('But nothing happened!');
+
+    if (n === 'haze') {
+      atk.stages = freshStages(); def.stages = freshStages();
+      return this.say('All stat changes were eliminated!');
+    }
+
+    if (n === 'reflect' || n === 'light-screen') {
+      const key = n === 'reflect' ? 'reflect' : 'lightScreen';
+      if (this.sides[s][key] > 0) return this.say('But it failed!');
+      this.sides[s][key] = 5;
+      return this.say(`${nm} put up ${n === 'reflect' ? 'Reflect' : 'Light Screen'}!`);
+    }
+
+    if (n === 'rest') {
+      if (atk.hp >= atk.maxHp || atk.status === 'slp') return this.say('But it failed!');
+      atk.hp = atk.maxHp; atk.status = 'slp'; atk.sleep = 3; atk.toxic = 0;
+      return this.say(`${nm} slept and became healthy!`, { heal: s, hp: atk.hp, status: s, value: 'slp' });
+    }
+
+    if (n === 'leech-seed') {
+      if (def.types.includes('grass')) return this.say(`It doesn't affect ${dn}...`);
+      if (def.seeded) return this.say('But it failed!');
+      def.seeded = true;
+      return this.say(`${dn} was seeded!`);
+    }
+
+    if (move.category === 'heal' && move.healing > 0) {
+      if (atk.hp >= atk.maxHp) return this.say(`${nm}'s HP is full!`);
+      return this.heal(s, Math.max(1, Math.floor(atk.maxHp * move.healing / 100)), `${nm} regained health!`);
+    }
+
+    if (move.category === 'swagger') {
+      for (const sc of move.statChanges) this.changeStage(d, STAT_KEY[sc.stat], sc.change);
+      return this.inflict(d, 'confusion', move, false);
+    }
+
+    if (move.category === 'ailment') {
+      if (n === 'thunder-wave' && getEffectiveness('electric', def.types) === 0) {
+        return this.say(`It doesn't affect ${dn}...`);
+      }
+      return this.inflict(d, move.ailment, move, false);
+    }
+
+    if (move.statChanges.length) {
+      const target = move.target.startsWith('user') ? s : d;
+      for (const sc of move.statChanges) this.changeStage(target, STAT_KEY[sc.stat], sc.change);
       return;
     }
 
-    const r = calcDamage(atk, def, move);
-    if (r.effectiveness === 0) {
-      this.say(`It doesn't affect ${pretty(def.name)}...`);
-      return;
-    }
-    def.hp = Math.max(0, def.hp - r.damage);
-    if (r.crit) this.say('A critical hit!');
-    if (r.effectiveness > 1) this.say("It's super effective!");
-    if (r.effectiveness < 1) this.say("It's not very effective...");
-    this.say(`${pretty(def.name)} has ${def.hp}/${def.maxHp} HP left.`, { hit: 1 - s, hp: def.hp });
-    if (def.hp <= 0) this.say(`${pretty(def.name)} fainted!`, { faint: 1 - s });
+    this.say('But nothing happened!');
   }
 }
 

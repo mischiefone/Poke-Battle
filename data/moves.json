@@ -5,7 +5,19 @@
     "power": 45,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "tackle": {
     "name": "tackle",
@@ -13,7 +25,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "growl": {
     "name": "growl",
@@ -21,7 +45,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "leech-seed": {
     "name": "leech-seed",
@@ -29,7 +70,19 @@
     "power": null,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "leech-seed",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "growth": {
     "name": "growth",
@@ -37,7 +90,28 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      },
+      {
+        "stat": "special-attack",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "razor-leaf": {
     "name": "razor-leaf",
@@ -45,7 +119,19 @@
     "power": 55,
     "accuracy": 95,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 1
   },
   "solar-beam": {
     "name": "solar-beam",
@@ -53,7 +139,19 @@
     "power": 120,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "poison-powder": {
     "name": "poison-powder",
@@ -61,7 +159,19 @@
     "power": null,
     "accuracy": 75,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "poison",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sleep-powder": {
     "name": "sleep-powder",
@@ -69,7 +179,19 @@
     "power": null,
     "accuracy": 75,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "sleep",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sweet-scent": {
     "name": "sweet-scent",
@@ -77,7 +199,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "evasion",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "synthesis": {
     "name": "synthesis",
@@ -85,7 +224,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 50,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "scratch": {
     "name": "scratch",
@@ -93,7 +244,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "ember": {
     "name": "ember",
@@ -101,7 +264,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "burn",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "flamethrower": {
     "name": "flamethrower",
@@ -109,7 +284,19 @@
     "power": 90,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "burn",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "dragon-rage": {
     "name": "dragon-rage",
@@ -117,7 +304,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fire-spin": {
     "name": "fire-spin",
@@ -125,7 +324,19 @@
     "power": 35,
     "accuracy": 85,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "trap",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "smokescreen": {
     "name": "smokescreen",
@@ -133,7 +344,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "accuracy",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "slash": {
     "name": "slash",
@@ -141,7 +369,19 @@
     "power": 70,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 1
   },
   "scary-face": {
     "name": "scary-face",
@@ -149,7 +389,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "metal-claw": {
     "name": "metal-claw",
@@ -157,7 +414,24 @@
     "power": 50,
     "accuracy": 95,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-raise",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "wing-attack": {
     "name": "wing-attack",
@@ -165,7 +439,19 @@
     "power": 60,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "heat-wave": {
     "name": "heat-wave",
@@ -173,7 +459,19 @@
     "power": 95,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage-ailment",
+    "ailment": "burn",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "tail-whip": {
     "name": "tail-whip",
@@ -181,7 +479,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "bite": {
     "name": "bite",
@@ -189,7 +504,19 @@
     "power": 60,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 30,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "water-gun": {
     "name": "water-gun",
@@ -197,7 +524,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "hydro-pump": {
     "name": "hydro-pump",
@@ -205,7 +544,19 @@
     "power": 110,
     "accuracy": 80,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "withdraw": {
     "name": "withdraw",
@@ -213,7 +564,24 @@
     "power": null,
     "accuracy": null,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "skull-bash": {
     "name": "skull-bash",
@@ -221,7 +589,19 @@
     "power": 130,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "bubble": {
     "name": "bubble",
@@ -229,7 +609,24 @@
     "power": 40,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "protect": {
     "name": "protect",
@@ -237,7 +634,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 4
+    "priority": 4,
+    "target": "user",
+    "category": "unique",
+    "ailment": "protect",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rapid-spin": {
     "name": "rapid-spin",
@@ -245,7 +654,24 @@
     "power": 50,
     "accuracy": 100,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-raise",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 100,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rain-dance": {
     "name": "rain-dance",
@@ -253,7 +679,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "entire-field",
+    "category": "whole-field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "string-shot": {
     "name": "string-shot",
@@ -261,7 +699,24 @@
     "power": null,
     "accuracy": 95,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "harden": {
     "name": "harden",
@@ -269,7 +724,24 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "gust": {
     "name": "gust",
@@ -277,7 +749,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "whirlwind": {
     "name": "whirlwind",
@@ -285,7 +769,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": -6
+    "priority": -6,
+    "target": "selected-pokemon",
+    "category": "force-switch",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "supersonic": {
     "name": "supersonic",
@@ -293,7 +789,19 @@
     "power": null,
     "accuracy": 55,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "confusion",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "psybeam": {
     "name": "psybeam",
@@ -301,7 +809,19 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "confusion",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "stun-spore": {
     "name": "stun-spore",
@@ -309,7 +829,19 @@
     "power": null,
     "accuracy": 75,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "confusion": {
     "name": "confusion",
@@ -317,7 +849,19 @@
     "power": 50,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "confusion",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "safeguard": {
     "name": "safeguard",
@@ -325,7 +869,19 @@
     "power": null,
     "accuracy": null,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "users-field",
+    "category": "field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "silver-wind": {
     "name": "silver-wind",
@@ -333,7 +889,40 @@
     "power": 60,
     "accuracy": 100,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-raise",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      },
+      {
+        "stat": "defense",
+        "change": 1
+      },
+      {
+        "stat": "special-attack",
+        "change": 1
+      },
+      {
+        "stat": "special-defense",
+        "change": 1
+      },
+      {
+        "stat": "speed",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "poison-sting": {
     "name": "poison-sting",
@@ -341,7 +930,19 @@
     "power": 15,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "poison",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fury-attack": {
     "name": "fury-attack",
@@ -349,7 +950,19 @@
     "power": 15,
     "accuracy": 85,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "twineedle": {
     "name": "twineedle",
@@ -357,7 +970,19 @@
     "power": 25,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "poison",
+    "ailmentChance": 20,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 2,
+    "critRate": 0
   },
   "pin-missile": {
     "name": "pin-missile",
@@ -365,7 +990,19 @@
     "power": 25,
     "accuracy": 95,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "agility": {
     "name": "agility",
@@ -373,7 +1010,24 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": 2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rage": {
     "name": "rage",
@@ -381,7 +1035,19 @@
     "power": 20,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "focus-energy": {
     "name": "focus-energy",
@@ -389,7 +1055,19 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "pursuit": {
     "name": "pursuit",
@@ -397,7 +1075,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "endeavor": {
     "name": "endeavor",
@@ -405,7 +1095,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sand-attack": {
     "name": "sand-attack",
@@ -413,7 +1115,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "accuracy",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "quick-attack": {
     "name": "quick-attack",
@@ -421,7 +1140,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 30,
-    "priority": 1
+    "priority": 1,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mirror-move": {
     "name": "mirror-move",
@@ -429,7 +1160,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "feather-dance": {
     "name": "feather-dance",
@@ -437,7 +1180,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "hyper-fang": {
     "name": "hyper-fang",
@@ -445,7 +1205,19 @@
     "power": 80,
     "accuracy": 90,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 10,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "super-fang": {
     "name": "super-fang",
@@ -453,7 +1225,19 @@
     "power": null,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "leer": {
     "name": "leer",
@@ -461,7 +1245,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 100,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "peck": {
     "name": "peck",
@@ -469,7 +1270,19 @@
     "power": 35,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "drill-peck": {
     "name": "drill-peck",
@@ -477,7 +1290,19 @@
     "power": 80,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "aerial-ace": {
     "name": "aerial-ace",
@@ -485,7 +1310,19 @@
     "power": 60,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "wrap": {
     "name": "wrap",
@@ -493,7 +1330,19 @@
     "power": 15,
     "accuracy": 90,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "trap",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "acid": {
     "name": "acid",
@@ -501,7 +1350,24 @@
     "power": 40,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "special-defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "screech": {
     "name": "screech",
@@ -509,7 +1375,24 @@
     "power": null,
     "accuracy": 85,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "haze": {
     "name": "haze",
@@ -517,7 +1400,19 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "entire-field",
+    "category": "whole-field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "glare": {
     "name": "glare",
@@ -525,7 +1420,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "stockpile": {
     "name": "stockpile",
@@ -533,7 +1440,28 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": 1
+      },
+      {
+        "stat": "special-defense",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "spit-up": {
     "name": "spit-up",
@@ -541,7 +1469,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "swallow": {
     "name": "swallow",
@@ -549,7 +1489,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 25,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "slam": {
     "name": "slam",
@@ -557,7 +1509,19 @@
     "power": 80,
     "accuracy": 75,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "thunder-shock": {
     "name": "thunder-shock",
@@ -565,7 +1529,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "thunderbolt": {
     "name": "thunderbolt",
@@ -573,7 +1549,19 @@
     "power": 90,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "thunder-wave": {
     "name": "thunder-wave",
@@ -581,7 +1569,19 @@
     "power": null,
     "accuracy": 90,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "thunder": {
     "name": "thunder",
@@ -589,7 +1589,19 @@
     "power": 110,
     "accuracy": 70,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "double-team": {
     "name": "double-team",
@@ -597,7 +1609,24 @@
     "power": null,
     "accuracy": null,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "evasion",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "light-screen": {
     "name": "light-screen",
@@ -605,7 +1634,19 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "users-field",
+    "category": "field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "defense-curl": {
     "name": "defense-curl",
@@ -613,7 +1654,24 @@
     "power": null,
     "accuracy": null,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "swift": {
     "name": "swift",
@@ -621,7 +1679,19 @@
     "power": 60,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fury-swipes": {
     "name": "fury-swipes",
@@ -629,7 +1699,19 @@
     "power": 18,
     "accuracy": 80,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "sandstorm": {
     "name": "sandstorm",
@@ -637,7 +1719,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "entire-field",
+    "category": "whole-field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sand-tomb": {
     "name": "sand-tomb",
@@ -645,7 +1739,19 @@
     "power": 35,
     "accuracy": 85,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "trap",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "double-kick": {
     "name": "double-kick",
@@ -653,7 +1759,19 @@
     "power": 30,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 2,
+    "critRate": 0
   },
   "crunch": {
     "name": "crunch",
@@ -661,7 +1779,24 @@
     "power": 80,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 20,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "flatter": {
     "name": "flatter",
@@ -669,7 +1804,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "swagger",
+    "ailment": "confusion",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "special-attack",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "helping-hand": {
     "name": "helping-hand",
@@ -677,7 +1829,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 5
+    "priority": 5,
+    "target": "ally",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "body-slam": {
     "name": "body-slam",
@@ -685,7 +1849,19 @@
     "power": 85,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "superpower": {
     "name": "superpower",
@@ -693,7 +1869,28 @@
     "power": 120,
     "accuracy": 100,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-raise",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 100,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": -1
+      },
+      {
+        "stat": "defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "horn-attack": {
     "name": "horn-attack",
@@ -701,7 +1898,19 @@
     "power": 65,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "horn-drill": {
     "name": "horn-drill",
@@ -709,7 +1918,19 @@
     "power": null,
     "accuracy": 30,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ohko",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "thrash": {
     "name": "thrash",
@@ -717,7 +1938,19 @@
     "power": 120,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "random-opponent",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "megahorn": {
     "name": "megahorn",
@@ -725,7 +1958,19 @@
     "power": 120,
     "accuracy": 85,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "pound": {
     "name": "pound",
@@ -733,7 +1978,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "double-slap": {
     "name": "double-slap",
@@ -741,7 +1998,19 @@
     "power": 15,
     "accuracy": 85,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "sing": {
     "name": "sing",
@@ -749,7 +2018,19 @@
     "power": null,
     "accuracy": 55,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "sleep",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "minimize": {
     "name": "minimize",
@@ -757,7 +2038,24 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "evasion",
+        "change": 2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "metronome": {
     "name": "metronome",
@@ -765,7 +2063,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "encore": {
     "name": "encore",
@@ -773,7 +2083,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "moonlight": {
     "name": "moonlight",
@@ -781,7 +2103,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 50,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "follow-me": {
     "name": "follow-me",
@@ -789,7 +2123,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 2
+    "priority": 2,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "meteor-mash": {
     "name": "meteor-mash",
@@ -797,7 +2143,24 @@
     "power": 90,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-raise",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 20,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "cosmic-power": {
     "name": "cosmic-power",
@@ -805,7 +2168,28 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": 1
+      },
+      {
+        "stat": "special-defense",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "roar": {
     "name": "roar",
@@ -813,7 +2197,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": -6
+    "priority": -6,
+    "target": "selected-pokemon",
+    "category": "force-switch",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "confuse-ray": {
     "name": "confuse-ray",
@@ -821,7 +2217,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "confusion",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "will-o-wisp": {
     "name": "will-o-wisp",
@@ -829,7 +2237,19 @@
     "power": null,
     "accuracy": 85,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "burn",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "imprison": {
     "name": "imprison",
@@ -837,7 +2257,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "grudge": {
     "name": "grudge",
@@ -845,7 +2277,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "double-edge": {
     "name": "double-edge",
@@ -853,7 +2297,19 @@
     "power": 120,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": -33,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "disable": {
     "name": "disable",
@@ -861,7 +2317,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "disable",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mimic": {
     "name": "mimic",
@@ -869,7 +2337,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rest": {
     "name": "rest",
@@ -877,7 +2357,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rollout": {
     "name": "rollout",
@@ -885,7 +2377,19 @@
     "power": 30,
     "accuracy": 90,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "hyper-voice": {
     "name": "hyper-voice",
@@ -893,7 +2397,19 @@
     "power": 90,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "leech-life": {
     "name": "leech-life",
@@ -901,7 +2417,19 @@
     "power": 80,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 50,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mean-look": {
     "name": "mean-look",
@@ -909,7 +2437,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "poison-fang": {
     "name": "poison-fang",
@@ -917,7 +2457,19 @@
     "power": 50,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "poison",
+    "ailmentChance": 50,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "astonish": {
     "name": "astonish",
@@ -925,7 +2477,19 @@
     "power": 30,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 30,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "air-cutter": {
     "name": "air-cutter",
@@ -933,7 +2497,19 @@
     "power": 60,
     "accuracy": 95,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 1
   },
   "absorb": {
     "name": "absorb",
@@ -941,7 +2517,19 @@
     "power": 20,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 50,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "petal-dance": {
     "name": "petal-dance",
@@ -949,7 +2537,19 @@
     "power": 120,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "random-opponent",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mega-drain": {
     "name": "mega-drain",
@@ -957,7 +2557,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 50,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "aromatherapy": {
     "name": "aromatherapy",
@@ -965,7 +2577,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user-and-allies",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "spore": {
     "name": "spore",
@@ -973,7 +2597,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "sleep",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "giga-drain": {
     "name": "giga-drain",
@@ -981,7 +2617,19 @@
     "power": 75,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 50,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "psychic": {
     "name": "psychic",
@@ -989,7 +2637,24 @@
     "power": 90,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "special-defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "foresight": {
     "name": "foresight",
@@ -997,7 +2662,19 @@
     "power": null,
     "accuracy": null,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "no-type-immunity",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "earthquake": {
     "name": "earthquake",
@@ -1005,7 +2682,19 @@
     "power": 100,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "all-other-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fissure": {
     "name": "fissure",
@@ -1013,7 +2702,19 @@
     "power": null,
     "accuracy": 30,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ohko",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "dig": {
     "name": "dig",
@@ -1021,7 +2722,19 @@
     "power": 80,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mud-slap": {
     "name": "mud-slap",
@@ -1029,7 +2742,24 @@
     "power": 20,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 100,
+    "statChanges": [
+      {
+        "stat": "accuracy",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "magnitude": {
     "name": "magnitude",
@@ -1037,7 +2767,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "all-other-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "tri-attack": {
     "name": "tri-attack",
@@ -1045,7 +2787,19 @@
     "power": 80,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "unknown",
+    "ailmentChance": 20,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "pay-day": {
     "name": "pay-day",
@@ -1053,7 +2807,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "feint-attack": {
     "name": "feint-attack",
@@ -1061,7 +2827,19 @@
     "power": 60,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "swagger": {
     "name": "swagger",
@@ -1069,7 +2847,24 @@
     "power": null,
     "accuracy": 85,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "swagger",
+    "ailment": "confusion",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fake-out": {
     "name": "fake-out",
@@ -1077,7 +2872,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 10,
-    "priority": 3
+    "priority": 3,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 100,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "psych-up": {
     "name": "psych-up",
@@ -1085,7 +2892,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "water-sport": {
     "name": "water-sport",
@@ -1093,7 +2912,19 @@
     "power": null,
     "accuracy": null,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "entire-field",
+    "category": "whole-field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "karate-chop": {
     "name": "karate-chop",
@@ -1101,7 +2932,19 @@
     "power": 50,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 1
   },
   "low-kick": {
     "name": "low-kick",
@@ -1109,7 +2952,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "seismic-toss": {
     "name": "seismic-toss",
@@ -1117,7 +2972,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "cross-chop": {
     "name": "cross-chop",
@@ -1125,7 +2992,19 @@
     "power": 100,
     "accuracy": 80,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 1
   },
   "take-down": {
     "name": "take-down",
@@ -1133,7 +3012,19 @@
     "power": 90,
     "accuracy": 85,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": -25,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "flame-wheel": {
     "name": "flame-wheel",
@@ -1141,7 +3032,19 @@
     "power": 60,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "burn",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "odor-sleuth": {
     "name": "odor-sleuth",
@@ -1149,7 +3052,19 @@
     "power": null,
     "accuracy": null,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "no-type-immunity",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "extreme-speed": {
     "name": "extreme-speed",
@@ -1157,7 +3072,19 @@
     "power": 80,
     "accuracy": 100,
     "pp": 5,
-    "priority": 2
+    "priority": 2,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "hypnosis": {
     "name": "hypnosis",
@@ -1165,7 +3092,19 @@
     "power": null,
     "accuracy": 60,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "sleep",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "belly-drum": {
     "name": "belly-drum",
@@ -1173,7 +3112,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "submission": {
     "name": "submission",
@@ -1181,7 +3132,19 @@
     "power": 80,
     "accuracy": 80,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": -25,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mind-reader": {
     "name": "mind-reader",
@@ -1189,7 +3152,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "teleport": {
     "name": "teleport",
@@ -1197,7 +3172,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": -6
+    "priority": -6,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "recover": {
     "name": "recover",
@@ -1205,7 +3192,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 50,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "reflect": {
     "name": "reflect",
@@ -1213,7 +3212,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "users-field",
+    "category": "field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "kinesis": {
     "name": "kinesis",
@@ -1221,7 +3232,24 @@
     "power": null,
     "accuracy": 80,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "accuracy",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "future-sight": {
     "name": "future-sight",
@@ -1229,7 +3257,19 @@
     "power": 120,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "trick": {
     "name": "trick",
@@ -1237,7 +3277,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "role-play": {
     "name": "role-play",
@@ -1245,7 +3297,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "calm-mind": {
     "name": "calm-mind",
@@ -1253,7 +3317,28 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "special-attack",
+        "change": 1
+      },
+      {
+        "stat": "special-defense",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "dynamic-punch": {
     "name": "dynamic-punch",
@@ -1261,7 +3346,19 @@
     "power": 100,
     "accuracy": 50,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "confusion",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "vital-throw": {
     "name": "vital-throw",
@@ -1269,7 +3366,19 @@
     "power": 70,
     "accuracy": null,
     "pp": 10,
-    "priority": -1
+    "priority": -1,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "revenge": {
     "name": "revenge",
@@ -1277,7 +3386,19 @@
     "power": 60,
     "accuracy": 100,
     "pp": 10,
-    "priority": -4
+    "priority": -4,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "bubble-beam": {
     "name": "bubble-beam",
@@ -1285,7 +3406,24 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "barrier": {
     "name": "barrier",
@@ -1293,7 +3431,24 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": 2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "constrict": {
     "name": "constrict",
@@ -1301,7 +3456,24 @@
     "power": 10,
     "accuracy": 100,
     "pp": 35,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rock-throw": {
     "name": "rock-throw",
@@ -1309,7 +3481,19 @@
     "power": 50,
     "accuracy": 90,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "self-destruct": {
     "name": "self-destruct",
@@ -1317,7 +3501,19 @@
     "power": 200,
     "accuracy": 100,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "all-other-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "explosion": {
     "name": "explosion",
@@ -1325,7 +3521,19 @@
     "power": 250,
     "accuracy": 100,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "all-other-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mud-sport": {
     "name": "mud-sport",
@@ -1333,7 +3541,19 @@
     "power": null,
     "accuracy": null,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "entire-field",
+    "category": "whole-field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rock-blast": {
     "name": "rock-blast",
@@ -1341,7 +3561,19 @@
     "power": 25,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "stomp": {
     "name": "stomp",
@@ -1349,7 +3581,19 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 30,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fire-blast": {
     "name": "fire-blast",
@@ -1357,7 +3601,19 @@
     "power": 110,
     "accuracy": 85,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "burn",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "bounce": {
     "name": "bounce",
@@ -1365,7 +3621,19 @@
     "power": 85,
     "accuracy": 85,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "headbutt": {
     "name": "headbutt",
@@ -1373,7 +3641,19 @@
     "power": 70,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 30,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "amnesia": {
     "name": "amnesia",
@@ -1381,7 +3661,24 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "special-defense",
+        "change": 2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "curse": {
     "name": "curse",
@@ -1389,7 +3686,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "specific-move",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "yawn": {
     "name": "yawn",
@@ -1397,7 +3706,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "yawn",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sonic-boom": {
     "name": "sonic-boom",
@@ -1405,7 +3726,19 @@
     "power": null,
     "accuracy": 90,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "zap-cannon": {
     "name": "zap-cannon",
@@ -1413,7 +3746,19 @@
     "power": 120,
     "accuracy": 50,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "lock-on": {
     "name": "lock-on",
@@ -1421,7 +3766,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "spark": {
     "name": "spark",
@@ -1429,7 +3786,19 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "metal-sound": {
     "name": "metal-sound",
@@ -1437,7 +3806,24 @@
     "power": null,
     "accuracy": 85,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "special-defense",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "swords-dance": {
     "name": "swords-dance",
@@ -1445,7 +3831,24 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "false-swipe": {
     "name": "false-swipe",
@@ -1453,7 +3856,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fury-cutter": {
     "name": "fury-cutter",
@@ -1461,7 +3876,19 @@
     "power": 40,
     "accuracy": 95,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "knock-off": {
     "name": "knock-off",
@@ -1469,7 +3896,19 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "uproar": {
     "name": "uproar",
@@ -1477,7 +3916,19 @@
     "power": 90,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "random-opponent",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "ice-beam": {
     "name": "ice-beam",
@@ -1485,7 +3936,19 @@
     "power": 90,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "freeze",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "aurora-beam": {
     "name": "aurora-beam",
@@ -1493,7 +3956,24 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "icy-wind": {
     "name": "icy-wind",
@@ -1501,7 +3981,24 @@
     "power": 55,
     "accuracy": 95,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 100,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "signal-beam": {
     "name": "signal-beam",
@@ -1509,7 +4006,19 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "confusion",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sheer-cold": {
     "name": "sheer-cold",
@@ -1517,7 +4026,19 @@
     "power": null,
     "accuracy": 30,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ohko",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sludge": {
     "name": "sludge",
@@ -1525,7 +4046,19 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "poison",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "poison-gas": {
     "name": "poison-gas",
@@ -1533,7 +4066,19 @@
     "power": null,
     "accuracy": 90,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "ailment",
+    "ailment": "poison",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "acid-armor": {
     "name": "acid-armor",
@@ -1541,7 +4086,24 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": 2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sludge-bomb": {
     "name": "sludge-bomb",
@@ -1549,7 +4111,19 @@
     "power": 90,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "poison",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "memento": {
     "name": "memento",
@@ -1557,7 +4131,28 @@
     "power": null,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": -2
+      },
+      {
+        "stat": "special-attack",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "clamp": {
     "name": "clamp",
@@ -1565,7 +4160,19 @@
     "power": 35,
     "accuracy": 85,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "trap",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "icicle-spear": {
     "name": "icicle-spear",
@@ -1573,7 +4180,19 @@
     "power": 25,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "spike-cannon": {
     "name": "spike-cannon",
@@ -1581,7 +4200,19 @@
     "power": 20,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "spikes": {
     "name": "spikes",
@@ -1589,7 +4220,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "opponents-field",
+    "category": "field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "night-shade": {
     "name": "night-shade",
@@ -1597,7 +4240,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "lick": {
     "name": "lick",
@@ -1605,7 +4260,19 @@
     "power": 30,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "dream-eater": {
     "name": "dream-eater",
@@ -1613,7 +4280,19 @@
     "power": 100,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 50,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "nightmare": {
     "name": "nightmare",
@@ -1621,7 +4300,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "nightmare",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "spite": {
     "name": "spite",
@@ -1629,7 +4320,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "destiny-bond": {
     "name": "destiny-bond",
@@ -1637,7 +4340,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "shadow-ball": {
     "name": "shadow-ball",
@@ -1645,7 +4360,24 @@
     "power": 80,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 20,
+    "statChanges": [
+      {
+        "stat": "special-defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "shadow-punch": {
     "name": "shadow-punch",
@@ -1653,7 +4385,19 @@
     "power": 60,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "bind": {
     "name": "bind",
@@ -1661,7 +4405,19 @@
     "power": 15,
     "accuracy": 85,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "trap",
+    "ailmentChance": 100,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "dragon-breath": {
     "name": "dragon-breath",
@@ -1669,7 +4425,19 @@
     "power": 60,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 30,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "iron-tail": {
     "name": "iron-tail",
@@ -1677,7 +4445,24 @@
     "power": 100,
     "accuracy": 75,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 30,
+    "statChanges": [
+      {
+        "stat": "defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "meditate": {
     "name": "meditate",
@@ -1685,7 +4470,24 @@
     "power": null,
     "accuracy": null,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "vice-grip": {
     "name": "vice-grip",
@@ -1693,7 +4495,19 @@
     "power": 55,
     "accuracy": 100,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "guillotine": {
     "name": "guillotine",
@@ -1701,7 +4515,19 @@
     "power": null,
     "accuracy": 30,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ohko",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "crabhammer": {
     "name": "crabhammer",
@@ -1709,7 +4535,19 @@
     "power": 100,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 1
   },
   "flail": {
     "name": "flail",
@@ -1717,7 +4555,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mud-shot": {
     "name": "mud-shot",
@@ -1725,7 +4575,24 @@
     "power": 55,
     "accuracy": 95,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-lower",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 100,
+    "statChanges": [
+      {
+        "stat": "speed",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mirror-coat": {
     "name": "mirror-coat",
@@ -1733,7 +4600,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": -5
+    "priority": -5,
+    "target": "specific-move",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "charge": {
     "name": "charge",
@@ -1741,7 +4620,24 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "special-defense",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "barrage": {
     "name": "barrage",
@@ -1749,7 +4645,19 @@
     "power": 15,
     "accuracy": 85,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "egg-bomb": {
     "name": "egg-bomb",
@@ -1757,7 +4665,19 @@
     "power": 100,
     "accuracy": 75,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "bone-club": {
     "name": "bone-club",
@@ -1765,7 +4685,19 @@
     "power": 65,
     "accuracy": 85,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 10,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "bonemerang": {
     "name": "bonemerang",
@@ -1773,7 +4705,19 @@
     "power": 50,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 2,
+    "critRate": 0
   },
   "bone-rush": {
     "name": "bone-rush",
@@ -1781,7 +4725,19 @@
     "power": 25,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "mega-kick": {
     "name": "mega-kick",
@@ -1789,7 +4745,19 @@
     "power": 120,
     "accuracy": 75,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "jump-kick": {
     "name": "jump-kick",
@@ -1797,7 +4765,19 @@
     "power": 100,
     "accuracy": 95,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "rolling-kick": {
     "name": "rolling-kick",
@@ -1805,7 +4785,19 @@
     "power": 60,
     "accuracy": 85,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 30,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "high-jump-kick": {
     "name": "high-jump-kick",
@@ -1813,7 +4805,19 @@
     "power": 130,
     "accuracy": 90,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "reversal": {
     "name": "reversal",
@@ -1821,7 +4825,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "endure": {
     "name": "endure",
@@ -1829,7 +4845,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 4
+    "priority": 4,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "brick-break": {
     "name": "brick-break",
@@ -1837,7 +4865,19 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "comet-punch": {
     "name": "comet-punch",
@@ -1845,7 +4885,19 @@
     "power": 18,
     "accuracy": 85,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 2,
+    "maxHits": 5,
+    "critRate": 0
   },
   "mega-punch": {
     "name": "mega-punch",
@@ -1853,7 +4905,19 @@
     "power": 80,
     "accuracy": 85,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fire-punch": {
     "name": "fire-punch",
@@ -1861,7 +4925,19 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "burn",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "ice-punch": {
     "name": "ice-punch",
@@ -1869,7 +4945,19 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "freeze",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "thunder-punch": {
     "name": "thunder-punch",
@@ -1877,7 +4965,19 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "paralysis",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "counter": {
     "name": "counter",
@@ -1885,7 +4985,19 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": -5
+    "priority": -5,
+    "target": "specific-move",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mach-punch": {
     "name": "mach-punch",
@@ -1893,7 +5005,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 30,
-    "priority": 1
+    "priority": 1,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "detect": {
     "name": "detect",
@@ -1901,7 +5025,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 4
+    "priority": 4,
+    "target": "user",
+    "category": "unique",
+    "ailment": "protect",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sky-uppercut": {
     "name": "sky-uppercut",
@@ -1909,7 +5045,19 @@
     "power": 85,
     "accuracy": 90,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "refresh": {
     "name": "refresh",
@@ -1917,7 +5065,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "smog": {
     "name": "smog",
@@ -1925,7 +5085,19 @@
     "power": 30,
     "accuracy": 70,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "poison",
+    "ailmentChance": 40,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "soft-boiled": {
     "name": "soft-boiled",
@@ -1933,7 +5105,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "heal",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 50,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "ingrain": {
     "name": "ingrain",
@@ -1941,7 +5125,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "ailment",
+    "ailment": "ingrain",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "tickle": {
     "name": "tickle",
@@ -1949,7 +5145,28 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": -1
+      },
+      {
+        "stat": "defense",
+        "change": -1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "dizzy-punch": {
     "name": "dizzy-punch",
@@ -1957,7 +5174,19 @@
     "power": 70,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-ailment",
+    "ailment": "confusion",
+    "ailmentChance": 20,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "twister": {
     "name": "twister",
@@ -1965,7 +5194,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 20,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "dragon-dance": {
     "name": "dragon-dance",
@@ -1973,7 +5214,28 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      },
+      {
+        "stat": "speed",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "waterfall": {
     "name": "waterfall",
@@ -1981,7 +5243,19 @@
     "power": 80,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 20,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "camouflage": {
     "name": "camouflage",
@@ -1989,7 +5263,19 @@
     "power": null,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "substitute": {
     "name": "substitute",
@@ -1997,7 +5283,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "baton-pass": {
     "name": "baton-pass",
@@ -2005,7 +5303,19 @@
     "power": null,
     "accuracy": null,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "recycle": {
     "name": "recycle",
@@ -2013,7 +5323,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "magical-leaf": {
     "name": "magical-leaf",
@@ -2021,7 +5343,19 @@
     "power": 60,
     "accuracy": null,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "blizzard": {
     "name": "blizzard",
@@ -2029,7 +5363,19 @@
     "power": 110,
     "accuracy": 70,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage-ailment",
+    "ailment": "freeze",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "lovely-kiss": {
     "name": "lovely-kiss",
@@ -2037,7 +5383,19 @@
     "power": null,
     "accuracy": 75,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "ailment",
+    "ailment": "sleep",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "powder-snow": {
     "name": "powder-snow",
@@ -2045,7 +5403,19 @@
     "power": 40,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "all-opponents",
+    "category": "damage-ailment",
+    "ailment": "freeze",
+    "ailmentChance": 10,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "perish-song": {
     "name": "perish-song",
@@ -2053,7 +5423,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "all-pokemon",
+    "category": "ailment",
+    "ailment": "perish-song",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "fake-tears": {
     "name": "fake-tears",
@@ -2061,7 +5443,24 @@
     "power": null,
     "accuracy": 100,
     "pp": 20,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "special-defense",
+        "change": -2
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sunny-day": {
     "name": "sunny-day",
@@ -2069,7 +5468,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "entire-field",
+    "category": "whole-field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "splash": {
     "name": "splash",
@@ -2077,7 +5488,19 @@
     "power": null,
     "accuracy": null,
     "pp": 40,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "hyper-beam": {
     "name": "hyper-beam",
@@ -2085,7 +5508,19 @@
     "power": 150,
     "accuracy": 90,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "mist": {
     "name": "mist",
@@ -2093,7 +5528,19 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "users-field",
+    "category": "field-effect",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "transform": {
     "name": "transform",
@@ -2101,7 +5548,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sharpen": {
     "name": "sharpen",
@@ -2109,7 +5568,24 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "net-good-stats",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "conversion": {
     "name": "conversion",
@@ -2117,7 +5593,19 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "conversion-2": {
     "name": "conversion-2",
@@ -2125,7 +5613,19 @@
     "power": null,
     "accuracy": null,
     "pp": 30,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "ancient-power": {
     "name": "ancient-power",
@@ -2133,7 +5633,40 @@
     "power": 60,
     "accuracy": 100,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage-raise",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 10,
+    "statChanges": [
+      {
+        "stat": "attack",
+        "change": 1
+      },
+      {
+        "stat": "defense",
+        "change": 1
+      },
+      {
+        "stat": "special-attack",
+        "change": 1
+      },
+      {
+        "stat": "special-defense",
+        "change": 1
+      },
+      {
+        "stat": "speed",
+        "change": 1
+      }
+    ],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "snore": {
     "name": "snore",
@@ -2141,7 +5674,19 @@
     "power": 50,
     "accuracy": 100,
     "pp": 15,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 30,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sleep-talk": {
     "name": "sleep-talk",
@@ -2149,7 +5694,19 @@
     "power": null,
     "accuracy": null,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "user",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "block": {
     "name": "block",
@@ -2157,7 +5714,19 @@
     "power": null,
     "accuracy": null,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "unique",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "covet": {
     "name": "covet",
@@ -2165,7 +5734,19 @@
     "power": 60,
     "accuracy": 100,
     "pp": 25,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   },
   "sky-attack": {
     "name": "sky-attack",
@@ -2173,7 +5754,19 @@
     "power": 140,
     "accuracy": 90,
     "pp": 5,
-    "priority": 0
+    "priority": 0,
+    "target": "selected-pokemon",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 30,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 1
   },
   "outrage": {
     "name": "outrage",
@@ -2181,6 +5774,18 @@
     "power": 120,
     "accuracy": 100,
     "pp": 10,
-    "priority": 0
+    "priority": 0,
+    "target": "random-opponent",
+    "category": "damage",
+    "ailment": "none",
+    "ailmentChance": 0,
+    "flinchChance": 0,
+    "statChance": 0,
+    "statChanges": [],
+    "drain": 0,
+    "healing": 0,
+    "minHits": 1,
+    "maxHits": 1,
+    "critRate": 0
   }
 }
