@@ -192,6 +192,11 @@ $('joinBtn').onclick = async () => {
   if (!payload) return;
   socket.emit('joinRoom', code, payload, r => { if (r.error) setInfo(r.error); });
 };
+$('soloBtn').onclick = async () => {
+  const payload = await readyTeam();
+  if (!payload) return;
+  socket.emit('soloStart', payload, $('botLevel').value, r => { if (r && r.error) setInfo(r.error); });
+};
 
 /* =============== BATTLE =============== */
 let shown = null;        // what is currently drawn: { me, opp }

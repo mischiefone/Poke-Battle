@@ -1,6 +1,7 @@
 const express = require('express');
 const http = require('http');
 const { Server } = require('socket.io');
+const { botAction, botPickSwitch, makeBotTeam } = require('./bot');
 const { Battle, makePokemon, learnableMoves, defaultMoves, moveCard } = require('./battle');
 
 const app = express();
@@ -77,10 +78,22 @@ function personalize(e, s) {
 }
 
 function broadcast(room, log) {
-  [0, 1].forEach(s => io.to(room.players[s]).emit('update', {
-    log: log.map(e => personalize(e, s)),
-    state: view(room, s)
-  }));
+  [0, 1].forEach(s => {
+    if (!room.players[s]) return; // the bot has no screen
+    io.to(room.players[s]).emit('update', {
+      log: log.map(e => personalize(e, s)),
+      state: view(room, s)
+    });
+  });
+}
+
+// in a bot battle, the bot replaces its own fainted Pokémon right away
+function withBotSwitch(room, log) {
+  const b = room.battle;
+  if (room.bot && b.winner === null && b.needSwitch[1]) {
+    return log.concat(b.forceSwitch(1, botPickSwitch(b, 1, room.bot.level)));
+  }
+  return log;
 }
 
 function validAction(b, s, a) {
@@ -99,6 +112,29 @@ function validAction(b, s, a) {
 }
 
 io.on('connection', socket => {
+    socket.on('soloStart', (team, level, cb) => {
+    if (typeof cb !== 'function') return;
+    if (!validTeam(team)) return cb({ error: 'Pick 1 to 6 Pokémon first' });
+    if (!['easy', 'normal', 'hard'].includes(level)) level = 'normal';
+
+    // leave an old room if this player had one
+    const old = socket.data && socket.data.code;
+    if (old && rooms[old]) { socket.to(old).emit('opponentLeft'); socket.leave(old); delete rooms[old]; }
+
+    const code = makeCode();
+    const botIds = makeBotTeam(team.length, level);
+    const room = {
+      players: [socket.id, null], bot: { level },
+      teams: [team, botIds.map(id => ({ id }))], pending: [null, null],
+      battle: new Battle(team.map(e => makePokemon(e.id, e.moves)), botIds.map(id => makePokemon(id)))
+    };
+    rooms[code] = room;
+    socket.data = { code, side: 0 };
+    socket.join(code);
+    cb({ ok: true });
+    broadcast(room, [{ text: 'A trainer bot challenges you to a battle!' }]);
+  });
+
   socket.on('createRoom', (team, cb) => {
     if (!validTeam(team)) return cb({ error: 'Pick 1 to 6 Pokémon (ids 1-151)' });
     const code = makeCode();
@@ -125,7 +161,7 @@ io.on('connection', socket => {
     broadcast(room, [{ text: 'Battle started!' }]);
   });
 
-  socket.on('action', a => {
+    socket.on('action', a => {
     const { code, side: s } = socket.data || {};
     const room = rooms[code];
     if (!room || !room.battle) return;
@@ -140,11 +176,20 @@ io.on('connection', socket => {
 
     if (!validAction(b, s, a)) return socket.emit('errorMsg', 'Invalid action');
     room.pending[s] = a;
+
+    if (room.bot) {
+      try { room.pending[1] = botAction(b, 1, room.bot.level); }
+      catch (err) {
+        console.error(err);
+        room.pending[1] = { type: 'move', index: Math.max(0, b.active(1).moves.findIndex(m => m.pp > 0)) };
+      }
+    }
+
     if (room.pending[0] && room.pending[1]) {
-            try {
+      try {
         const log = b.turn(room.pending);
         room.pending = [null, null];
-        broadcast(room, log);
+        broadcast(room, withBotSwitch(room, log));
       } catch (err) {
         console.error(err);
         room.pending = [null, null];

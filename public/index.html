@@ -19,6 +19,12 @@
     <p id="hint">Tip: click a team slot to choose its moves. Default moves are picked for you.</p>
     <div id="slots"></div>
     <div class="actions">
+            <select id="botLevel">
+        <option value="easy">Bot: Easy</option>
+        <option value="normal" selected>Bot: Normal</option>
+        <option value="hard">Bot: Hard</option>
+      </select>
+      <button id="soloBtn" class="btn primary">Play vs Bot</button>
       <button id="createBtn" class="btn primary">Create room</button>
       <input id="codeInput" maxlength="6" placeholder="CODE">
       <button id="joinBtn" class="btn">Join room</button>

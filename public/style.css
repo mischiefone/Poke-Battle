@@ -129,3 +129,5 @@ body { font-family: 'Segoe UI', system-ui, sans-serif; background: #1b1f2a; colo
 
 .move:disabled { opacity: .4; cursor: not-allowed; }
 .move.low small { color: #d8301a; opacity: 1; }
+#botLevel { padding: 10px; border-radius: 10px; border: 0; font-weight: 700; font-size: 14px; }
+.actions { flex-wrap: wrap; }
