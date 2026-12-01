@@ -17,7 +17,20 @@ app.get('/api/moves/:id', (req, res) => {
   res.json({ moves: learnableMoves(id).map(moveCard), defaults: defaultMoves(id) });
 });
 const rooms = {};
+const GRACE = 60 * 1000;          // how long an online room waits for a player to return
+const SOLO_GRACE = 5 * 60 * 1000; // and for a solo battle
 
+const tokenOf = socket => String((socket.handshake.auth && socket.handshake.auth.token) || '').slice(0, 64) || null;
+const roomExtras = socket => ({ tokens: [tokenOf(socket), null], away: [false, false], timers: [null, null], rematch: [false, false] });
+
+// delete a room; tell everyone in it except "except"
+function dropRoom(code, except) {
+  const room = rooms[code];
+  if (!room) return;
+  room.timers.forEach(t => clearTimeout(t));
+  (except ? except.to(code) : io.to(code)).emit('opponentLeft');
+  delete rooms[code];
+}
 function makeCode() {
   const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
   let c;
@@ -119,7 +132,7 @@ io.on('connection', socket => {
 
     // leave an old room if this player had one
     const old = socket.data && socket.data.code;
-    if (old && rooms[old]) { socket.to(old).emit('opponentLeft'); socket.leave(old); delete rooms[old]; }
+    if (old && rooms[old]) { socket.leave(old); dropRoom(old, socket); }
 
     const code = makeCode();
     const botIds = makeBotTeam(team.length, level);
@@ -131,14 +144,14 @@ io.on('connection', socket => {
     rooms[code] = room;
     socket.data = { code, side: 0 };
     socket.join(code);
-    cb({ ok: true });
+    cb({ ok: true, code });
     broadcast(room, [{ text: 'A trainer bot challenges you to a battle!' }]);
   });
 
   socket.on('createRoom', (team, cb) => {
     if (!validTeam(team)) return cb({ error: 'Pick 1 to 6 Pokémon (ids 1-151)' });
     const code = makeCode();
-    rooms[code] = { players: [socket.id], teams: [team], pending: [null, null], battle: null };
+    rooms[code] = { players: [socket.id], teams: [team], pending: [null, null], battle: null, ...roomExtras(socket) };
     socket.data = { code, side: 0 };
     socket.join(code);
     cb({ code });
@@ -152,10 +165,11 @@ io.on('connection', socket => {
     if (!validTeam(team)) return cb({ error: 'Pick 1 to 6 Pokémon (ids 1-151)' });
 
     room.players.push(socket.id);
+    room.tokens[1] = tokenOf(socket) !== room.tokens[0] ? tokenOf(socket) : null;
     room.teams.push(team);
     socket.data = { code, side: 1 };
     socket.join(code);
-    cb({ ok: true });
+    cb({ ok: true, code });
 
         room.battle = new Battle(room.teams[0].map(e => makePokemon(e.id, e.moves)), room.teams[1].map(e => makePokemon(e.id, e.moves)));
     broadcast(room, [{ text: 'Battle started!' }]);
@@ -167,7 +181,7 @@ io.on('connection', socket => {
     if (!room || !room.battle) return;
     const b = room.battle;
     if (b.winner !== null) return;
-
+    
     // someone fainted: only that player can act, and only by switching
     if (b.needSwitch.some(x => x)) {
       if (!b.needSwitch[s] || !validAction(b, s, a) || a.type !== 'switch') return;
@@ -199,12 +213,74 @@ io.on('connection', socket => {
       socket.emit('waiting');
     }
   });
+  
+    // a player came back (page refresh, phone unlocked, Wi-Fi back)
+  socket.on('rejoin', (code, cb) => {
+    if (typeof cb !== 'function') return;
+    code = String(code || '').toUpperCase();
+    const room = rooms[code], tok = tokenOf(socket);
+    const s = room && tok ? room.tokens.indexOf(tok) : -1;
+    if (s < 0) return cb({ error: 'gone' });
 
-  socket.on('disconnect', () => {
+    const oldId = room.players[s];
+    if (oldId && oldId !== socket.id) { // kick the stale connection
+      const o = io.sockets.sockets.get(oldId);
+      if (o) { o.data = {}; o.leave(code); o.disconnect(true); }
+    }
+    clearTimeout(room.timers[s]);
+    room.away[s] = false;
+    room.players[s] = socket.id;
+    socket.data = { code, side: s };
+    socket.join(code);
+
+    const other = room.players[1 - s];
+    if (other && !room.bot) io.to(other).emit('opponentBack');
+    cb({ ok: true, started: !!room.battle });
+    if (room.battle) {
+      socket.emit('restore', {
+        state: view(room, s), waiting: !!room.pending[s],
+        rematchSent: room.rematch[s], rematchAsked: room.rematch[1 - s]
+      });
+    }
+  });
+
+  socket.on('rematch', () => {
+    const { code, side: s } = socket.data || {};
+    const room = rooms[code];
+    if (!room || !room.battle || room.battle.winner === null) return;
+    room.rematch[s] = true;
+    if (room.bot) room.rematch[1] = true;
+    const o = 1 - s;
+    if (!room.rematch[o]) {
+      if (room.players[o]) io.to(room.players[o]).emit('rematchAsked');
+      return socket.emit('rematchWait');
+    }
+    room.rematch = [false, false];
+    room.pending = [null, null];
+    room.battle = new Battle(
+      room.teams[0].map(e => makePokemon(e.id, e.moves)),
+      room.teams[1].map(e => makePokemon(e.id, e.moves))
+    );
+    io.to(code).emit('newGame');
+    broadcast(room, [{ text: 'Rematch! The battle begins!' }]);
+  });
+
+  socket.on('leaveRoom', () => {
     const { code } = socket.data || {};
-    if (!code || !rooms[code]) return;
-    io.to(code).emit('opponentLeft');
-    delete rooms[code];
+    socket.data = {};
+    if (code) { socket.leave(code); dropRoom(code, socket); }
+  });
+
+   socket.on('disconnect', () => {
+    const { code, side: s } = socket.data || {};
+    const room = rooms[code];
+    if (!room || room.players[s] !== socket.id) return; // an old connection that was already replaced
+
+    room.away[s] = true;
+    const other = room.players[1 - s];
+    if (!room.bot && other && !room.away[1 - s]) io.to(other).emit('opponentAway', GRACE / 1000);
+    clearTimeout(room.timers[s]);
+    room.timers[s] = setTimeout(() => dropRoom(code), room.bot ? SOLO_GRACE : GRACE);
   });
 });
 

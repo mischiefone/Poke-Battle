@@ -36,6 +36,7 @@
 <!-- SCREEN 2: battle -->
 <section id="battle" class="hidden">
   <div id="game">
+    <div id="awayBar" class="hidden"></div>
     <div id="field">
       <div class="platform opp-platform"></div>
       <div class="platform me-platform"></div>
@@ -75,9 +76,13 @@
       <button id="btnBackTeam" class="btn">Back</button>
     </div>
 
-    <div id="result" class="hidden">
+        <div id="result" class="hidden">
       <h1 id="resultText"></h1>
-      <button class="btn primary" onclick="location.reload()">Play again</button>
+      <p id="rematchNote"></p>
+      <div class="actions">
+        <button id="btnRematch" class="btn primary">Rematch</button>
+        <button id="btnLeave" class="btn">Leave</button>
+      </div>
     </div>
   </div>
 </section>

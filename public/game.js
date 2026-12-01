@@ -1,4 +1,10 @@
-const socket = io();
+// a private id for this tab, so the server can recognise us after a disconnect
+let token = sessionStorage.getItem('pb_token');
+if (!token) {
+  token = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36);
+  sessionStorage.setItem('pb_token', token);
+}
+const socket = io({ auth: { token } });
 const $ = id => document.getElementById(id);
 const pretty = s => s.replace(/-/g, ' ');
 const SPRITES = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/';
@@ -178,7 +184,8 @@ $('createBtn').onclick = async () => {
   const payload = await readyTeam();
   if (!payload) return;
   socket.emit('createRoom', payload, r => {
-    if (r.error) return setInfo(r.error);
+        if (r.error) return setInfo(r.error);
+    sessionStorage.setItem('pb_room', r.code);
     $('createBtn').disabled = true;
     $('joinBtn').disabled = true;
     setInfo(`Room code: <b style="font-size:22px;letter-spacing:3px">${r.code}</b> &nbsp; Send it to your friend. Waiting for them to join...`);
@@ -190,12 +197,16 @@ $('joinBtn').onclick = async () => {
   if (code.length < 6) return setInfo('Type the 6-letter room code.');
   const payload = await readyTeam();
   if (!payload) return;
-  socket.emit('joinRoom', code, payload, r => { if (r.error) setInfo(r.error); });
+    socket.emit('joinRoom', code, payload, r => {
+    if (r.error) setInfo(r.error); else sessionStorage.setItem('pb_room', r.code);
+  });
 };
 $('soloBtn').onclick = async () => {
   const payload = await readyTeam();
   if (!payload) return;
-  socket.emit('soloStart', payload, $('botLevel').value, r => { if (r && r.error) setInfo(r.error); });
+    socket.emit('soloStart', payload, $('botLevel').value, r => {
+    if (r && r.error) setInfo(r.error); else if (r) sessionStorage.setItem('pb_room', r.code);
+  });
 };
 
 /* =============== BATTLE =============== */
@@ -214,7 +225,83 @@ socket.on('update', data => {
 
 socket.on('waiting', () => { $('msg').textContent = 'Waiting for the opponent...'; });
 socket.on('errorMsg', m => { alert(m); if (currentState) showControls(currentState); });
-socket.on('opponentLeft', () => { alert('Your opponent left the game.'); location.reload(); });
+
+/* ----- reconnect and rematch ----- */
+let awayTimer = null;
+function showBar(text) { $('awayBar').textContent = text; $('awayBar').classList.remove('hidden'); }
+function hideBar() { clearInterval(awayTimer); $('awayBar').classList.add('hidden'); }
+
+socket.on('opponentLeft', () => {
+  sessionStorage.removeItem('pb_room');
+  alert('Your opponent left the game.');
+  location.reload();
+});
+
+socket.on('opponentAway', secs => {
+  clearInterval(awayTimer);
+  let left = secs;
+  const tick = () => showBar(`Your opponent lost connection. Waiting for them to return (${left}s)...`);
+  tick();
+  awayTimer = setInterval(() => { left = Math.max(0, left - 1); tick(); }, 1000);
+});
+socket.on('opponentBack', hideBar);
+
+socket.on('disconnect', () => {
+  if (!$('battle').classList.contains('hidden')) showBar('Connection lost. Reconnecting...');
+});
+
+// runs on the first connection and after every reconnect
+socket.on('connect', () => {
+  hideBar();
+  const code = sessionStorage.getItem('pb_room');
+  if (!code) return;
+  socket.emit('rejoin', code, r => {
+    if (!r || r.error) {
+      sessionStorage.removeItem('pb_room');
+      if (!$('battle').classList.contains('hidden')) { alert('This battle has ended.'); location.reload(); }
+      return;
+    }
+    if (!r.started) { // still waiting for a friend in the lobby
+      $('createBtn').disabled = true; $('joinBtn').disabled = true;
+      setInfo(`Room code: <b style="font-size:22px;letter-spacing:3px">${code}</b> &nbsp; Send it to your friend. Waiting for them to join...`);
+    }
+  });
+});
+
+// when you come back to the tab, reconnect straight away
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && !socket.connected) socket.connect();
+});
+
+socket.on('restore', data => { chain = chain.then(() => restore(data)); });
+function restore({ state, waiting, rematchSent, rematchAsked }) {
+  $('select').classList.add('hidden');
+  $('battle').classList.remove('hidden');
+  $('result').classList.add('hidden');
+  closePanels();
+  shown = { me: { ...state.you[state.active] }, opp: { ...state.opp } };
+  drawSide('me'); drawSide('opp');
+  showControls(state);
+  $('btnRematch').disabled = !!rematchSent;
+  $('rematchNote').textContent = rematchSent ? 'Waiting for your opponent...' : rematchAsked ? 'Your opponent wants a rematch!' : '';
+  if (waiting && !state.winner && !state.needSwitch && !state.oppNeedSwitch) {
+    $('menu').classList.add('locked');
+    $('msg').textContent = 'Waiting for the opponent...';
+  }
+}
+
+$('btnRematch').onclick = () => { $('btnRematch').disabled = true; socket.emit('rematch'); };
+$('btnLeave').onclick = () => { socket.emit('leaveRoom'); sessionStorage.removeItem('pb_room'); location.reload(); };
+socket.on('rematchAsked', () => { $('rematchNote').textContent = 'Your opponent wants a rematch!'; });
+socket.on('rematchWait', () => { $('rematchNote').textContent = 'Waiting for your opponent...'; });
+socket.on('newGame', () => {
+  chain = chain.then(() => {
+    shown = null;
+    $('result').classList.add('hidden');
+    $('btnRematch').disabled = false;
+    $('rematchNote').textContent = '';
+  });
+});
 
 function setBar(key, hp, max) {
   const pct = Math.max(0, (hp / max) * 100);
