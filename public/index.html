@@ -10,9 +10,12 @@
 
 <!-- SCREEN 1: choose team -->
 <section id="select">
-  <header>
+   <header>
     <h1>Choose your team (1 to 6)</h1>
-    <input id="search" placeholder="Search name or number...">
+    <div class="hdrRight">
+      <input id="search" placeholder="Search name or number...">
+      <button class="sndToggle" title="Sound">🔊</button>
+    </div>
   </header>
   <div id="grid"></div>
   <footer>
@@ -36,6 +39,7 @@
 <!-- SCREEN 2: battle -->
 <section id="battle" class="hidden">
   <div id="game">
+        <button class="sndToggle inGame" title="Sound">🔊</button>
     <div id="awayBar" class="hidden"></div>
     <div id="field">
       <div class="platform opp-platform"></div>
@@ -110,7 +114,16 @@
   </div>
 </div>
 
+<div id="sndPanel" class="hidden">
+  <label>Mute all <input type="checkbox" id="sndMute"></label>
+  <label>Master <input type="range" id="sndMaster" min="0" max="100"></label>
+  <label>Music <input type="range" id="sndMusic" min="0" max="100"></label>
+  <label>Effects <input type="range" id="sndSfx" min="0" max="100"></label>
+  <label>Pokémon cries <input type="checkbox" id="sndCries"></label>
+</div>
+
 <script src="/socket.io/socket.io.js"></script>
+<script src="sfx.js"></script>
 <script src="fx.js"></script>
 <script src="game.js"></script>
 </body>

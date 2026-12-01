@@ -640,6 +640,9 @@ const FX = (() => {
     'light-screen': shield('rgba(255,240,120,.45)')
   };
 
+  MOVES['thunder-shock'] = MOVES.thundershock;
+  MOVES['bubble-beam'] = MOVES.bubblebeam;
+
   const TYPE_FX = {
     normal: c => MOVES.tackle(c), fighting: c => MOVES['karate-chop'](c), flying: c => MOVES['wing-attack'](c),
     poison: c => MOVES.acid(c), ground: eruption, rock: c => MOVES['rock-throw'](c),

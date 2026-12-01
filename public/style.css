@@ -133,3 +133,9 @@ body { font-family: 'Segoe UI', system-ui, sans-serif; background: #1b1f2a; colo
 .actions { flex-wrap: wrap; }
 #awayBar { position: absolute; left: 0; right: 0; top: 0; z-index: 20; background: #e3350d; color: #fff; text-align: center; padding: 6px; font-weight: 700; font-size: clamp(11px, 1.8vw, 16px); }
 #rematchNote { font-size: 18px; min-height: 24px; color: #ffcb05; }
+.hdrRight { display: flex; gap: 10px; align-items: center; }
+.sndToggle { background: #3b4260; color: #fff; border: 0; width: 38px; height: 38px; border-radius: 50%; font-size: 18px; cursor: pointer; }
+.sndToggle.inGame { position: absolute; left: 8px; top: 6px; z-index: 30; width: 32px; height: 32px; font-size: 15px; opacity: .85; }
+#sndPanel { position: fixed; top: 60px; right: 12px; z-index: 100; width: 240px; background: #232a3d; border: 2px solid #4a5272; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+#sndPanel label { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#sndPanel input[type=range] { width: 120px; }

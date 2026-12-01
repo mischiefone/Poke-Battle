@@ -212,6 +212,7 @@ $('soloBtn').onclick = async () => {
 /* =============== BATTLE =============== */
 let shown = null;        // what is currently drawn: { me, opp }
 let currentState = null; // latest state from the server
+let jingled = false;
 let chain = Promise.resolve();
 
 socket.on('update', data => {
@@ -282,6 +283,7 @@ function restore({ state, waiting, rematchSent, rematchAsked }) {
   shown = { me: { ...state.you[state.active] }, opp: { ...state.opp } };
   drawSide('me'); drawSide('opp');
   showControls(state);
+    if (!state.winner) SFX.music(true);
   $('btnRematch').disabled = !!rematchSent;
   $('rematchNote').textContent = rematchSent ? 'Waiting for your opponent...' : rematchAsked ? 'Your opponent wants a rematch!' : '';
   if (waiting && !state.winner && !state.needSwitch && !state.oppNeedSwitch) {
@@ -297,9 +299,11 @@ socket.on('rematchWait', () => { $('rematchNote').textContent = 'Waiting for you
 socket.on('newGame', () => {
   chain = chain.then(() => {
     shown = null;
+        jingled = false;
     $('result').classList.add('hidden');
     $('btnRematch').disabled = false;
     $('rematchNote').textContent = '';
+        
   });
 });
 
@@ -343,24 +347,37 @@ function typeText(text) {
 }
 
 // apply one battle message to the screen (animations, HP bars, switches)
+let lastAtk = false;
 function applyEntry(e) {
   const k = v => (v === 'you' ? 'me' : 'opp');
   const jobs = [];
 
-  if (e.use) jobs.push(FX.move(k(e.use), e.mname, e.mtype, e.atk, e.miss));
+  if (e.use) {
+    lastAtk = !!e.atk && !e.miss && e.eff !== 'none';
+    SFX.move(k(e.use), e.mname, e.mtype, e.atk, e.miss, e.eff);
+    jobs.push(FX.move(k(e.use), e.mname, e.mtype, e.atk, e.miss));
+  }
   if (e.hit) {
     const key = k(e.hit);
+    const before = shown[key].hp / shown[key].maxHp;
     shown[key].hp = e.hp;
     setBar(key, e.hp, shown[key].maxHp);
     if (key === 'me') $('meNum').textContent = `${e.hp} / ${shown.me.maxHp}`;
     anim($(key + 'Sprite'), 'hit');
+    if (lastAtk) lastAtk = false; else SFX.hurt(key); // burn, poison, recoil, confusion...
+    if (key === 'me' && e.hp > 0 && e.hp / shown.me.maxHp <= .2 && before > .2) SFX.lowHp();
   }
-  if (e.faint) $(k(e.faint) + 'Sprite').classList.add('faint');
+  if (e.faint) {
+    const key = k(e.faint);
+    $(key + 'Sprite').classList.add('faint');
+    SFX.faint(key, shown[key].id);
+  }
   if (e.sent) {
     const key = k(e.sent);
     shown[key] = { ...e.mon };
     drawSide(key);
     anim($(key + 'Sprite'), 'enter');
+    SFX.send(key, e.mon.id, /withdrew/i.test(e.text));
   }
   if (e.heal) {
     const key = k(e.heal);
@@ -368,20 +385,25 @@ function applyEntry(e) {
     setBar(key, e.hp, shown[key].maxHp);
     if (key === 'me') $('meNum').textContent = `${e.hp} / ${shown.me.maxHp}`;
     jobs.push(FX.heal(key));
+    SFX.heal(key);
   }
   if (e.status) {
     const key = k(e.status);
     shown[key].status = e.value;
     drawBadges(key);
     if (e.value) jobs.push(FX.status(key, e.value));
+    SFX.status(key, e.value); // a null value plays the "cured" sound
   }
   if (e.conf) {
     const key = k(e.conf);
     shown[key].conf = e.value;
     drawBadges(key);
-    if (e.value) jobs.push(FX.status(key, 'conf'));
+    if (e.value) { jobs.push(FX.status(key, 'conf')); SFX.status(key, 'conf'); }
   }
-  if (e.stat) jobs.push(FX.stat(k(e.stat), e.dir));
+  if (e.stat) {
+    jobs.push(FX.stat(k(e.stat), e.dir));
+    SFX.stat(k(e.stat), e.dir);
+  }
 
   // no animation may hold up the battle for more than 3.6 seconds
   return Promise.race([Promise.all(jobs), new Promise(r => setTimeout(r, 3600))]);
@@ -397,13 +419,23 @@ async function play({ log, state }) {
     shown = { me: { ...state.you[state.active] }, opp: { ...state.opp } };
     drawSide('me'); drawSide('opp');
     anim($('meSprite'), 'enter'); anim($('oppSprite'), 'enter');
+        SFX.start();
+    SFX.music(true);
+    SFX.send('me', state.you[state.active].id, false);
+    setTimeout(() => SFX.send('opp', state.opp.id, false), 450);
   }
 
-    for (let i = 0; i < log.length; i++) {
+     for (let i = 0; i < log.length; i++) {
     const e = log[i];
-    if (e.use) { // did this move miss? look at the messages that follow it
+    if (e.use) { // look at the messages that follow: did it miss? was it super effective?
+      e.eff = null;
       for (let j = i + 1; j < log.length && !log[j].use; j++) {
-        if (/missed/i.test(log[j].text)) { e.miss = true; break; }
+        const x = log[j].text;
+        if (/missed/i.test(x)) { e.miss = true; break; }
+        if (/doesn't affect/i.test(x)) e.eff = 'none';
+        else if (/critical hit/i.test(x)) e.eff = 'crit';
+        else if (/super effective/i.test(x) && e.eff !== 'crit') e.eff = 'super';
+        else if (/not very effective/i.test(x) && !e.eff) e.eff = 'weak';
       }
     }
     const fx = applyEntry(e);
@@ -437,6 +469,7 @@ function showControls(state) {
     $('msg').textContent = state.winner === 'you' ? 'You won the battle!' : 'You lost the battle...';
     $('resultText').textContent = state.winner === 'you' ? '🏆 You won!' : 'You lost...';
     $('result').classList.remove('hidden');
+    if (!jingled) { jingled = true; SFX.music(false); if (state.winner === 'you') SFX.win(); else SFX.lose(); }
     return;
   }
   if (state.needSwitch) {
