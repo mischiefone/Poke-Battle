@@ -144,7 +144,9 @@ function typeText(text) {
 // apply one battle message to the screen (animations, HP bars, switches)
 function applyEntry(e) {
   const k = v => (v === 'you' ? 'me' : 'opp');
-  if (e.use) anim($(k(e.use) + 'Sprite'), e.use === 'you' ? 'lunge-me' : 'lunge-opp');
+  const jobs = [];
+
+  if (e.use) jobs.push(FX.move(k(e.use), e.mname, e.mtype, e.atk, e.miss));
   if (e.hit) {
     const key = k(e.hit);
     shown[key].hp = e.hp;
@@ -159,14 +161,29 @@ function applyEntry(e) {
     drawSide(key);
     anim($(key + 'Sprite'), 'enter');
   }
-    if (e.heal) {
+  if (e.heal) {
     const key = k(e.heal);
     shown[key].hp = e.hp;
     setBar(key, e.hp, shown[key].maxHp);
     if (key === 'me') $('meNum').textContent = `${e.hp} / ${shown.me.maxHp}`;
+    jobs.push(FX.heal(key));
   }
-  if (e.status) { const key = k(e.status); shown[key].status = e.value; drawBadges(key); }
-  if (e.conf) { const key = k(e.conf); shown[key].conf = e.value; drawBadges(key); }
+  if (e.status) {
+    const key = k(e.status);
+    shown[key].status = e.value;
+    drawBadges(key);
+    if (e.value) jobs.push(FX.status(key, e.value));
+  }
+  if (e.conf) {
+    const key = k(e.conf);
+    shown[key].conf = e.value;
+    drawBadges(key);
+    if (e.value) jobs.push(FX.status(key, 'conf'));
+  }
+  if (e.stat) jobs.push(FX.stat(k(e.stat), e.dir));
+
+  // no animation may hold up the battle for more than 3.6 seconds
+  return Promise.race([Promise.all(jobs), new Promise(r => setTimeout(r, 3600))]);
 }
 
 async function play({ log, state }) {
@@ -181,10 +198,17 @@ async function play({ log, state }) {
     anim($('meSprite'), 'enter'); anim($('oppSprite'), 'enter');
   }
 
-  for (const e of log) {
-    applyEntry(e);
+    for (let i = 0; i < log.length; i++) {
+    const e = log[i];
+    if (e.use) { // did this move miss? look at the messages that follow it
+      for (let j = i + 1; j < log.length && !log[j].use; j++) {
+        if (/missed/i.test(log[j].text)) { e.miss = true; break; }
+      }
+    }
+    const fx = applyEntry(e);
     await typeText(e.text);
-    await sleep(750);
+    await fx;
+    await sleep(e.use ? 250 : 750);
   }
 
   // make sure the screen matches the real state

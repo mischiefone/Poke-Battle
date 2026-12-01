@@ -56,7 +56,7 @@ function personalize(e, s) {
     .replace(`Player ${s + 1}`, 'You')
     .replace(`Player ${2 - s}`, 'The opponent');
   const out = { text };
-  if (e.use !== undefined) { out.use = who(e.use, s); out.mtype = e.mtype; out.atk = e.atk; }
+  if (e.use !== undefined) { out.use = who(e.use, s); out.mtype = e.mtype; out.atk = e.atk; out.mname = e.mname; }
   if (e.hit !== undefined) { out.hit = who(e.hit, s); out.hp = e.hp; }
   if (e.heal !== undefined) { out.heal = who(e.heal, s); out.hp = e.hp; }
   if (e.faint !== undefined) out.faint = who(e.faint, s);

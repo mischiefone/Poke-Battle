@@ -299,7 +299,7 @@ class Battle {
 
     if (!this.canAct(s)) return;
 
-    this.say(`${pretty(atk.name)} used ${pretty(move.name)}!`, { use: s, mtype: move.type, atk: isDamaging(move) });
+    this.say(`${pretty(atk.name)} used ${pretty(move.name)}!`, { use: s, mtype: move.type, atk: isDamaging(move), mname: move.name });
     this.runMove(s, atk, def, move);
 
     if (SELF_KO.includes(move.name) && atk.hp > 0) {

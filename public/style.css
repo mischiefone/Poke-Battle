@@ -98,3 +98,5 @@ body { font-family: 'Segoe UI', system-ui, sans-serif; background: #1b1f2a; colo
 .badge.slp { background: #7a7a8c; }
 .badge.frz { background: #4aa8c8; }
 .badge.conf { background: #e0508a; }
+#fx { position: absolute; inset: 0; z-index: 4; pointer-events: none; overflow: hidden; }
+.infobox { z-index: 5; }
