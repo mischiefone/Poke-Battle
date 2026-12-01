@@ -55,29 +55,93 @@ function resetVolatile(p) {
   p.confused = 0; p.flinch = false; p.seeded = false; p.recharge = false;
   if (p.status === 'tox') p.toxic = 1;
 }
-
+   
 // build a level 50 Pokémon: 3 damaging moves + 1 status move when possible
-function makePokemon(id) {
-  const p = pokemonData[id];
-  const stats = calcStats(p.stats);
+const STRUGGLE = {
+  name: 'struggle', type: '???', power: 50, accuracy: null, pp: 1, maxPp: 1, priority: 0,
+  target: 'selected-pokemon', category: 'damage', ailment: 'none', ailmentChance: 0, flinchChance: 0,
+  statChance: 0, statChanges: [], drain: -25, healing: 0, minHits: 1, maxHits: 1, critRate: 0
+};
+const hasPP = p => p.moves.some(m => m.pp > 0);
 
+const learnCache = {};
+// every supported move this Pokémon learns by level 50
+function learnableMoves(id) {
+  if (learnCache[id]) return learnCache[id];
+  const p = pokemonData[id], list = [];
+  if (p) {
+    for (const l of p.learnset) {
+      const m = movesData[l.move];
+      if (l.level <= 50 && m && supported(m) && !list.includes(l.move)) list.push(l.move);
+    }
+  }
+  return (learnCache[id] = list);
+}
+
+// 3 damaging moves + 1 status move when possible (used when nothing is chosen)
+function defaultMoves(id) {
+  const p = pokemonData[id];
   const known = p.learnset
     .filter(l => l.level <= 50 && movesData[l.move] && supported(movesData[l.move]))
     .sort((a, b) => b.level - a.level);
-
   const uniq = [];
   for (const l of known) if (!uniq.includes(l.move)) uniq.push(l.move);
   const dmg = uniq.filter(n => isDamaging(movesData[n]));
   const other = uniq.filter(n => !isDamaging(movesData[n]));
-
   const picked = [...dmg.slice(0, 3), ...other.slice(0, 1)];
   for (const n of dmg.slice(3)) if (picked.length < 4) picked.push(n);
   for (const n of other.slice(1)) if (picked.length < 4) picked.push(n);
+  return picked;
+}
+
+// info shown on the move picker
+function moveCard(name) {
+  const m = movesData[name], notes = [];
+  const self = m.category === 'damage+raise' || String(m.target).startsWith('user');
+  if (m.category === 'ohko') notes.push('One-hit KO');
+  else if (FIXED[name]) notes.push(`Always deals ${FIXED[name]} damage`);
+  if (name === 'super-fang') notes.push("Halves the target's HP");
+  if (name === 'false-swipe') notes.push('Leaves the target with 1 HP');
+  if (name === 'dream-eater') notes.push('Only works on a sleeping target');
+  if (m.maxHits > 1) notes.push(m.minHits === m.maxHits ? `Hits ${m.minHits} times` : `Hits ${m.minHits}-${m.maxHits} times`);
+  if (m.priority > 0) notes.push('Moves first');
+  if (m.priority < 0) notes.push('Moves last');
+  if (m.critRate > 0) notes.push('High critical-hit ratio');
+  const AIL = { paralysis: 'paralyze', burn: 'burn', poison: 'poison', sleep: 'put to sleep', freeze: 'freeze', confusion: 'confuse' };
+  if (AIL[m.ailment]) notes.push(m.ailmentChance ? `${m.ailmentChance}% chance to ${AIL[m.ailment]}` : `Will ${AIL[m.ailment]} the target`);
+  if (m.flinchChance) notes.push(`${m.flinchChance}% chance to flinch`);
+  for (const sc of m.statChanges) {
+    const chance = m.category.startsWith('damage') && m.statChance && m.statChance < 100 ? `${m.statChance}%: ` : '';
+    notes.push(`${chance}${sc.change > 0 ? '+' : ''}${sc.change} ${STAT_NAME[STAT_KEY[sc.stat]]} (${self ? 'user' : 'target'})`);
+  }
+  if (m.drain > 0) notes.push(`Drains ${m.drain}% of damage dealt`);
+  if (m.drain < 0) notes.push(`Recoil: ${-m.drain}% of damage dealt`);
+  if (m.healing > 0 && name !== 'rest') notes.push(`Heals ${m.healing}% of max HP`);
+  const SP = {
+    'hyper-beam': 'Must recharge next turn', explosion: 'User faints', 'self-destruct': 'User faints',
+    reflect: 'Halves physical damage for 5 turns', 'light-screen': 'Halves special damage for 5 turns',
+    'leech-seed': 'Steals HP every turn', rest: 'Fully heals, then sleeps', haze: 'Resets all stat changes', splash: 'Does nothing'
+  };
+  if (SP[name]) notes.push(SP[name]);
+  const dmg = isDamaging(m);
+  return {
+    name, type: m.type, power: m.power || null, accuracy: m.accuracy, pp: m.pp,
+    kind: dmg ? (isSpecial(m.type) ? 'special' : 'physical') : 'status', notes
+  };
+}
+
+// build a level 50 Pokémon; "chosen" is a list of move names (optional)
+function makePokemon(id, chosen) {
+  const p = pokemonData[id];
+  const stats = calcStats(p.stats);
+  const ok = learnableMoves(id);
+  let names = Array.isArray(chosen) ? chosen.filter((n, i) => ok.includes(n) && chosen.indexOf(n) === i).slice(0, 4) : [];
+  if (!names.length) names = defaultMoves(id);
 
   return {
     id: p.id, name: p.name, types: p.types, stats,
     maxHp: stats.hp, hp: stats.hp,
-    moves: picked.map(n => ({ ...movesData[n] })),
+    moves: names.map(n => ({ ...movesData[n], maxPp: movesData[n].pp })),
     status: null, sleep: 0, toxic: 0,
     stages: freshStages(),
     confused: 0, flinch: false, seeded: false, recharge: false
@@ -169,12 +233,18 @@ class Battle {
     this.selfKo = null;
 
     // a Pokémon that used Hyper Beam must recharge
-    actions = actions.map((a, s) => (a.type === 'move' && this.active(s).recharge ? { type: 'recharge' } : a));
+        actions = actions.map((a, s) => {
+      const me = this.active(s);
+      if (a.type !== 'move') return a;
+      if (me.recharge) return { type: 'recharge' };
+      if (!hasPP(me)) return { type: 'struggle' }; // no PP left
+      return a;
+    });
 
     const prio = s => {
       const a = actions[s];
       if (a.type === 'switch') return 6;
-      if (a.type === 'recharge') return 0;
+            if (a.type === 'recharge' || a.type === 'struggle') return 0;
       return this.active(s).moves[a.index].priority || 0;
     };
     const speed = s => this.effSpeed(this.active(s));
@@ -190,6 +260,7 @@ class Battle {
       const a = actions[s];
       if (a.type === 'switch') this.doSwitch(s, a.index);
       else if (a.type === 'recharge') { me.recharge = false; this.say(`${pretty(me.name)} must recharge!`); }
+            else if (a.type === 'struggle') this.doMove(s, -1);
       else this.doMove(s, a.index);
       this.moved[s] = true;
     }
@@ -292,12 +363,15 @@ class Battle {
     return true;
   }
 
-  doMove(s, index) {
+    doMove(s, index) {
     const atk = this.active(s);
     const def = this.active(1 - s);
-    const move = atk.moves[index];
+    const move = index < 0 ? STRUGGLE : atk.moves[index];
 
     if (!this.canAct(s)) return;
+
+    if (index >= 0) move.pp = Math.max(0, move.pp - 1); // PP is only spent if the move is attempted
+    else this.say(`${pretty(atk.name)} has no moves left!`);
 
     this.say(`${pretty(atk.name)} used ${pretty(move.name)}!`, { use: s, mtype: move.type, atk: isDamaging(move), mname: move.name });
     this.runMove(s, atk, def, move);
@@ -451,4 +525,4 @@ class Battle {
   }
 }
 
-module.exports = { Battle, makePokemon };
+module.exports = { Battle, makePokemon, learnableMoves, defaultMoves, moveCard };

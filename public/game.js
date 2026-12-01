@@ -17,12 +17,23 @@ function anim(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.class
 
 /* =============== TEAM SELECT =============== */
 let allPokemon = [];
-let team = [];
+let team = [];          // [{ id, moves: [names] }]
+const moveCache = {};   // id -> promise of { moves, defaults }
+let editing = null;     // the Pokémon whose moves are being edited
 
 fetch('/api/pokemon').then(r => r.json()).then(list => { allPokemon = list; renderGrid(); });
 renderSlots();
 
 function setInfo(html) { $('info').innerHTML = html; }
+const inTeam = id => team.some(t => t.id === id);
+
+function loadMoves(id) {
+  if (!moveCache[id]) {
+    moveCache[id] = fetch('/api/moves/' + id).then(r => { if (!r.ok) throw new Error('bad'); return r.json(); })
+      .catch(e => { delete moveCache[id]; throw e; });
+  }
+  return moveCache[id];
+}
 
 function renderGrid() {
   const q = $('search').value.trim().toLowerCase();
@@ -31,45 +42,142 @@ function renderGrid() {
     .filter(p => !q || p.name.includes(q) || String(p.id) === q)
     .forEach(p => {
       const d = document.createElement('div');
-      d.className = 'card' + (team.includes(p.id) ? ' picked' : '');
+      d.className = 'card' + (inTeam(p.id) ? ' picked' : '');
+      d.dataset.id = p.id;
       d.innerHTML = `<img loading="lazy" src="${ICON(p.id)}" alt="">
         <div class="num">#${String(p.id).padStart(3, '0')}</div>
         <div class="nm">${pretty(p.name)}</div>
         <div>${p.types.map(chip).join('')}</div>`;
-      d.onclick = () => toggle(p.id, d);
+      d.onclick = () => toggle(p.id);
       $('grid').appendChild(d);
     });
 }
 
-function toggle(id, el) {
-  const i = team.indexOf(id);
+function markCards() {
+  document.querySelectorAll('.card').forEach(c => c.classList.toggle('picked', inTeam(Number(c.dataset.id))));
+}
+
+function toggle(id) {
+  const i = team.findIndex(t => t.id === id);
   if (i >= 0) team.splice(i, 1);
-  else if (team.length < 6) team.push(id);
-  else return setInfo('Your team is full (max 6). Click one in the bottom bar to remove it.');
+  else if (team.length < 6) {
+    const entry = { id, moves: [] };
+    team.push(entry);
+    loadMoves(id)
+      .then(d => { if (!entry.moves.length) entry.moves = d.defaults.slice(); renderSlots(); })
+      .catch(() => setInfo('Could not load moves. Check your connection.'));
+  } else return setInfo('Your team is full (max 6). Click a slot below to edit or remove one.');
   setInfo('');
-  el.classList.toggle('picked', team.includes(id));
+  markCards();
   renderSlots();
 }
 
 function renderSlots() {
   $('slots').innerHTML = '';
   for (let i = 0; i < 6; i++) {
-    const s = document.createElement('div');
-    s.className = 'slot' + (team[i] ? ' filled' : '');
-    if (team[i]) {
-      s.innerHTML = `<img src="${ICON(team[i])}" alt="">`;
-      s.onclick = () => { team.splice(i, 1); renderSlots(); renderGrid(); };
+    const s = document.createElement('div'), t = team[i];
+    s.className = 'slot' + (t ? ' filled' : '');
+    if (t) {
+      s.title = 'Click to choose moves';
+      s.innerHTML = `<img src="${ICON(t.id)}" alt=""><span class="cnt">${t.moves.length || '…'}</span>`;
+      s.onclick = () => openEditor(i);
     }
     $('slots').appendChild(s);
   }
 }
 
+/* ----- move picker ----- */
+async function openEditor(i) {
+  const t = team[i];
+  $('editor').classList.remove('hidden');
+  $('edList').innerHTML = '';
+  $('edPicked').innerHTML = '';
+  $('edHint').textContent = '';
+  const p = allPokemon.find(x => x.id === t.id);
+  $('edImg').src = ART(t.id);
+  $('edName').textContent = pretty(p.name);
+  $('edTypes').innerHTML = p.types.map(chip).join('');
+  $('edCount').textContent = 'Loading moves...';
+  let data;
+  try { data = await loadMoves(t.id); }
+  catch (e) { closeEditor(); return setInfo('Could not load moves. Check your connection.'); }
+  editing = { index: i, data, picked: t.moves.length ? t.moves.slice() : data.defaults.slice() };
+  buildList();
+  refreshEditor();
+}
+
+function buildList() {
+  $('edList').innerHTML = '';
+  editing.data.moves.forEach(m => {
+    const b = document.createElement('button');
+    b.className = 'mv';
+    b.dataset.name = m.name;
+    b.style.setProperty('--c', TYPE_COLORS[m.type]);
+    b.innerHTML = `<div class="mvTop"><span class="mvName">${pretty(m.name)}</span>${chip(m.type)}</div>
+      <div class="mvStats"><span>${m.kind}</span><span>Pow ${m.power ?? '—'}</span><span>Acc ${m.accuracy ?? '—'}</span><span>PP ${m.pp}</span></div>
+      <div class="mvNote">${m.notes.join(' · ')}</div>`;
+    b.onclick = () => {
+      const picked = editing.picked, at = picked.indexOf(m.name);
+      if (at >= 0) picked.splice(at, 1);
+      else if (picked.length < 4) picked.push(m.name);
+      else { $('edHint').textContent = 'You already have 4 moves. Remove one first.'; return; }
+      $('edHint').textContent = '';
+      refreshEditor();
+    };
+    $('edList').appendChild(b);
+  });
+}
+
+function refreshEditor() {
+  const { picked, data } = editing;
+  $('edCount').textContent = `${picked.length} / 4 moves chosen`;
+  $('edPicked').innerHTML = '';
+  for (let i = 0; i < 4; i++) {
+    const n = picked[i], d = document.createElement('div');
+    if (n) {
+      const m = data.moves.find(x => x.name === n);
+      d.className = 'pslot';
+      d.style.setProperty('--c', TYPE_COLORS[m.type]);
+      d.innerHTML = `<b>${pretty(n)}</b><small>${m.type} · PP ${m.pp}</small>`;
+      d.onclick = () => { picked.splice(i, 1); $('edHint').textContent = ''; refreshEditor(); };
+    } else { d.className = 'pslot empty'; d.textContent = 'Empty'; }
+    $('edPicked').appendChild(d);
+  }
+  $('edList').querySelectorAll('.mv').forEach(b => b.classList.toggle('on', picked.includes(b.dataset.name)));
+}
+
+function closeEditor() { $('editor').classList.add('hidden'); editing = null; }
+
+$('edCancel').onclick = closeEditor;
+$('edAuto').onclick = () => { if (!editing) return; editing.picked = editing.data.defaults.slice(); refreshEditor(); };
+$('edRemove').onclick = () => {
+  if (!editing) return;
+  team.splice(editing.index, 1);
+  closeEditor(); markCards(); renderSlots();
+};
+$('edDone').onclick = () => {
+  if (!editing) return;
+  if (!editing.picked.length && editing.data.moves.length) return ($('edHint').textContent = 'Pick at least 1 move.');
+  team[editing.index].moves = editing.picked.slice();
+  closeEditor(); renderSlots();
+};
+
 $('search').oninput = renderGrid;
 $('codeInput').oninput = e => e.target.value = e.target.value.toUpperCase();
 
-$('createBtn').onclick = () => {
-  if (!team.length) return setInfo('Pick at least 1 Pokémon first.');
-  socket.emit('createRoom', team, r => {
+// make sure every Pokémon on the team has its moves loaded, then build what the server needs
+async function readyTeam() {
+  if (!team.length) { setInfo('Pick at least 1 Pokémon first.'); return null; }
+  try {
+    await Promise.all(team.map(t => loadMoves(t.id).then(d => { if (!t.moves.length) t.moves = d.defaults.slice(); })));
+  } catch (e) { setInfo('Could not load moves. Check your connection.'); return null; }
+  return team.map(t => ({ id: t.id, moves: t.moves }));
+}
+
+$('createBtn').onclick = async () => {
+  const payload = await readyTeam();
+  if (!payload) return;
+  socket.emit('createRoom', payload, r => {
     if (r.error) return setInfo(r.error);
     $('createBtn').disabled = true;
     $('joinBtn').disabled = true;
@@ -77,11 +185,12 @@ $('createBtn').onclick = () => {
   });
 };
 
-$('joinBtn').onclick = () => {
-  if (!team.length) return setInfo('Pick at least 1 Pokémon first.');
+$('joinBtn').onclick = async () => {
   const code = $('codeInput').value.trim();
   if (code.length < 6) return setInfo('Type the 6-letter room code.');
-  socket.emit('joinRoom', code, team, r => { if (r.error) setInfo(r.error); });
+  const payload = await readyTeam();
+  if (!payload) return;
+  socket.emit('joinRoom', code, payload, r => { if (r.error) setInfo(r.error); });
 };
 
 /* =============== BATTLE =============== */
@@ -261,14 +370,25 @@ function send(action) {
 $('btnFight').onclick = () => {
   const me = currentState.you[currentState.active];
   $('moveList').innerHTML = '';
-  me.moves.forEach((m, i) => {
+
+  if (!me.moves.some(m => m.pp > 0)) { // out of PP: only Struggle is left
     const b = document.createElement('button');
     b.className = 'move';
-    b.style.setProperty('--c', TYPE_COLORS[m.type]);
-    b.innerHTML = `<span>${pretty(m.name)}</span><small>${m.type} · power ${m.power ?? '-'}</small>`;
-    b.onclick = () => send({ type: 'move', index: i });
+    b.style.setProperty('--c', '#A8A878');
+    b.innerHTML = '<span>Struggle</span><small>No PP left · hurts you too</small>';
+    b.onclick = () => send({ type: 'move', index: 0 });
     $('moveList').appendChild(b);
-  });
+  } else {
+    me.moves.forEach((m, i) => {
+      const b = document.createElement('button');
+      b.className = 'move' + (m.pp > 0 && m.pp <= m.maxPp / 4 ? ' low' : '');
+      b.disabled = m.pp <= 0;
+      b.style.setProperty('--c', TYPE_COLORS[m.type]);
+      b.innerHTML = `<span>${pretty(m.name)}</span><small>${m.type} · pow ${m.power ?? '-'} · PP ${m.pp}/${m.maxPp}</small>`;
+      b.onclick = () => send({ type: 'move', index: i });
+      $('moveList').appendChild(b);
+    });
+  }
   $('movePanel').classList.remove('hidden');
 };
 $('btnBackMoves').onclick = () => $('movePanel').classList.add('hidden');

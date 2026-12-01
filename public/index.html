@@ -16,6 +16,7 @@
   </header>
   <div id="grid"></div>
   <footer>
+    <p id="hint">Tip: click a team slot to choose its moves. Default moves are picked for you.</p>
     <div id="slots"></div>
     <div class="actions">
       <button id="createBtn" class="btn primary">Create room</button>
@@ -74,6 +75,29 @@
     </div>
   </div>
 </section>
+
+<!-- move picker -->
+<div id="editor" class="hidden">
+  <div class="edBox">
+    <div class="edHead">
+      <img id="edImg" alt="">
+      <div>
+        <h2 id="edName"></h2>
+        <div id="edTypes"></div>
+        <div id="edCount"></div>
+      </div>
+    </div>
+    <div id="edPicked"></div>
+    <p id="edHint"></p>
+    <div id="edList"></div>
+    <div class="edFoot">
+      <button id="edRemove" class="btn">Remove from team</button>
+      <button id="edAuto" class="btn">Auto-pick</button>
+      <button id="edCancel" class="btn">Cancel</button>
+      <button id="edDone" class="btn primary">Save moves</button>
+    </div>
+  </div>
+</div>
 
 <script src="/socket.io/socket.io.js"></script>
 <script src="fx.js"></script>

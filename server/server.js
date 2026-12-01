@@ -1,7 +1,7 @@
 const express = require('express');
 const http = require('http');
 const { Server } = require('socket.io');
-const { Battle, makePokemon } = require('./battle');
+const { Battle, makePokemon, learnableMoves, defaultMoves, moveCard } = require('./battle');
 
 const app = express();
 const httpServer = http.createServer(app);
@@ -10,7 +10,11 @@ app.use(express.static('public'));
 const pokemonData = require('../data/pokemon.json');
 app.get('/api/pokemon', (req, res) =>
   res.json(Object.values(pokemonData).map(p => ({ id: p.id, name: p.name, types: p.types }))));
-
+app.get('/api/moves/:id', (req, res) => {
+  const id = Number(req.params.id);
+  if (!Number.isInteger(id) || id < 1 || id > 151) return res.status(404).json({ error: 'Unknown Pokémon' });
+  res.json({ moves: learnableMoves(id).map(moveCard), defaults: defaultMoves(id) });
+});
 const rooms = {};
 
 function makeCode() {
@@ -22,10 +26,16 @@ function makeCode() {
   return c;
 }
 
-const validTeam = t =>
-  Array.isArray(t) && t.length >= 1 && t.length <= 6 &&
-  t.every(id => Number.isInteger(id) && id >= 1 && id <= 151);
-
+// team = [{ id, moves: [names] }]; a missing/empty move list means "auto-pick"
+function validTeam(t) {
+  return Array.isArray(t) && t.length >= 1 && t.length <= 6 && t.every(e => {
+    if (!e || !Number.isInteger(e.id) || e.id < 1 || e.id > 151) return false;
+    if (e.moves === undefined || e.moves === null) return true;
+    if (!Array.isArray(e.moves) || e.moves.length > 4) return false;
+    const ok = learnableMoves(e.id);
+    return new Set(e.moves).size === e.moves.length && e.moves.every(n => ok.includes(n));
+  });
+}
 // what each player is allowed to see (opponent's bench stays hidden)
 function view(room, s) {
   const b = room.battle;
@@ -33,8 +43,7 @@ function view(room, s) {
   return {
     you: b.sides[s].team.map(p => ({
             id: p.id, name: p.name, hp: p.hp, maxHp: p.maxHp, types: p.types, status: p.status, conf: p.confused > 0,
-      moves: p.moves.map(m => ({ name: m.name, type: m.type, power: m.power }))
-      
+            moves: p.moves.map(m => ({ name: m.name, type: m.type, power: m.power, pp: m.pp, maxPp: m.maxPp }))
     })),
     active: b.sides[s].active,
     opp: {
@@ -76,7 +85,12 @@ function broadcast(room, log) {
 
 function validAction(b, s, a) {
   if (!a) return false;
-  if (a.type === 'move') return Number.isInteger(a.index) && a.index >= 0 && a.index < b.active(s).moves.length;
+  if (a.type === 'move') {
+    const me = b.active(s);
+    if (!me.moves.some(m => m.pp > 0)) return true; // Struggle
+    const m = me.moves[a.index];
+    return Number.isInteger(a.index) && !!m && m.pp > 0;
+  }
   if (a.type === 'switch') {
     const p = b.sides[s].team[a.index];
     return !!p && p.hp > 0 && a.index !== b.sides[s].active;
@@ -107,7 +121,7 @@ io.on('connection', socket => {
     socket.join(code);
     cb({ ok: true });
 
-    room.battle = new Battle(room.teams[0].map(makePokemon), room.teams[1].map(makePokemon));
+        room.battle = new Battle(room.teams[0].map(e => makePokemon(e.id, e.moves)), room.teams[1].map(e => makePokemon(e.id, e.moves)));
     broadcast(room, [{ text: 'Battle started!' }]);
   });
 
